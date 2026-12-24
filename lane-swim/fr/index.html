@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nager en longueur à Montréal : horaires des piscines</title>
+<meta name="description" content="Trouvez une plage de nage en longueur dans les piscines intérieures publiques de Montréal : heures, nombre de couloirs et distance, jour par jour.">
+<link rel="canonical" href="https://felixcoupe.github.io/lane-swim/fr/">
+<link rel="alternate" hreflang="en" href="https://felixcoupe.github.io/lane-swim/">
+<link rel="alternate" hreflang="fr" href="https://felixcoupe.github.io/lane-swim/fr/">
+<link rel="alternate" hreflang="x-default" href="https://felixcoupe.github.io/lane-swim/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nager en longueur à Montréal : horaires des piscines">
+<meta property="og:description" content="Trouvez une plage de nage en longueur dans les piscines intérieures publiques de Montréal : heures, nombre de couloirs et distance, jour par jour.">
+<meta property="og:url" content="https://felixcoupe.github.io/lane-swim/fr/">
+<meta property="og:image" content="https://felixcoupe.github.io/lane-swim/share.png">
+<meta property="og:locale" content="fr_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a6577">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="preload" href="../pools.json" as="fetch" crossorigin>
+</head>
+<body>
+<header><div class="w"><div class="top"><p id="brand">Nager en longueur à Montréal</p><a id="lang" href="../" hreflang="en" lang="en">English</a></div>
+<h1 id="head">Recherche de la prochaine plage</h1><p id="sub">Lecture des horaires des piscines.</p></div>
+<svg class="pool" viewBox="0 0 1200 112" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#1fa3b0"/><stop offset="1" stop-color="#46c4c6"/></linearGradient>
+<g id="s"><path d="M-64 0q9-5 18 0t18 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/><path d="M-26-4l-16-3v14l16-3z" fill="#c98f6b"/><rect x="-28" y="-7" width="30" height="14" rx="7" fill="#d9a27e"/><path d="M-4-6q14-13 26-8M-8 6q-10 10-20 7" fill="none" stroke="#d9a27e" stroke-width="5.500" stroke-linecap="round"/><circle cx="8" r="8" fill="var(--c)"/><path d="M4-6a8 8 0 0 1 10 1" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/></g></defs>
+<rect width="1200" height="112" fill="url(#g)"/>
+<g stroke="#0a6577" stroke-opacity=".38" stroke-width="7"><path d="M0 19h1200M0 56h1200M0 93h1200"/></g>
+<g stroke-width="6" stroke-linecap="round" fill="none"><path d="M0 37.500h1200M0 74.500h1200" stroke="#fff" stroke-dasharray="7 9"/><path d="M0 37.500h1200M0 74.500h1200" stroke="#e2473a" stroke-dasharray="7 41"/></g>
+<g class="sw"><use href="#s" y="19" style="--c:#e2473a"/></g><g class="sw b"><use href="#s" x="-40" y="56" style="--c:#fff"/></g><g class="sw c"><use href="#s" y="93" style="--c:#ffd84d"/></g></svg></header>
+<main class="w"><div id="days" role="group" aria-label="Day"></div>
+<div class="ctl"><select id="time" aria-label="Time of day"></select><select id="from" aria-label="Start from"></select></div>
+<div class="ctl key" id="key"></div><p id="warn" hidden></p>
+<section><div class="bh"><h2 id="bt"></h2><p id="bc"></p></div><div class="ax" id="ax" aria-hidden="true"></div><div id="board"></div></section>
+<section class="two" id="rest"></section></main>
+<footer><div class="w" id="foot"></div></footer>
+<noscript><p class="w">Activez JavaScript pour voir les horaires, ou consultez <a href="https://montreal.ca/lieux?mtl_content.lieux.type.code=PISI">montreal.ca</a>.</p></noscript>
+<script src="../app.js"></script>
+</body>
+</html>
