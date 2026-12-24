@@ -1,6 +1,6 @@
 # Montreal lane swim finder
 
-A static page, in English and French, that shows lane swims at Montreal's public indoor pools.
+The files behind montreallaneswim.com: a static page, in English and French, that shows lane swims at Montreal's public indoor pools.
 
 - `index.html`, `fr/index.html`, `style.css`, `app.js`: the site. No build step.
 - `pools.json`: the timetables, one pool per line.
