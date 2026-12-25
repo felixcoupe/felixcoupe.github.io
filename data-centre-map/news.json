@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2026-12-24",
+  "kind": "Opened",
+  "title": "Oman gets a new data centre in Nizwa",
+  "text": "Otech, part of Omantel, launched its first standalone site. The group has also announced a 150 MW AI data centre in Salalah.",
+  "lat": 22.93,
+  "lon": 57.53,
+  "url": "https://globenewswire.com/news-release/2026/12/24/3427303/0/en/otech-launches-new-data-center-as-omantel-group-accelerates-digital-infrastructure-investments.html",
+  "source": "GlobeNewswire"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "Power",
+  "title": "Amazon signs up for 1.9 GW of nuclear power",
+  "text": "The 20-year deal takes electricity from Vistra's Beaver Valley plant in Pennsylvania.",
+  "lat": 40.62,
+  "lon": -80.43,
+  "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026",
+  "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "Power",
+  "title": "Louisiana approves 5.3 GW of new power for Meta",
+  "text": "The generation is meant to supply Meta's campus in Richland Parish, which is still being built.",
+  "lat": 32.5,
+  "lon": -91.6,
+  "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026",
+  "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "Deal",
+  "title": "Blackstone buys into two Amazon campuses for $5 billion",
+  "text": "Its data centre trust now holds 75.1% of 13 new buildings in Indiana and Mississippi, with 647 MW between them.",
+  "lat": 41.7,
+  "lon": -86.47,
+  "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026",
+  "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Opened",
+  "title": "Oracle says its Abilene campus is finished",
+  "text": "The gigawatt-scale site in Texas, used by OpenAI, was completed ahead of schedule, according to the company.",
+  "lat": 32.5,
+  "lon": -99.79,
+  "url": "https://datacenterview.substack.com/p/data-center-view-december-16-2026",
+  "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Deal",
+  "title": "TeraWulf seeks $5.25 billion for a Kentucky campus",
+  "text": "The notes would pay for part of a site in Hawesville that Anthropic is leasing.",
+  "lat": 37.9,
+  "lon": -86.75,
+  "url": "https://datacenterview.substack.com/p/data-center-view-december-16-2026",
+  "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "Planned",
+  "title": "SpaceX plans a campus of up to 6 GW in Arizona",
+  "text": "The Cochise County project is put at $50 billion, with building targeted for spring 2027.",
+  "lat": 31.75,
+  "lon": -110.05,
+  "url": "https://www.aterio.io/monthly-reports/us-data-centers/2026-12",
+  "source": "Aterio"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "Planned",
+  "title": "Google announces a $17 billion campus in Georgia",
+  "text": "It would go up in Columbia County, near Augusta, with about 450 long-term jobs.",
+  "lat": 33.54,
+  "lon": -82.26,
+  "url": "https://deaudits.com/data-center-index/updates/",
+  "source": "Data Center Index"
+ }
+]
