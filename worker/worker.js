@@ -1,5 +1,5 @@
 // Serves one folder of the side-sites branch as a website.
-// Each folder has a manifest.json with the size and SHA-256 of every file. The Worker looks for a new manifest
+// tools/build.py writes dist/<site>/: compressed files named by their SHA-256, and a manifest.json that lists them. The Worker looks for a new manifest
 // at most every five minutes, when someone visits, checks every file, and only then switches over. If anything
 // is wrong it keeps serving the last good version. Needs: KV binding FILES; text bindings SITE, INDEX, CSP, GEO.
 const BASE = 'https://raw.githubusercontent.com/felixcoupe/felixcoupe.github.io/side-sites/', EVERY = 300000;
@@ -10,7 +10,7 @@ const head = env => ({ 'content-security-policy': env.CSP, 'x-content-type-optio
 const zip = t => /^(text|application)\//.test(t);
 async function refresh(env) {
   tried = Date.now();
-  const at = 'cur:' + env.SITE, cur = memo || await env.FILES.get(at, 'json'), r = await fetch(BASE + env.SITE + '/manifest.json', { cf: { cacheTtl: 60 } });
+  const at = 'cur:' + env.SITE, cur = memo || await env.FILES.get(at, 'json'), r = await fetch(BASE + 'dist/' + env.SITE + '/manifest.json', { cf: { cacheTtl: 60 } });
   if (!r.ok) throw new Error('manifest ' + r.status);
   const m = await r.json(), list = Object.entries(m.files || {});
   if (cur && cur.id === m.id) return memo = cur;
@@ -20,17 +20,16 @@ async function refresh(env) {
   for (const [path, f] of list) {
     if (!/^[\w.-]+$/.test(path) || !/^[0-9a-f]{64}$/.test(f.sha) || !TYPES[path.split('.').pop()]) throw new Error('bad entry ' + path);
     if (have.has('f:' + f.sha)) continue;
-    const g = await fetch(BASE + env.SITE + '/' + path, { cf: { cacheTtl: 0 } });
+    const g = await fetch(BASE + 'dist/' + env.SITE + '/' + f.sha);
     if (!g.ok) throw new Error(path + ' ' + g.status);
     const b = await g.arrayBuffer();
     if (hex(await crypto.subtle.digest('SHA-256', b)) !== f.sha) throw new Error('checksum ' + path);
-    const t = TYPES[path.split('.').pop()];
-    await env.FILES.put('f:' + f.sha, zip(t) ? await new Response(new Blob([b]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer() : b);
+    await env.FILES.put('f:' + f.sha, b);
   }
   await env.FILES.put(at, JSON.stringify(m));
   return memo = m;
 }
-const update = env => busy ||= refresh(env).catch(e => { console.error(env.SITE, e.message); env.err = e.message; return null; }).finally(() => busy = null);
+const update = env => busy ||= refresh(env).catch(e => { console.error(env.SITE, e.message); return null; }).finally(() => busy = null);
 export default { async fetch(req, env, ctx) {
   const u = new URL(req.url), idx = env.INDEX === 'yes', H = head(env);
   if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { ...H, allow: 'GET, HEAD' } });
