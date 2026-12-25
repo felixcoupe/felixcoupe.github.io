@@ -16,5 +16,6 @@ A CSV can also be a saved web_fetch result (JSON with `full_content`): name it a
 - `edits.json`: corrections found in the news, applied last. `set` changes a site by id, `add` adds one, `"drop": true` removes one. Fields: `n` name, `o` owner, `mw`, `st` (0 running, 1 being built, 2 approved, 3 proposed), `yr` opened, `ex` due, `an` announced, `u` source link, `la`, `lo`, `ap` 1 if the place is only the town. An added site also needs an `id` that starts with `n-`.
 - `epoch-coords.txt`: name, MW, owner, users, place, country, latitude, longitude. The MW is only a fallback.
 - `osm-extra.json`: building outlines and start years from OpenStreetMap. `natural-earth.json`: city names and borders.
+- `countries.py`: makes `data-centre-map/countries.json`, the drawn globe. Only needed if the borders change.
 - `data-centre-map/news.json`: the News tab, newest first.
 - `data-centre-map/logos.json`: optional, `{"Owner name": "file.svg"}` for logo files Felix has permission to use. Never add one yourself.
