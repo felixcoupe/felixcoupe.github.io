@@ -1,6 +1,6 @@
 {
- "id": "4d6780be8f81a613",
- "made": "2026-12-25T08:56Z",
+ "id": "d6554a02328185d9",
+ "made": "2026-12-25T09:02Z",
  "count": 8901,
  "files": {
   "app.js": {
@@ -16,8 +16,8 @@
    "size": 59798
   },
   "buildings.json": {
-   "sha": "ceeffca5859de7dc8988afa7c1eeeb50e25145d483c520a4e56883c2374448d0",
-   "size": 161914
+   "sha": "20a08f8ce2216d562c9665f6a814bb8824f286e0969192940b8a5cbfeee8faef",
+   "size": 163307
   },
   "campus-s.webp": {
    "sha": "c4704f50f5a7d6c28d3b689f09945bf5baa96d7068249e24b8f3bf8c968a7f34",
@@ -88,8 +88,8 @@
    "size": 45438
   },
   "sites.json": {
-   "sha": "88c1e5850b4e1643410d8aa3640fb79a2e0ad9be33fb28b903a7486773d7a150",
-   "size": 331143
+   "sha": "af99528ade5c56a267aa802cf7d0b8613e80864bf99252053bc1ae426f14c2e8",
+   "size": 331150
   },
   "style.css": {
    "sha": "6ca04b9cbd7b04291d1c598028d55f819553f5505e03657418252dd9d360919e",

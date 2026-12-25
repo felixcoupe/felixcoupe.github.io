@@ -410,7 +410,7 @@ let all=false;const own=()=>{const f=$('#q-find').value.trim().toLowerCase().nor
 $('#q-find').oninput=own;$('#more').onclick=()=>{all=true;own()};$('#owners').onclick=e=>{const b=e.target.closest('button');if(!b)return;const u=b.nextElementSibling;u.hidden=!u.hidden;b.setAttribute('aria-expanded',!u.hidden)};own();
 
 /* ---- scroll ---- */
-const fields=[world,prov],story=$('#story'),rules=$('.rules'),gs=$$('.g'),scan=$('.scan'),links=$$('#nav a'),grow=$$('.grow');
+const fields=[world,prov],story=$('#story'),rules=$('.rules'),gs=$$('.g'),scan=$('.scan'),links=$$('#nav a[href^="#"]'),grow=$$('.grow');
 function onScroll(){const y=scrollY,vh=innerHeight;
   fields.forEach(f=>f.scroll());
   const rr=rules.getBoundingClientRect(),q=clamp(-rr.top/(rr.height-vh)),yr=Y0+clamp(q*1.08-.02)*(Y1-Y0)*.999;

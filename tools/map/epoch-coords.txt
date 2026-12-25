@@ -1,0 +1,84 @@
+Colossus 2|1246|SpaceXAI|SpaceXAI, Anthropic, Cursor, Reflection|Memphis, Tennessee|United States|35.01|-90.04
+New Carlisle|1037|Amazon|Anthropic|New Carlisle, Indiana|United States|41.70|-86.47
+Prometheus|833|Meta|Meta|New Albany, Ohio|United States|40.07|-82.76
+Stargate Abilene|824|Oracle|OpenAI|Abilene, Texas|United States|32.50|-99.79
+Fairwater Atlanta|636|Microsoft|OpenAI, Microsoft|Fayetteville, Georgia|United States|33.44|-84.52
+DayOne Nusajaya|473|||Johor Bahru|Malaysia|1.44|103.62
+DayOne Kempas|422|||Johor Bahru|Malaysia|1.54|103.70
+Fairwater Wisconsin|369|Microsoft|OpenAI, Microsoft|Mount Pleasant, Wisconsin|United States|42.68|-87.93
+Google Pryor (North)|368|Google|Google DeepMind|Pryor, Oklahoma|United States|36.24|-95.33
+Colossus 1|340|SpaceXAI|Anthropic|Memphis, Tennessee|United States|35.06|-90.16
+Google New Albany|333|Google|Google DeepMind|New Albany, Ohio|United States|40.06|-82.72
+Google Columbus|303|Google|Google DeepMind|Columbus, Ohio|United States|39.88|-83.00
+Amazon Madison|284|Amazon|Anthropic|Canton, Mississippi|United States|32.57|-90.07
+CoreWeave Denton|262|CoreWeave|OpenAI|Denton, Texas|United States|33.21|-97.23
+Bridge MY06|243|ByteDance|ByteDance|Sedenak, Johor|Malaysia|1.72|103.53
+QTS Richmond 1|238|||Sandston, Virginia|United States|37.52|-77.29
+Google Bristow|238|Google|Google DeepMind|Bristow, Virginia|United States|38.73|-77.56
+Google Council Bluffs (East)|237|Google|Google DeepMind|Council Bluffs, Iowa|United States|41.17|-95.80
+Google Omaha|237|Google|Google DeepMind|Omaha, Nebraska|United States|41.34|-96.09
+Google Papillion|237|Google|Google DeepMind|Papillion, Nebraska|United States|41.10|-96.13
+Amazon Ridgeland|228|Amazon|Anthropic|Ridgeland, Mississippi|United States|32.40|-90.13
+VNET Ulanqab|221|ByteDance|ByteDance|Ulanqab, Inner Mongolia|China|41.03|113.10
+Huawei Horinger|216|Huawei||Horinger, Inner Mongolia|China|40.38|111.82
+AWS New Albany|213|Amazon||New Albany, Ohio|United States|40.11|-82.68
+Anthropic Lake Mariner|210|AI XPV Platform|Anthropic|Barker, New York|United States|43.36|-78.60
+Microsoft Goodyear|202|Microsoft|OpenAI, Microsoft|Goodyear, Arizona|United States|33.41|-112.36
+Stargate UAE|200|G42|OpenAI|Abu Dhabi|United Arab Emirates|24.35|54.55
+Huawei Wuhu|197|Huawei||Wuhu, Anhui|China|31.35|118.40
+Project Osmium|190|Microsoft|OpenAI|Cumming, Iowa|United States|41.53|-93.79
+Google Mesa|183|Google||Mesa, Arizona|United States|33.35|-111.66
+Google Richmond 2|180|||Sandston, Virginia|United States|37.50|-77.26
+Meta Hillsboro 2|180|Meta|Meta|Hillsboro, Oregon|United States|45.55|-122.93
+Meta Rosemount|178|Meta|Meta|Rosemount, Minnesota|United States|44.74|-93.07
+Meta Jeffersonville|178|Meta|Meta|Jeffersonville, Indiana|United States|38.36|-85.67
+Meta Temple|178|Meta|Meta|Temple, Texas|United States|31.14|-97.39
+Google Fort Wayne|173|Google|Google DeepMind|Fort Wayne, Indiana|United States|40.99|-85.05
+Alibaba Zhangbei|169|Alibaba||Zhangbei, Hebei|China|41.15|114.70
+Google Storey County|161|Google|Google DeepMind|Storey County, Nevada|United States|39.53|-119.44
+Google Red Oak|154|Google||Red Oak, Texas|United States|32.53|-96.81
+Google The Dalles|154|Google||The Dalles, Oregon|United States|45.63|-121.20
+Meta Montgomery|153|Meta|Meta|Montgomery, Alabama|United States|32.30|-86.40
+Meta Kuna|152|Meta|Meta|Kuna, Idaho|United States|43.45|-116.35
+Meta Cheyenne|152|Meta|Meta|Cheyenne, Wyoming|United States|41.11|-104.87
+Meta Huntsville|146|Meta|Meta|Toney, Alabama|United States|34.84|-86.70
+QTS Richmond 3|144|||Sandston, Virginia|United States|37.48|-77.24
+Google Lincoln|141|Google||Lincoln, Nebraska|United States|40.87|-96.62
+Google Lancaster|137|Google||Lancaster, Ohio|United States|39.74|-82.66
+Meta Eagle Mountain|133|Meta|Meta|Eagle Mountain, Utah|United States|40.28|-112.04
+CoreWeave Helios|132|CoreWeave|OpenAI|Afton, Texas|United States|33.77|-100.80
+Meta Aiken|129|Meta|Meta|Trenton, South Carolina|United States|33.70|-81.84
+Meta Los Lunas|118|Meta|Meta|Los Lunas, New Mexico|United States|34.80|-106.77
+YTL Johor|113|||Kulai, Johor|Malaysia|1.66|103.58
+AWS Berwick|108|Amazon|Anthropic|Berwick, Pennsylvania|United States|41.09|-76.15
+Google Kansas City East|105|Google||Kansas City, Missouri|United States|39.15|-94.45
+Google Midlothian|103|Google||Midlothian, Texas|United States|32.44|-97.02
+Google Waltham Cross|88|Google|Google DeepMind|Cheshunt, England|United Kingdom|51.69|-0.03
+Meta Gallatin|87|Meta|Meta|Gallatin, Tennessee|United States|36.37|-86.42
+CoreWeave Chester|82|CoreWeave|OpenAI|Chester, Virginia|United States|37.34|-77.37
+Meta Sarpy|80|Meta|Meta|Springfield, Nebraska|United States|41.07|-96.16
+Google Arcola|77|Google||Sterling, Virginia|United States|38.94|-77.53
+Oracle Batam|72|Oracle|Tencent|Batam|Indonesia|1.13|104.05
+CoreWeave Ellendale|68|CoreWeave|OpenAI|Ellendale, North Dakota|United States|46.00|-98.53
+CoreWeave Marble|65|CoreWeave|OpenAI|Marble, North Carolina|United States|35.17|-83.92
+Stream Phoenix|64|||Goodyear, Arizona|United States|33.42|-112.33
+Core42 Lake Mariner|58|Core42|G42|Barker, New York|United States|43.35|-78.62
+Nebius New Jersey|50|Nebius|Microsoft|Vineland, New Jersey|United States|39.45|-75.03
+Microsoft SAT14|47|Microsoft||San Antonio, Texas|United States|29.47|-98.69
+CoreWeave Norway|42|CoreWeave|OpenAI|Øvrebø|Norway|58.28|7.87
+Southgate Melbourne|41|Firmus||Melbourne|Australia|-37.82|144.96
+Sines Data Campus|33|Nscale|Microsoft|Sines|Portugal|37.95|-8.80
+Vantage TX1|32|||San Antonio, Texas|United States|29.43|-98.71
+Mistral Bruyères-le-Châtel|31|Mistral AI|Mistral AI|Bruyères-le-Châtel|France|48.59|2.19
+CoreWeave Dalton|28|CoreWeave|OpenAI|Dalton, Georgia|United States|34.72|-84.96
+xAI Atlanta|17|SpaceXAI|SpaceXAI|Atlanta, Georgia|United States|33.77|-84.42
+Nscale Keflavik|5|Nscale||Keflavík|Iceland|63.97|-22.57
+Meta Hyperion|0|Meta|Meta|Richland Parish, Louisiana|United States|32.50|-91.60
+Stargate Michigan|0||OpenAI|Michigan|United States|42.17|-83.80
+Stargate Shackelford|0||OpenAI|Shackelford County, Texas|United States|32.74|-99.35
+Stargate Milam|0||OpenAI|Milam County, Texas|United States|30.79|-96.98
+Stargate New Mexico|0||OpenAI|New Mexico|United States|31.85|-106.65
+Stargate Lordstown|0||OpenAI|Lordstown, Ohio|United States|41.17|-80.86
+Stargate Wisconsin|0||OpenAI|Wisconsin|United States|43.39|-87.88
+Microsoft Narvik|0|Microsoft||Narvik|Norway|68.44|17.43
+EcoDataCenter 2|0|EcoDataCenter||Sweden|Sweden|60.48|15.44
