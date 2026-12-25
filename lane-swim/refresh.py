@@ -1,9 +1,11 @@
 """Rebuilds pools.json for the Montreal lane swim finder.
 usage: python3 refresh.py OLD_pools.json OUT_pools.json TODAY(YYYY-MM-DD, Montreal) PAGES.json [PAGES.json ...] [--edits edits.json]
 PAGES.json: saved results of a page fetch: {"results":[{"url","full_content","acquired_at"}]}.
-edits.json: {"<pool id>":{"closed":[dates to add],"open":[dates to take off closed],"note":[en,fr],"shut":[en,fr]|null,"s":[rows],"thru":date,"copy":date}}, applied last.
+edits.json: {"<pool id>":{"closed":[dates to add],"open":[dates to take off closed],"note":[en,fr],"shut":[en,fr]|null,"s":[rows],"thru":date,"copy":date,"price":n,"cost":[en,fr]}}, applied last.
 A row of "s": [from,to,weekdays "1".."7",start,end,kind,lanes,who]. kind: lane = lane swimming, open = open swim with lanes, ask = adult swim, lanes not mentioned.
-lanes: "3", "5+", "2-5" or "" when the page gives no number. who: "16+", "A" adults, "" everyone. "off": single swims cancelled, as "date start-end".
+lanes: "3", "5+", "2-5" or "" when the page gives no number. who: "16+", "A" adults, "W" women only, "M" men only, "" everyone.
+Pools with "own":1 are not on montreal.ca. Their pages differ, so read them by hand and give their rows in edits.json. "see" pools are links only.
+ac: pub or priv. price: one adult visit for a Montreal resident, 0 free, null when the page doesn't say. cost: [en,fr] shown in place of the price. "off": single swims cancelled, as "date start-end".
 Prints what changed and the notices to read. It never guesses: a pool that it cannot read keeps its old times and date."""
 import json,re,sys
 from datetime import date,timedelta
@@ -81,7 +83,7 @@ def rows(i,L,today):
 def main():
     av=sys.argv[1:];ed={}
     if '--edits' in av:k=av.index('--edits');ed=json.load(open(av[k+1]));av=av[:k]
-    old,out,today,*files=av;P=json.load(open(old));new={}
+    old,out,today,*files=av;P=json.load(open(old));N0=len(P);new={}
     for f in files:
         for r in json.load(open(f))['results']:
             i=r['url'].rstrip('/').split('/')[-1]
@@ -89,7 +91,8 @@ def main():
     for p in P:
         i=p['id'];was=json.dumps(p.get('s'));r=new.get(i);say=[]
         p['closed']=[x for x in p.get('closed',[]) if x>=today]
-        if not r:say.append('NOT FETCHED')
+        if p.get('own'):say.append('NOT A CITY PAGE: read it yourself and use --edits'+(f' (times end {p["thru"]})' if p.get('s') else ''))
+        elif not r:say.append('NOT FETCHED')
         elif p.get('see'):pass
         else:
             c=r['full_content'];got=r['acquired_at'][:10]
@@ -125,7 +128,7 @@ def main():
         if json.dumps(p.get('s'))!=was:say.insert(0,f'TIMES CHANGED ({len(p.get("s") or [])} rows, posted to {p.get("thru")})')
         print(i,'|',p.get('closed',''),'|',' ; '.join(say) or 'same')
     bad=[(p['id'],x) for p in P for x in p.get('s') or [] if len(x)!=8 or x[3]>=x[4] or x[0]>x[1] or not re.fullmatch('[1-7]+',x[2]) or x[5] not in('lane','open','ask')]
-    assert len(P)>=41 and not bad,bad
+    assert len(P)==N0>=41 and not bad,bad
     def n(d):return sum(1 for p in P if d not in p.get('closed',[]) and any(x[0]<=d<=x[1] and str(iso(d).isoweekday()) in x[2] for x in p.get('s') or []))
     print('POOLS WITH A SWIM, NEXT 14 DAYS:',{plus(today,k):n(plus(today,k)) for k in range(14)})
     open(out,'w').write('[\n'+',\n'.join(json.dumps(p,ensure_ascii=False,separators=(',',':')) for p in P)+'\n]\n')

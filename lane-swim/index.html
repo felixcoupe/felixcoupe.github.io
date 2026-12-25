@@ -3,42 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Montreal lane swim finder: pool times today</title>
-<meta name="description" content="Find lane swimming at Montreal’s public indoor pools: times, number of lanes and distance, day by day.">
+<title>Montreal lane swim map: pools, times and prices</title>
+<meta name="description" content="See Montreal’s public and private pools on a map. Filter by day, time, price and how far you want to travel.">
 <link rel="canonical" href="https://montreallaneswim.com/">
 <link rel="alternate" hreflang="en" href="https://montreallaneswim.com/">
 <link rel="alternate" hreflang="fr" href="https://montreallaneswim.com/fr/">
 <link rel="alternate" hreflang="x-default" href="https://montreallaneswim.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Montreal lane swim finder: pool times today">
-<meta property="og:description" content="Find lane swimming at Montreal’s public indoor pools: times, number of lanes and distance, day by day.">
+<meta property="og:title" content="Montreal lane swim map: pools, times and prices">
+<meta property="og:description" content="See Montreal’s public and private pools on a map. Filter by day, time, price and how far you want to travel.">
 <meta property="og:url" content="https://montreallaneswim.com/">
 <meta property="og:image" content="https://montreallaneswim.com/share.png">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a6577">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#091721" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/archivo.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre-5.24.2/maplibre-gl.css">
 <link rel="stylesheet" href="style.css">
-<link rel="preload" href="pools.json" as="fetch" crossorigin>
 </head>
 <body>
-<header><div class="w"><div class="top"><p id="brand">Montreal lane swim finder</p><a id="lang" href="fr/" hreflang="fr" lang="fr">Français</a></div>
-<h1 id="head">Finding the next lane swim</h1><p id="sub">Reading the pool timetables.</p></div>
-<svg class="pool" viewBox="0 0 1200 112" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#1fa3b0"/><stop offset="1" stop-color="#46c4c6"/></linearGradient>
-<g id="s"><path d="M-64 0q9-5 18 0t18 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/><path d="M-26-4l-16-3v14l16-3z" fill="#c98f6b"/><rect x="-28" y="-7" width="30" height="14" rx="7" fill="#d9a27e"/><path d="M-4-6q14-13 26-8M-8 6q-10 10-20 7" fill="none" stroke="#d9a27e" stroke-width="5.500" stroke-linecap="round"/><circle cx="8" r="8" fill="var(--c)"/><path d="M4-6a8 8 0 0 1 10 1" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/></g></defs>
-<rect width="1200" height="112" fill="url(#g)"/>
-<g stroke="#0a6577" stroke-opacity=".38" stroke-width="7"><path d="M0 19h1200M0 56h1200M0 93h1200"/></g>
-<g stroke-width="6" stroke-linecap="round" fill="none"><path d="M0 37.500h1200M0 74.500h1200" stroke="#fff" stroke-dasharray="7 9"/><path d="M0 37.500h1200M0 74.500h1200" stroke="#e2473a" stroke-dasharray="7 41"/></g>
-<g class="sw"><use href="#s" y="19" style="--c:#e2473a"/></g><g class="sw b"><use href="#s" x="-40" y="56" style="--c:#fff"/></g><g class="sw c"><use href="#s" y="93" style="--c:#ffd84d"/></g></svg></header>
-<main class="w"><div id="days" role="group" aria-label="Day"></div>
-<div class="ctl"><select id="time" aria-label="Time of day"></select><select id="from" aria-label="Start from"></select></div>
-<div class="ctl key" id="key"></div><p id="warn" hidden></p>
-<section><div class="bh"><h2 id="bt"></h2><p id="bc"></p></div><div class="ax" id="ax" aria-hidden="true"></div><div id="board"></div></section>
-<section class="two" id="rest"></section></main>
-<footer><div class="w" id="foot"></div></footer>
-<noscript><p class="w">Turn on JavaScript to see the times, or go to <a href="https://montreal.ca/lieux?mtl_content.lieux.type.code=PISI">montreal.ca</a>.</p></noscript>
+<header><p id="brand">Montreal lane swim finder</p><a id="lang" href="fr/" hreflang="fr" lang="fr">Français</a></header>
+<div class="find"><div class="go1w"><div class="go1"><button id="from" type="button" aria-expanded="false" aria-controls="box"><b>Set where you start</b></button><button id="clear" type="button" hidden>Clear</button></div>
+<div id="box" hidden><form id="find"><input id="q" list="names" autocomplete="street-address" enterkeyhint="search" aria-label="Address, postal code or metro" placeholder="Address, postal code or metro"><button type="submit">Find</button></form><datalist id="names"></datalist>
+<div class="ways"><button class="btn" id="here" type="button">Use my location</button><button class="btn" id="tap" type="button">Tap the map</button></div><p id="msg" role="status"></p></div></div>
+<div class="cells"><label class="cell"><span>Day</span><b>&nbsp;</b><select id="day"></select></label><label class="cell"><span>Time</span><b>&nbsp;</b><select id="time"></select></label><label class="cell"><span>Price</span><b>&nbsp;</b><select id="price"></select></label><label class="cell"><span>Pools</span><b>&nbsp;</b><select id="ac"></select></label><label class="cell"><span>Getting there</span><b>&nbsp;</b><select id="by"></select></label><label class="cell"><span>Within</span><b>&nbsp;</b><select id="max"></select></label></div>
+<div class="ans" aria-live="polite"><h1 id="head">Montreal lane swims</h1><p id="sub">Reading the pool timetables.</p></div></div>
+<div class="wrap"><div id="stage"><p id="off">The map couldn’t start in this browser. Every pool is in the list below.</p><div id="map"></div><div class="leg"><div><i class="dot"></i>Public, free or low cost</div><div><i class="dot priv"></i>Private club, YMCA or university</div><div><i class="dot ring"></i>Ring: times on its own site</div><div id="tall" hidden>Taller: more lane time that day</div></div><button id="flat" type="button" aria-pressed="false" aria-label="Tilt the map into 3D">3D</button><p id="hint" role="status" hidden></p><section id="card" hidden aria-label="Selected pool"></section></div>
+<main><div class="bh"><h2 id="bt"></h2><p id="bc"></p></div><div class="key" id="key" role="group" aria-label="Kinds of swim to show"></div><p id="warn" hidden></p><div class="ax" id="ax" aria-hidden="true" hidden></div><div id="board"></div>
+<section class="two" id="rest"></section></main></div>
+<footer id="foot"></footer>
+<noscript><p style="padding:16px">Turn on JavaScript to see the map and times, or go to <a href="https://montreal.ca/lieux?mtl_content.lieux.type.code=PISI">montreal.ca</a>.</p></noscript>
+<script src="vendor/maplibre-5.24.2/maplibre-gl-csp.js"></script>
+<script src="map.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
