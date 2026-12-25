@@ -138,6 +138,6 @@ def build(mode):
     occ=np.zeros((int(h)+90,int(w)+90),np.uint8)
     for x,y,n,_ in pos:assert not occ[y:y+n,x:x+n].any();occ[y:y+n,x:x+n]=1
     T_=[[tall[e][0]-(int(Q[e][0])-x0),tall[e][1]-(int(Q[e][1])-y0)] for e in range(len(boards))];T_=[[int(v) for v in q] for q in T_]
-    json.dump(dict(id=zlib.crc32('|'.join(r[0] for r in S).encode()),w=round(w+4),h=round(h+4),tw=int(lim+8),th=int(TH),tall=T_,c=which,n=len(S),p=[v for q in pos for v in q[:2]],s=[q[2]*(1 if q[3] else -1) for q in pos],f=F),open(D+f'view-{mode}.json','w'),ensure_ascii=False,separators=(',',':'))
+    json.dump(dict(id=zlib.crc32(json.dumps([[r[0],r[1],r[2],r[8],r[10]] for r in S]).encode()),w=round(w+4),h=round(h+4),tw=int(lim+8),th=int(TH),tall=T_,c=which,n=len(S),p=[v for q in pos for v in q[:2]],s=[q[2]*(1 if q[3] else -1) for q in pos],f=F),open(D+f'view-{mode}.json','w'),ensure_ascii=False,separators=(',',':'))
     print(mode,round(w),'x',round(h),'plots',len(pos),'plot area',int(occ.sum()),'seconds',round(time.time()-t),os.path.getsize(D+f'view-{mode}.json')//1024,'KB')
 for m in [a for a in sys.argv[1:] if a in UNIT] or UNIT:build(m)
