@@ -1,0 +1,619 @@
+{
+"China": [
+"CHN"
+],
+"United States": [
+"USA"
+],
+"India": [
+"IND"
+],
+"Russia": [
+"RUS"
+],
+"Indonesia": [
+"IDN"
+],
+"Brazil": [
+"BRA"
+],
+"Iran": [
+"IRN"
+],
+"Japan": [
+"JPN"
+],
+"Saudi Arabia": [
+"SAU"
+],
+"Canada": [
+"CAN"
+],
+"International Shipping": [],
+"Mexico": [
+"MEX"
+],
+"South Korea": [
+"KOR"
+],
+"Germany": [
+"DEU"
+],
+"International Aviation": [],
+"Türkiye": [
+"TUR"
+],
+"Australia": [
+"AUS"
+],
+"Viet Nam": [
+"VNM"
+],
+"Pakistan": [
+"PAK"
+],
+"South Africa": [
+"ZAF"
+],
+"Iraq": [
+"IRQ"
+],
+"Thailand": [
+"THA"
+],
+"Egypt": [
+"EGY"
+],
+"France and Monaco": [
+"FRA"
+],
+"United Kingdom": [
+"GBR"
+],
+"Nigeria": [
+"NGA"
+],
+"Kazakhstan": [
+"KAZ"
+],
+"Italy, San Marino and the Holy See": [
+"ITA"
+],
+"Argentina": [
+"ARG"
+],
+"Poland": [
+"POL"
+],
+"Malaysia": [
+"MYS"
+],
+"Taiwan": [
+"TWN"
+],
+"Spain and Andorra": [
+"ESP"
+],
+"United Arab Emirates": [
+"ARE"
+],
+"Philippines": [
+"PHL"
+],
+"Algeria": [
+"DZA"
+],
+"Bangladesh": [
+"BGD"
+],
+"Uzbekistan": [
+"UZB"
+],
+"Ukraine": [
+"UKR"
+],
+"Colombia": [
+"COL"
+],
+"Ethiopia": [
+"ETH"
+],
+"Venezuela": [
+"VEN"
+],
+"Kuwait": [
+"KWT"
+],
+"Qatar": [
+"QAT"
+],
+"Netherlands": [
+"NLD"
+],
+"Oman": [
+"OMN"
+],
+"Myanmar": [
+"MMR"
+],
+"Sudan and South Sudan": [
+"SDN",
+"SSD"
+],
+"Turkmenistan": [
+"TKM"
+],
+"Libya": [
+"LBY"
+],
+"Chile": [
+"CHL"
+],
+"Morocco": [
+"MAR"
+],
+"Kenya": [
+"KEN"
+],
+"Mongolia": [
+"MNG"
+],
+"Belgium": [
+"BEL"
+],
+"Peru": [
+"PER"
+],
+"Tanzania": [
+"TZA"
+],
+"Czechia": [
+"CZE"
+],
+"Chad": [
+"TCD"
+],
+"Romania": [
+"ROU"
+],
+"North Korea": [
+"PRK"
+],
+"Belarus": [
+"BLR"
+],
+"Israel and Palestine": [
+"ISR",
+"PSE"
+],
+"New Zealand": [
+"NZL"
+],
+"Singapore": [
+"SGP"
+],
+"Greece": [
+"GRC"
+],
+"Angola": [
+"AGO"
+],
+"Austria": [
+"AUT"
+],
+"Ecuador": [
+"ECU"
+],
+"Bahrain": [
+"BHR"
+],
+"Serbia and Montenegro": [
+"SRB",
+"MNE"
+],
+"Bolivia": [
+"BOL"
+],
+"Uganda": [
+"UGA"
+],
+"Cambodia": [
+"KHM"
+],
+"Azerbaijan": [
+"AZE"
+],
+"Hungary": [
+"HUN"
+],
+"Democratic Republic of the Congo": [
+"COD"
+],
+"Ireland": [
+"IRL"
+],
+"Sweden": [
+"SWE"
+],
+"Portugal": [
+"PRT"
+],
+"Norway": [
+"NOR"
+],
+"Dominican Republic": [
+"DOM"
+],
+"Ghana": [
+"GHA"
+],
+"Mali": [
+"MLI"
+],
+"Bulgaria": [
+"BGR"
+],
+"Finland": [
+"FIN"
+],
+"Niger": [
+"NER"
+],
+"Tunisia": [
+"TUN"
+],
+"Syria": [
+"SYR"
+],
+"Uruguay": [
+"URY"
+],
+"Nepal": [
+"NPL"
+],
+"Zambia": [
+"ZMB"
+],
+"Switzerland and Liechtenstein": [
+"CHE"
+],
+"Paraguay": [
+"PRY"
+],
+"Côte d’Ivoire": [
+"CIV"
+],
+"Zimbabwe": [
+"ZWE"
+],
+"Guatemala": [
+"GTM"
+],
+"Laos": [
+"LAO"
+],
+"Cameroon": [
+"CMR"
+],
+"Jordan": [
+"JOR"
+],
+"Yemen": [
+"YEM"
+],
+"Hong Kong": [
+"HKG"
+],
+"Slovakia": [
+"SVK"
+],
+"Mozambique": [
+"MOZ"
+],
+"Somalia": [
+"SOM"
+],
+"Cuba": [
+"CUB"
+],
+"Denmark": [
+"DNK"
+],
+"Burkina Faso": [
+"BFA"
+],
+"Madagascar": [
+"MDG"
+],
+"Senegal": [
+"SEN"
+],
+"Trinidad and Tobago": [
+"TTO"
+],
+"Afghanistan": [
+"AFG"
+],
+"Sri Lanka": [
+"LKA"
+],
+"Guinea": [
+"GIN"
+],
+"Croatia": [
+"HRV"
+],
+"Bosnia and Herzegovina": [
+"BIH"
+],
+"Honduras": [
+"HND"
+],
+"Kyrgyzstan": [
+"KGZ"
+],
+"Congo": [
+"COG"
+],
+"Tajikistan": [
+"TJK"
+],
+"Malawi": [
+"MWI"
+],
+"Lebanon": [
+"LBN"
+],
+"Benin": [
+"BEN"
+],
+"Panama": [
+"PAN"
+],
+"Gabon": [
+"GAB"
+],
+"Lithuania": [
+"LTU"
+],
+"Nicaragua": [
+"NIC"
+],
+"Georgia": [
+"GEO"
+],
+"Mauritania": [
+"MRT"
+],
+"Costa Rica": [
+"CRI"
+],
+"Slovenia": [
+"SVN"
+],
+"El Salvador": [
+"SLV"
+],
+"Puerto Rico": [
+"PRI"
+],
+"Estonia": [
+"EST"
+],
+"Central African Republic": [
+"CAF"
+],
+"Papua New Guinea": [
+"PNG"
+],
+"Botswana": [
+"BWA"
+],
+"Namibia": [
+"NAM"
+],
+"Haiti": [
+"HTI"
+],
+"Brunei": [
+"BRN"
+],
+"Moldova": [
+"MDA"
+],
+"Togo": [
+"TGO"
+],
+"Latvia": [
+"LVA"
+],
+"Armenia": [
+"ARM"
+],
+"Guyana": [
+"GUY"
+],
+"North Macedonia": [
+"MKD"
+],
+"Jamaica": [
+"JAM"
+],
+"Rwanda": [
+"RWA"
+],
+"Cyprus": [
+"CYP"
+],
+"Sierra Leone": [
+"SLE"
+],
+"Albania": [
+"ALB"
+],
+"Equatorial Guinea": [
+"GNQ"
+],
+"Burundi": [
+"BDI"
+],
+"Luxembourg": [
+"LUX"
+],
+"Mauritius": [
+"MUS"
+],
+"New Caledonia": [
+"NCL"
+],
+"Eritrea": [
+"ERI"
+],
+"Liberia": [
+"LBR"
+],
+"Iceland": [
+"ISL"
+],
+"Suriname": [
+"SUR"
+],
+"Fiji": [
+"FJI"
+],
+"Eswatini": [
+"SWZ"
+],
+"Bhutan": [
+"BTN"
+],
+"Guinea-Bissau": [
+"GNB"
+],
+"Lesotho": [
+"LSO"
+],
+"Réunion": [],
+"Djibouti": [
+"DJI"
+],
+"Malta": [
+"MLT"
+],
+"Maldives": [
+"MDV"
+],
+"Macao": [
+"MAC"
+],
+"Bahamas": [
+"BHS"
+],
+"The Gambia": [
+"GMB"
+],
+"Timor-Leste": [
+"TLS"
+],
+"Palau": [
+"PLW"
+],
+"Curaçao": [
+"CUW"
+],
+"Guadeloupe": [],
+"French Polynesia": [
+"PYF"
+],
+"Martinique": [],
+"Seychelles": [
+"SYC"
+],
+"Barbados": [
+"BRB"
+],
+"Cabo Verde": [
+"CPV"
+],
+"Belize": [
+"BLZ"
+],
+"Comoros": [
+"COM"
+],
+"Western Sahara": [
+"ESH"
+],
+"Greenland": [
+"GRL"
+],
+"Vanuatu": [
+"VUT"
+],
+"French Guiana": [],
+"Aruba": [
+"ABW"
+],
+"Solomon Islands": [
+"SLB"
+],
+"Samoa": [
+"WSM"
+],
+"Saint Lucia": [
+"LCA"
+],
+"Cayman Islands": [
+"CYM"
+],
+"Antigua and Barbuda": [
+"ATG"
+],
+"Tonga": [
+"TON"
+],
+"Bermuda": [
+"BMU"
+],
+"Gibraltar": [],
+"Grenada": [
+"GRD"
+],
+"São Tomé and Príncipe": [
+"STP"
+],
+"Turks and Caicos Islands": [
+"TCA"
+],
+"Falkland Islands": [
+"FLK"
+],
+"Saint Kitts and Nevis": [
+"KNA"
+],
+"Saint Vincent and the Grenadines": [
+"VCT"
+],
+"Dominica": [
+"DMA"
+],
+"Cook Islands": [
+"COK"
+],
+"British Virgin Islands": [
+"VGB"
+],
+"Kiribati": [
+"KIR"
+],
+"Faroes": [
+"FRO"
+],
+"Saint Pierre and Miquelon": [
+"SPM"
+],
+"Anguilla": [
+"AIA"
+],
+"Saint Helena, Ascension and Tristan da Cunha": []
+}
