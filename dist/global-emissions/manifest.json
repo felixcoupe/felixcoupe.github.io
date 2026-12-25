@@ -1,0 +1,31 @@
+{
+ "id": "a9b5768f4357199b",
+ "made": "2026-12-25T09:00Z",
+ "count": 0,
+ "files": {
+  "dash.css": {
+   "sha": "4f520458fd467987bc2fe37898a80f43b07b0daf2388726aaf2af5002df0c348",
+   "size": 3374
+  },
+  "dash.js": {
+   "sha": "9028276e84ac1bddc469e6ce7f656f7a1f47f404222b8c2e922fa4b513ce23ee",
+   "size": 9113
+  },
+  "index.html": {
+   "sha": "42edd4f3a63fac96a778b64776219b73ecad305398e3be3b14e33894e1246288",
+   "size": 1399
+  },
+  "quebec.json": {
+   "sha": "66b4ef24c613f2ddaad0fd820fc31601f91cecac5d6882a6fd588bdcd25566a6",
+   "size": 36293
+  },
+  "story.html": {
+   "sha": "1fcd5a2a534891180585851a0327776bcecfcbf3312a52e413c5927006406ffd",
+   "size": 22332
+  },
+  "world.json": {
+   "sha": "7e6c3a48fc36c7686937046fc53910c7d78251678d9390f5d4633555816c3a42",
+   "size": 54032
+  }
+ }
+}
