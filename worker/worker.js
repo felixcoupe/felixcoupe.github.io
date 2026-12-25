@@ -6,7 +6,7 @@ const BASE = 'https://raw.githubusercontent.com/felixcoupe/felixcoupe.github.io/
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', json: 'application/json; charset=utf-8', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', txt: 'text/plain; charset=utf-8' };
 let memo = null, tried = 0, busy = null;
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
-const head = env => ({ 'content-security-policy': env.CSP, 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'permissions-policy': `camera=(), microphone=(), geolocation=(${env.GEO === 'yes' ? 'self' : ''})`, 'strict-transport-security': 'max-age=31536000' });
+const head = env => ({ 'content-security-policy': env.CSP, 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'permissions-policy': 'camera=(), microphone=(), geolocation=(' + (env.GEO === 'yes' ? 'self' : '') + ')', 'strict-transport-security': 'max-age=31536000' });
 const zip = t => /^(text|application)\//.test(t);
 async function refresh(env) {
   tried = Date.now();
@@ -41,7 +41,7 @@ export default { async fetch(req, env, ctx) {
     if (u.pathname === '/health') return Response.json({ ok: true, site: env.SITE, version: m.id, made: m.made, count: m.count, files: Object.keys(m.files).length }, { headers: { ...H, 'cache-control': 'no-store' } });
     const p = u.pathname === '/' ? 'index.html' : u.pathname.slice(1), f = m.files[p];
     if (!f) return new Response('Page not found. Go to ' + u.origin + '/', { status: 404, headers: { ...H, 'content-type': 'text/plain; charset=utf-8' } });
-    const t = TYPES[p.split('.').pop()], z = zip(t), h = { ...H, 'content-type': t, etag: `W/"${f.sha.slice(0, 20)}"`, 'cache-control': /^maplibre|\.webp$/.test(p) ? 'public, max-age=86400' : 'public, max-age=300' };
+    const t = TYPES[p.split('.').pop()], z = zip(t), h = { ...H, 'content-type': t, etag: 'W/"' + f.sha.slice(0, 20) + '"', 'cache-control': /^maplibre|\.webp$/.test(p) ? 'public, max-age=86400' : 'public, max-age=300' };
     if (!idx) h['x-robots-tag'] = 'noindex';
     if (req.headers.get('if-none-match') === h.etag) return new Response(null, { status: 304, headers: h });
     const b = await env.FILES.get('f:' + f.sha, { type: 'arrayBuffer', cacheTtl: 86400 });
