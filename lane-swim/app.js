@@ -103,7 +103,7 @@ async function find(q){const s=plain(q).replace(/^(metro|station|rem) /,'');if(s
  catch(e){say(t('The address search didn’t answer. Use a metro station or tap the map.','La recherche d’adresse ne répond pas. Choisissez une station ou touchez la carte.'),1)}}
 function here(){say(t('Finding you…','Localisation…'));navigator.geolocation.getCurrentPosition(g=>{const c=g.coords;if(!inTown({lat:c.latitude,lng:c.longitude}))return say(t('You seem to be outside Montreal. Type an address instead.','Vous semblez être hors de Montréal. Saisissez une adresse.'),1);setFrom({name:t('my location','ma position'),lat:c.latitude,lon:c.longitude})},()=>say(t('Your browser didn’t share a location. Type an address or tap the map.','Votre navigateur n’a pas partagé de position. Saisissez une adresse ou touchez la carte.'),1),{enableHighAccuracy:false,timeout:9000,maximumAge:3e5})}
 const box=o=>{$('box').hidden=!o;$('from').setAttribute('aria-expanded',o);if(o&&matchMedia('(pointer:fine)').matches)$('q').focus()};
-const choose=(id,go)=>{S.sel=id;draw();if(id&&go&&mapOK)LaneMap.go(P.find(p=>p.id===id))};
+const choose=(id,go)=>{S.sel=id;draw();if(id&&(go||S.from)&&mapOK)LaneMap.go(P.find(p=>p.id===id))};
 const flip=(a,x)=>a.includes(x)?a.filter(y=>y!==x):[...a,x];
 $('from').addEventListener('click',()=>box($('box').hidden));
 $('clear').addEventListener('click',()=>{S.max=0;setFrom(null)});

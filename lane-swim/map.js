@@ -78,7 +78,10 @@ return{
  pick(on){picking=on;if(map)map.getCanvas().style.cursor=on?'crosshair':''},
  from(p){if(!map)return;origin=p||null;shown=legList().length;legs(true);if(!p){mark&&mark.remove();mark=null;return}if(!mark){const d=document.createElement('div');d.className='me';mark=new maplibregl.Marker({element:d,draggable:true,anchor:'center'});mark.on('drag',()=>{const l=mark.getLngLat();origin={lat:l.lat,lon:l.lng};cancelAnimationFrame(legT);map.getSource('says').setData(fc([]));map.getSource('legs').setData(fc(legList().map(({p,q})=>({type:'Feature',properties:{ac:p.ac,q},geometry:{type:'LineString',coordinates:[[l.lng,l.lat],[p.lon,p.lat]]}}))))});mark.on('dragend',()=>{const l=mark.getLngLat();cb.place(l.lat,l.lng)})}
   mark.setLngLat([p.lon,p.lat]).addTo(map)},
- go(p){map&&map.easeTo({center:[p.lon,p.lat],zoom:Math.max(map.getZoom(),13.2),offset:[0,-70],duration:ms(900)})},
+ go(p){if(!map)return;if(!origin)return map.easeTo({center:[p.lon,p.lat],zoom:Math.max(map.getZoom(),13.2),offset:[0,-70],duration:ms(900)});
+  /* with a start point, frame the whole line above the card */
+  const H=map.getContainer().clientHeight,k=map.getContainer().parentNode.querySelector('#card'),bot=Math.min((k?k.offsetHeight:0)+34,H-210);
+  map.fitBounds([[Math.min(origin.lon,p.lon),Math.min(origin.lat,p.lat)],[Math.max(origin.lon,p.lon),Math.max(origin.lat,p.lat)]],{padding:{top:110,bottom:Math.max(34,bot),left:46,right:66},maxZoom:14.2,bearing:map.getBearing(),pitch:map.getPitch(),duration:ms(900)})},
  fit(L){if(!map||!L.length)return;const b=new maplibregl.LngLatBounds();L.forEach(p=>b.extend([p.lon,p.lat]));map.fitBounds(b,{padding:{top:50,bottom:60,left:40,right:50},maxZoom:12.8,bearing:map.getBearing(),pitch:map.getPitch(),duration:ms(900)})},
  sees(L){if(!map)return true;const b=map.getBounds();return L.some(p=>b.contains([p.lon,p.lat]))},
  tilt(on){map&&map.easeTo({pitch:on?60:0,bearing:on?-28:0,zoom:map.getZoom()+(on?.35:-.35),duration:ms(1100)})}
