@@ -1,11 +1,11 @@
 {
- "id": "0009ab0a38998510",
- "made": "2026-12-25T11:17Z",
+ "id": "04ece60a11d0fda4",
+ "made": "2026-12-25T11:39Z",
  "count": 8901,
  "files": {
   "app.js": {
-   "sha": "9dd49cbca4e1111a96c36359e105804e6a77580bbc07bb882b05dcb980dc5c6d",
-   "size": 18769
+   "sha": "6779661769da8d4907405abe932a2baf8a3c673984dbeb56b3b873de86655183",
+   "size": 22371
   },
   "build-s.webp": {
    "sha": "f28aafe5d3d909c97f39329a6b87232165ccc7944407c2549ba3db1ae20ea8c7",
@@ -48,8 +48,8 @@
    "size": 57038
   },
   "index.html": {
-   "sha": "57c2d5dff5efaf482ed78539f3578d5c59e0a5d40bc85ace133dd352479ddb25",
-   "size": 1458
+   "sha": "bfe13f1df2d43b010f2160a17edc53f604521213c3aa3bdf68290c0476e738d6",
+   "size": 1531
   },
   "links.json": {
    "sha": "8f64e7c93b65679c01b352436c721c26ca1c5546b5f1310067e7e4aedca8d80c",
@@ -92,8 +92,20 @@
    "size": 331150
   },
   "style.css": {
-   "sha": "132747d63cdbf1868dbcd371634607d73c437af47bab739c5f91e471528e1716",
-   "size": 3449
+   "sha": "7c3b5fa1c24c5701c500c1c5efd59386d31110651ad4a4b7f14c3351aa0d8c3a",
+   "size": 3702
+  },
+  "view-count.json": {
+   "sha": "3f48aeae9928d6a220d73bea6cf8e81697cb73bfa5236ea0a58d241d44b6590d",
+   "size": 38959
+  },
+  "view-power.json": {
+   "sha": "6e16ba4f847cd44d8eafcda932d21b9f95de6b855fcaa0fb2d1e15b5671adabf",
+   "size": 70135
+  },
+  "view-size.json": {
+   "sha": "f002522af193053c0484446f5224a85870f867f05f76d49158b3df8d88ca4958",
+   "size": 45946
   }
  }
 }

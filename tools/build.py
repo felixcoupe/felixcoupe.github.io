@@ -9,6 +9,11 @@ for n in sorted(os.listdir(d)):
     b = open(f'{d}/{n}', 'rb').read()
     if n.split('.')[-1] in ('html', 'js', 'css', 'json', 'txt', 'svg'): b = gzip.compress(b, 9, mtime=0)
     s = hashlib.sha256(b).hexdigest(); files[n] = {'sha': s, 'size': len(b)}; open(f'{out}/{s}', 'wb').write(b)
+if d == 'data-centre-map':  # the infographic plots must belong to this list of sites
+    import zlib
+    want = zlib.crc32('|'.join(r[0] for r in json.load(open(f'{d}/sites.json'))['s']).encode())
+    for v in ('count', 'power', 'size'):
+        if json.load(open(f'{d}/view-{v}.json')).get('id') != want: shutil.rmtree(out); sys.exit('sites.json changed: run python3 tools/map/layout.py first, then build again')
 count = 0
 if os.path.exists(f'{d}/sites.json'): count = len(json.load(open(f'{d}/sites.json')).get('s', []))
 m = {'id': hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:16], 'made': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'count': count, 'files': files}

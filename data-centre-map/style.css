@@ -48,8 +48,14 @@ dl{margin:16px 0;display:grid;grid-template-columns:auto 1fr;gap:9px 18px;border
 .maplibregl-ctrl-attrib{font:12px/1.4 "Instrument Sans",sans-serif!important;color:#223!important}.maplibregl-ctrl-attrib a{color:#223!important}
 .nojs{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:var(--bg)}
 @media(max-width:1000px){.find,.panel{width:328px}}
+/* the switch between views, with a key for reading the squares */
+.how{position:fixed;z-index:2;left:396px;top:calc(12px + env(safe-area-inset-top,0px));display:grid;gap:8px;justify-items:start}
+#seg{display:flex;padding:4px;border-radius:15px;background:var(--bg);box-shadow:var(--sh)}#seg button{height:42px;padding:0 15px;border-radius:11px;font-weight:600;font-size:15px;color:var(--mut);white-space:nowrap}#seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#key{order:2;display:flex;align-items:center;gap:8px;min-height:32px;padding:4px 12px;border-radius:11px;background:var(--bg);box-shadow:var(--sh);font-size:14px;font-weight:550}#key i{flex:none;background:var(--bar);border-radius:1px}#key .u{width:11px;height:11px;opacity:.4;margin-left:8px}
+.maplibregl-canvas-container{transition:opacity .19s}
+@media(max-width:1000px){.how{left:352px}}
 /* phones on their side */
-@media(max-height:560px) and (min-width:700px){.find{width:300px}.panel{width:300px;top:calc(70px + env(safe-area-inset-top,0px));left:calc(12px)}.box{height:46px}.chips{position:fixed;left:324px;right:70px;top:10px;margin:0}.ctl{grid-auto-flow:row;gap:6px}.ctl button{width:42px;height:42px}.zm{display:none}.grab{padding:13px 16px 6px}h1{font-size:19px}#body{padding-inline:16px}.tabs{padding:0 16px}.find,.panel{margin-left:env(safe-area-inset-left,0px)}}
+@media(max-height:560px) and (min-width:700px){.find{width:300px}.panel{width:300px;top:calc(70px + env(safe-area-inset-top,0px));left:calc(12px)}.box{height:46px}.chips{position:fixed;left:324px;right:70px;top:10px;margin:0}.ctl{grid-auto-flow:row;gap:6px}.ctl button{width:42px;height:42px}  .how{left:324px;top:auto;bottom:10px}#key{order:0}.zm{display:none}.grab{padding:13px 16px 6px}h1{font-size:19px}#body{padding-inline:16px}.tabs{padding:0 16px}.find,.panel{margin-left:env(safe-area-inset-left,0px)}}
 /* phones upright: the panel becomes a sheet you pull up */
 @media(max-width:699px){
 .find{left:10px;right:10px;width:auto}.chips{margin-inline:-10px;padding-inline:10px}
@@ -59,8 +65,8 @@ dl{margin:16px 0;display:grid;grid-template-columns:auto 1fr;gap:9px 18px;border
 h1{font-size:20px}#su{font-size:14.5px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tabs{padding:0 18px}.tabs button{min-height:44px}#body{padding:14px 18px calc(28px + var(--sb))}
 .ctl{top:auto;bottom:calc(var(--h) + 12px);right:10px;transition:bottom .34s cubic-bezier(.2,.85,.25,1),opacity .2s}.zm{display:none}.ctl.hide{opacity:0;pointer-events:none}
-.maplibregl-ctrl-bottom-left{bottom:calc(var(--h) + 4px)!important}.hero{aspect-ratio:1.75}}
-@media(max-width:699px) and (max-height:780px){.ctl{grid-template-columns:auto auto}}
+#toast{bottom:calc(var(--h) + 108px)}.how{left:10px;top:auto;bottom:calc(var(--h) + 12px);transition:bottom .34s cubic-bezier(.2,.85,.25,1)}#key{order:0;font-size:13.5px;min-height:30px}#seg button{padding:0 11px;height:40px;font-size:14.5px}.maplibregl-ctrl-bottom-left{bottom:calc(var(--h) + 98px)!important}.hero{aspect-ratio:1.75}}
+@media(max-width:699px) and (max-height:780px){.ctl{gap:6px}}
 @media(min-width:700px){.maplibregl-ctrl-bottom-left{left:396px!important;bottom:2px!important}}@media(min-width:700px) and (max-width:1000px){.maplibregl-ctrl-bottom-left{left:350px!important}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .chips i,.pk i,.lf i,.stt i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}.chips .fb{display:flex;align-items:center;gap:7px}.fb svg{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.fb b{background:var(--bar);color:#04231b;border-radius:9px;padding:0 7px;font-size:13px;line-height:19px}
