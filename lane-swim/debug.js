@@ -1,11 +1,12 @@
-const o=document.getElementById('o'),seen={},log=s=>{o.textContent+='\n'+Math.round(performance.now())+' '+s};
-document.getElementById('m').style.cssText='width:480px;height:480px';
-addEventListener('error',e=>log('ERR '+e.message));addEventListener('securitypolicyviolation',e=>log('CSP '+e.violatedDirective+' '+e.blockedURI));
-const g=document.createElement('canvas').getContext('webgl2');log('webgl2 '+!!g+' '+(g?g.getParameter(g.VERSION):''));
-fetch('https://tiles.openfreemap.org/planet').then(r=>r.json()).then(j=>log('tilejson '+j.tiles[0]+' '+j.maxzoom)).catch(e=>log('fetch '+e));
-maplibregl.setWorkerUrl('vendor/maplibre-5.24.2/maplibre-gl-csp-worker.js');
-const m=new maplibregl.Map({container:'m',center:[-73.62,45.53],zoom:12.05,fadeDuration:0,style:{version:8,sources:{o:{type:'vector',url:'https://tiles.openfreemap.org/planet'}},layers:[{id:'p',type:'circle',source:'o','source-layer':'poi',filter:['==',['get','class'],'railway']}]}});
-m.on('error',e=>log('MAP '+(e.error&&e.error.message)));m.on('style.load',()=>log('style'));m.on('load',()=>log('load'));m.on('sourcedata',e=>{if(e.tile)log('tile')});
-const S=[];for(let x=-73.95;x<-73.42;x+=.1)for(let y=45.42;y<45.68;y+=.07)S.push([x,y]);let i=0;
-m.on('idle',()=>{for(const f of m.querySourceFeatures('o',{sourceLayer:'poi',filter:['==',['get','class'],'railway']})){const p=f.properties,c=f.geometry.coordinates;if(p.subclass!=='tram_stop')seen[p.name+'|'+p.subclass]=[+c[1].toFixed(4),+c[0].toFixed(4)]}
- if(i<S.length)m.jumpTo({center:S[i++]});else{o.textContent='DONE '+Object.keys(seen).length+' '+Object.entries(seen).map(([k,v])=>k+'|'+v).join('; ')}});
+const o=document.getElementById('o'),seen={};
+function rd(b,s,e,f){while(s<e){let[k,p]=vi(b,s);s=p;const t=k&7,n=k>>>3;if(t===0){const[v,q]=vi(b,s);f(n,v,0,0);s=q}else if(t===2){const[l,q]=vi(b,s);f(n,0,q,q+l);s=q+l}else if(t===5)s+=4;else s+=8}}
+function vi(b,p){let r=0,m=1,x;do{x=b[p++];r+=(x&127)*m;m*=128}while(x&128);return[r,p]}
+const T=(b,s,e)=>new TextDecoder().decode(b.subarray(s,e)),pk=(b,s,e)=>{const a=[];while(s<e){const[v,q]=vi(b,s);a.push(v);s=q}return a},zz=n=>n%2?-(n+1)/2:n/2;
+async function tile(z,x,y,u){const r=await fetch(u.replace('{z}',z).replace('{x}',x).replace('{y}',y));if(!r.ok)return;const b=new Uint8Array(await r.arrayBuffer());
+ rd(b,0,b.length,(n,v,s,e)=>{if(n!==3)return;let name='',K=[],V=[],F=[],ex=4096;rd(b,s,e,(n,v,s,e)=>{if(n===1)name=T(b,s,e);if(n===2)F.push([s,e]);if(n===3)K.push(T(b,s,e));if(n===4){let q='';rd(b,s,e,(n,v,s,e)=>{q=n===1?T(b,s,e):v});V.push(q)}if(n===5)ex=v});
+  if(name!=='poi')return;for(const[s,e]of F){let g=[],t=[];rd(b,s,e,(n,v,s,e)=>{if(n===2)t=pk(b,s,e);if(n===4)g=pk(b,s,e)});const p={};for(let i=0;i<t.length;i+=2)p[K[t[i]]]=V[t[i+1]];if(p.class!=='railway')continue;
+   const X=(x+zz(g[1])/ex)/2**z,Y=(y+zz(g[2])/ex)/2**z;seen[p.name+'|'+p.subclass]=[(Math.atan(Math.sinh(Math.PI*(1-2*Y)))*180/Math.PI).toFixed(4),(X*360-180).toFixed(4)].join(',')}})}
+(async()=>{const u=(await(await fetch('https://tiles.openfreemap.org/planet')).json()).tiles[0],z=+(location.hash.slice(1)||12),n=2**z,tx=l=>Math.floor((l+180)/360*n),ty=l=>Math.floor((1-Math.asinh(Math.tan(l*Math.PI/180))/Math.PI)/2*n),J=[];
+for(let x=tx(-73.99);x<=tx(-73.42);x++)for(let y=ty(45.71);y<=ty(45.39);y++)J.push([x,y]);
+while(J.length)await Promise.all(J.splice(0,8).map(([x,y])=>tile(z,x,y,u).catch(e=>{o.textContent+=e})));
+o.textContent='DONE '+Object.keys(seen).length+' '+Object.entries(seen).map(([k,v])=>k+'|'+v).join('; ')})();
