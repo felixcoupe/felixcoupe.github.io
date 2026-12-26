@@ -25,3 +25,7 @@ A day changes at midnight where the player is, so the first players get it at 10
 - The label (at most 24 characters) shows on the back of the card, so that players can choose. It must not give the answer away.
 - The free clue is at most 110 characters, a clue 90, the fact 180.
 - The free clue should fit many things, the two 1-point cards narrow it down, the 2-point cards let a fan get it, and after the 3-point card most people know.
+
+## His wishes
+
+- The site is always light, also on a device in dark mode. (26 December 2026)

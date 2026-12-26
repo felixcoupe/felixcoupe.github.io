@@ -32,7 +32,7 @@ const left24=()=>{const d=new Date(),m=Math.ceil((new Date(d).setHours(24,0,0,0)
 function bar(r){const s=streak(),help=`<button class="ib r" data-act="help" aria-label="How to play">${ic('help')}</button>`;
  $('top').innerHTML=r?`<div class="w"><a class="ib l" href="${r.d===today()?'#/':'#/day/'+r.d}" aria-label="Back to all themes">${ic('back',2.4)}</a><h1 class="here">${th(r.t).n}${r.d===today()?'':`<small>${nice(r.d,{day:'numeric',month:'long'})}</small>`}</h1>${help}</div>`
  :`<div class="w"><a class="brand" href="#/">${LOGO}Third Degree</a>${s?`<span class="fire" role="img" aria-label="${s===1?'1 day':s+' days'} in a row" title="${s===1?'1 day':s+' days'} in a row">${FIRE}${s}</span>`:''}<a class="ib" href="#/days" aria-label="Past days">${ic('cal')}</a>${help}</div>`}
-function dress(t){const b=document.body;b.className=t?'play':'';b.style.setProperty('--c',t?t.c:'');b.style.setProperty('--a',t?t.a:'');document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>m.content=i?(t?'#17191f':'#14161b'):t?mix(t.c,.11):'#ffffff')}
+function dress(t){const b=document.body;b.className=t?'play':'';b.style.setProperty('--c',t?t.c:'');b.style.setProperty('--a',t?t.a:'');document.querySelector('meta[name=theme-color]').content=t?mix(t.c,.11):'#ffffff'}
 async function draw(focus){const M=$('main');shown=today();
  try{DAYS??=(await get('days.json')).days;if(!DAYS.some(d=>d<=today()))throw new Error('no day yet');
   const r=route();
