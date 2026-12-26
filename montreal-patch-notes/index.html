@@ -9,6 +9,7 @@
 <!-- What WhatsApp and others show when someone sends the link. -->
 <meta property="og:title" content="Montréal Patch Notes 26.51"><meta property="og:description" content="Taxes nerf homeowners, a boulevard gets rebuilt, and winter still won’t load."><meta property="og:type" content="website"><meta property="og:url" content="https://montreal-patch-notes.laneswim.workers.dev/"><meta property="og:image" content="https://montreal-patch-notes.laneswim.workers.dev/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#b9dadd" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#2c2444" media="(prefers-color-scheme:dark)">
+<link rel="alternate" hreflang="en" href="https://montreal-patch-notes.laneswim.workers.dev/"><link rel="alternate" hreflang="fr" href="https://montreal-patch-notes.laneswim.workers.dev/fr.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f1726'/><path d='M14 5h4l6 19H8z' fill='%23ff7a2b'/><path d='M12.400 11h7.200l1.600 5H10.800z' fill='%23fff'/><path d='M5 24h22v3H5z' fill='%23ff7a2b'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
@@ -42,11 +43,17 @@ header .in{padding:clamp(24px,4vw,48px) 0 0;margin:0 max(5vw,16px)}
 h1{font-size:clamp(44px,8vw,84px)}
 header p{font-size:clamp(18px,2.2vw,22px);line-height:1.4;max-width:34em;margin-top:12px}
 header .ver{font-weight:600}
+/* The language switch: two halves of one button, with the current language filled in. */
+nav{display:flex;width:fit-content;margin:0 0 16px auto;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+nav a{display:grid;place-items:center;min-height:42px;padding:0 14px;font-weight:600;font-size:16px;text-decoration:none}
+nav a:hover{text-decoration:underline}nav a[aria-current]{background:var(--ink);color:var(--sky)}nav a:focus-visible{outline-offset:-5px}
+@media(min-width:760px){header .in{position:relative}nav{position:absolute;right:0;top:clamp(24px,4vw,48px);margin:0}}
 header svg{display:block;width:100%;height:clamp(270px,38vw,460px);margin-top:12px}
 svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;fill:#fff}
 </style>
 <header>
  <div class="in">
+  <nav aria-label="Language"><a href="./" aria-current="page">English</a><a href="fr.html" lang="fr" hreflang="fr">Français</a></nav>
   <h1>Montréal Patch Notes</h1>
   <p class="ver">Patch 26.51, live 14 to 20 December 2026</p>
   <p>Owning a home and parking badly both cost more. One boulevard is finally finished. Winter still won’t load.</p>
@@ -150,8 +157,8 @@ article .src{font-size:15px;margin-top:8px}
   <p>That’s roughly how many pothole complaints the city counted in 2026, up from about 12,000 in 2025. See the 16 machines above for the attempted fix.</p>
   <p class="src">Source: <a href="https://montreal.citynews.ca/2026/12/20/super-el-nino-could-montreal-potholes">CityNews</a></p></div>
   <figure><svg viewBox="0 0 294 118" role="img" aria-label="Seventeen potholes, one for every thousand complaints. Twelve are dark, for 2025, and five are white, for the increase since."><g transform="translate(26 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(74 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(122 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(170 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(218 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(266 20)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(26 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(74 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(122 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(170 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(218 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(266 58)"><ellipse rx="21" ry="13" fill="#1f1726"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#4a4052"/></g><g transform="translate(26 96)"><ellipse rx="21" ry="13" fill="#fff"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#e4d9d2"/></g><g transform="translate(74 96)"><ellipse rx="21" ry="13" fill="#fff"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#e4d9d2"/></g><g transform="translate(122 96)"><ellipse rx="21" ry="13" fill="#fff"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#e4d9d2"/></g><g transform="translate(170 96)"><ellipse rx="21" ry="13" fill="#fff"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#e4d9d2"/></g><g transform="translate(218 96)"><ellipse rx="21" ry="13" fill="#fff"/><ellipse cx="1" cy="2" rx="13" ry="6.5" fill="#e4d9d2"/></g></svg><figcaption>One hole is 1,000 complaints. White is the increase since 2025.</figcaption></figure></article>
- <article><div class="stat">2 skates lost</div><div><h3>Aréna Georges-Mantha, Sud-Ouest</h3>
-  <p>Broken equipment cancelled Monday’s free skate, then Wednesday’s. At last check, on Wednesday, there was no reopening date.</p>
+ <article><div class="stat">3 skates lost</div><div><h3>Aréna Georges-Mantha, Sud-Ouest</h3>
+  <p>Broken equipment cancelled the free skate on Monday, Tuesday and Wednesday. At last check, on Wednesday, there was no reopening date.</p>
   <p class="src">Source: <a href="https://montreal.ca/actualites/annulation-du-patinage-libre-le-16-decembre-larena-georges-mantha-125061">Le Sud-Ouest, in French</a></p></div>
   <figure><!--map arena--><svg class="map" viewBox="0 -8 200 150" role="img" aria-label="Map of southwest Montréal with a pin on Aréna Georges-Mantha."><use href="#land" fill="var(--far)"/><use href="#city" fill="var(--near)" stroke="var(--edge)" stroke-width="0.53"/><use href="#b-le-sud-ouest" fill="var(--hit)" stroke="var(--edge)" stroke-width="0.53"/><use href="#pin" transform="translate(85.0 73.6) scale(0.667)"/><text x="85.0" y="84.93333333333332" font-size="10.0" text-anchor="middle" stroke-width="2.7">Aréna Georges-Mantha</text><text x="126" y="26" font-size="8.7" text-anchor="middle" stroke-width="2.7">Le Sud-Ouest</text></svg><!--/map--><figcaption>In the Centre Gadbois, near the Lachine Canal</figcaption></figure></article>
 </div></section>

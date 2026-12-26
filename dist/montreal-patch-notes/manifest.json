@@ -1,11 +1,19 @@
 {
- "id": "3b4d49d14f8273ef",
- "made": "2026-12-26T00:11Z",
+ "id": "b646cebdd763bdb8",
+ "made": "2026-12-26T08:00Z",
  "count": 0,
  "files": {
+  "fr.html": {
+   "sha": "de6b1591670e03edd1ca5d26532ba54fecbddbceeade2a19c92be0f9de4bc216",
+   "size": 27510
+  },
   "index.html": {
-   "sha": "5d51e343270ed4000f384e1a489d7648d4df0fa0de8bf1a9f57474db14a7e215",
-   "size": 26827
+   "sha": "88018a266ef96050ef7b9177e896860ce34c3196fb2b311901c9a07222bd8ae8",
+   "size": 27185
+  },
+  "preview-fr.png": {
+   "sha": "662d56138b3eb5ecc3c7e065812d86c0b8d40674348f5bfefab4f64122b8dd92",
+   "size": 28303
   },
   "preview.png": {
    "sha": "58f188d00004538b48e0e052e9f57b920c0f7a251e539f2919fc4c5104ab5bda",

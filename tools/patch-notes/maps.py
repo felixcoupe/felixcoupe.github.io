@@ -1,9 +1,18 @@
-"""Draws the small maps in montreal-patch-notes/index.html: python3 tools/patch-notes/maps.py
+"""Draws the small maps in montreal-patch-notes: python3 tools/patch-notes/maps.py
 Each map fills the gap between <!--map NAME--> and <!--/map-->, so everything else in the page is written by hand.
 To place something new, give xy() its longitude and latitude, and add a map to MAPS."""
 import json, os, re
 here = os.path.dirname(os.path.abspath(__file__)); S = json.load(open(here + '/shapes.json'))
-page = here + '/../../montreal-patch-notes/index.html'
+folder = here + '/../../montreal-patch-notes/'
+PAGES = {'index.html': {}, 'fr.html': {  # the French page gets the same maps, with these words swapped
+ 'St. Lawrence River': 'Fleuve Saint-Laurent', 'Rue Gordon': 'Rue Gordon', '3e Avenue': '3e Avenue', 'Downtown': 'Centre-ville', 'Old Montréal': 'Vieux-Montréal',
+ 'Street map of Verdun by the river. The rebuilt part of boulevard LaSalle, from 3e Avenue to rue Gordon, is marked in orange.': 'Plan de Verdun au bord du fleuve. La partie refaite du boulevard LaSalle, de la 3e Avenue à la rue Gordon, est en orange.',
+ 'Map of central Montréal with the number of housing projects in each borough: ': 'Carte du centre de Montréal avec le nombre de projets de logements par arrondissement : ', ', and 1 further up the island.': ', et 1 plus loin dans l’île.',
+ 'Map of Montréal with pins on Saint-Laurent and Parc Jean-Drapeau.': 'Carte de Montréal avec des repères à Saint-Laurent et au parc Jean-Drapeau.',
+ 'Map of southwest Montréal with a pin on Aréna Georges-Mantha.': 'Carte du sud-ouest de Montréal avec un repère à l’aréna Georges-Mantha.',
+ 'Map of the REM light rail network, from Deux-Montagnes and Anse-à-l’Orme in the west, through downtown, to Brossard on the South Shore.': 'Carte du REM, de Deux-Montagnes et de l’Anse-à-l’Orme, à l’ouest, jusqu’à Brossard, sur la Rive-Sud, en passant par le centre-ville.',
+ 'Map of downtown Montréal with a pin on Place de la Grande-Paix in Old Montréal.': 'Carte du centre-ville de Montréal avec un repère à la place de la Grande-Paix, dans le Vieux-Montréal.',
+ 'Map with Le Sud-Ouest borough marked.': 'Carte où l’arrondissement du Sud-Ouest est indiqué.'}}
 xy = lambda lon, lat: (round((lon + 73.65) * 1560.51, 1), round(-(lat - 45.5) * 2226.4, 1))
 slug = lambda n: 'b-' + re.sub('[^a-z]+', '-', n.lower().translate(str.maketrans('éèêîïôâç', 'eeeiioac')))
 defs = f'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="land" d="{S["land"]}"/><g id="city">' + ''.join(f'<path id="{slug(n)}" d="{p}"/>' for n, p in S['boroughs'].items()) + '</g><g id="pin"><ellipse cx="0" cy="0" rx="13" ry="3.500" fill="#1f1726" opacity=".35"/><path d="M-12-3h24l2 4h-28z" fill="#b8420a"/><path d="M-2.500-32h5L10-3h-20z" fill="#ff7a2b"/><path d="M-4.500-23h9l2 7h-13z" fill="#fff"/></g></defs></svg>'
@@ -55,8 +64,10 @@ MAPS = {
  'paix': base(70, -50, 112, 84, 'Map of downtown Montréal with a pin on Place de la Grande-Paix in Old Montréal.', lambda k: pin(k, *paix) + tag(k, paix[0] - 13 * k, paix[1] - 8 * k, 'Old Montréal', 'end') + tag(k, 122, -36, 'Ville-Marie', 'middle', 13), ['Ville-Marie']),
  'sudouest': base(-20, -52, 260, 195, 'Map with Le Sud-Ouest borough marked.', lambda k: tag(k, 107, 72, 'Le Sud-Ouest', 'middle', 17), ['Le Sud-Ouest']),
 }
-s = open(page).read()
-for n, m in MAPS.items():
-    s, c = re.subn(rf'(<!--map {n}-->).*?(<!--/map-->)', lambda q: q[1] + m + q[2], s, flags=re.S)
-    print(n, 'ok' if c == 1 else f'FOUND {c} TIMES')
-open(page, 'w').write(s)
+for name, words in PAGES.items():
+    s = open(folder + name).read()
+    for n, m in MAPS.items():
+        for a in sorted(words, key=len, reverse=True): m = m.replace(a, words[a])
+        s, c = re.subn(rf'(<!--map {n}-->).*?(<!--/map-->)', lambda q: q[1] + m + q[2], s, flags=re.S)
+        if c != 1: print(name, n, f'FOUND {c} TIMES')
+    open(folder + name, 'w').write(s); print(name, 'done')
