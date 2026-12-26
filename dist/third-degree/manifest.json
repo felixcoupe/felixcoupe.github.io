@@ -1,0 +1,47 @@
+{
+ "id": "d1040e96ca2d2170",
+ "made": "2026-12-26T00:51Z",
+ "count": 3,
+ "files": {
+  "2026-12-26.json": {
+   "sha": "f26c1ea1144e8935ce070f48a00f47859d91eea565ca8da0d8a3e7b9b5985794",
+   "size": 7606
+  },
+  "2026-12-27.json": {
+   "sha": "628dfbe7e064ed18b79035c0b65581973c5d246b8505a1e2eb2ef21a5798427e",
+   "size": 7194
+  },
+  "2026-12-28.json": {
+   "sha": "3443df3bedcbb9db6d420e10e5332e191c59b3d220adcc182deb29614deeb113",
+   "size": 7253
+  },
+  "app.css": {
+   "sha": "26a39958139c429095f8502cbd47000a43c264066000303854ab1f2d8ba51fc2",
+   "size": 2926
+  },
+  "app.js": {
+   "sha": "462d289582ac3bdfebfaf802baa20f0efe8f701daccb73a0f85b6bcb0dbe3c9e",
+   "size": 6359
+  },
+  "days.json": {
+   "sha": "a0672959af836873955f30fd8ca0f336c2e39323342dd61e9019f3d6732ca4cd",
+   "size": 52
+  },
+  "icon.png": {
+   "sha": "908a0a0bd19b509be9b4d3746f3bf6616862cd86b1956f9705335da6c3d900c9",
+   "size": 27353
+  },
+  "index.html": {
+   "sha": "86a3340d117bb5cbd2361d9cf0a72484ace958f96c0422c5c76cb343717a6444",
+   "size": 1244
+  },
+  "match.js": {
+   "sha": "a9a2fd1524acba41378aec3141441dcda2cd9b30a154861e808e21dc5b460f64",
+   "size": 1083
+  },
+  "preview.png": {
+   "sha": "a96e6c89d123c04ef69ce034271e15bd92d18ed4ecd67bb0121935818a3b0987",
+   "size": 203917
+  }
+ }
+}

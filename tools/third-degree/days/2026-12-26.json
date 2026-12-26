@@ -1,0 +1,929 @@
+{
+ "date": "2026-12-26",
+ "themes": {
+  "history": [
+   {
+    "kind": "Event",
+    "answer": "Sinking of the Titanic",
+    "ok": [
+     "titanic",
+     "rms titanic",
+     "titanic sinking",
+     "titanic disaster"
+    ],
+    "free": "It was over in less than three hours, and people still talk about it.",
+    "clues": [
+     [
+      1,
+      "Day of the week",
+      "It began late on a Sunday night"
+     ],
+     [
+      1,
+      "What changed",
+      "It led to the first international treaty on safety at sea"
+     ],
+     [
+      2,
+      "Year",
+      "1912"
+     ],
+     [
+      2,
+      "The shortfall",
+      "The lifeboats had room for only about half of the people there"
+     ],
+     [
+      3,
+      "Cause",
+      "An iceberg in the North Atlantic"
+     ]
+    ],
+    "fact": "The wreck was found in 1985, about 3,800 metres down.",
+    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+   },
+   {
+    "kind": "Person",
+    "answer": "Cleopatra",
+    "ok": [
+     "cleopatra vii",
+     "queen cleopatra"
+    ],
+    "free": "The first of a long royal line to learn the language that most of the people spoke.",
+    "clues": [
+     [
+      1,
+      "Family",
+      "Descended from one of Alexander the Great’s generals"
+     ],
+     [
+      1,
+      "Capital",
+      "Ruled from Alexandria"
+     ],
+     [
+      2,
+      "Died",
+      "30 BC"
+     ],
+     [
+      2,
+      "Afterwards",
+      "The kingdom became a Roman province"
+     ],
+     [
+      3,
+      "Partners",
+      "Julius Caesar, then Mark Antony"
+     ]
+    ],
+    "fact": "She lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+    "source": "https://en.wikipedia.org/wiki/Cleopatra"
+   },
+   {
+    "kind": "Treaty",
+    "answer": "Peace of Westphalia",
+    "ok": [
+     "westphalia",
+     "treaty of westphalia",
+     "treaties of westphalia",
+     "westphalian peace"
+    ],
+    "free": "The talks took years, and the two sides wouldn’t even meet in the same town.",
+    "clues": [
+     [
+      1,
+      "Who came",
+      "More than a hundred delegations"
+     ],
+     [
+      1,
+      "Side effect",
+      "Spain accepted that the Dutch Republic was independent"
+     ],
+     [
+      2,
+      "Where",
+      "Münster and Osnabrück"
+     ],
+     [
+      2,
+      "Year",
+      "1648"
+     ],
+     [
+      3,
+      "What it ended",
+      "The Thirty Years’ War"
+     ]
+    ],
+    "fact": "Historians still argue over whether it really created the modern idea of the sovereign state.",
+    "source": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Player",
+    "answer": "Lionel Messi",
+    "ok": [
+     "messi",
+     "leo messi"
+    ],
+    "free": "Moved to another continent at 13, then stayed at one club for about two decades.",
+    "clues": [
+     [
+      1,
+      "Strong foot",
+      "Left"
+     ],
+     [
+      1,
+      "First deal",
+      "Promised on a paper napkin"
+     ],
+     [
+      2,
+      "Nickname",
+      "La Pulga, the flea"
+     ],
+     [
+      2,
+      "Country",
+      "Argentina"
+     ],
+     [
+      3,
+      "Biggest win",
+      "Captained the World Cup winners in 2022"
+     ]
+    ],
+    "fact": "The napkin was sold at auction in 2024 for more than £700,000.",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi"
+   },
+   {
+    "kind": "Club",
+    "answer": "Leicester City",
+    "ok": [
+     "leicester",
+     "leicester city fc",
+     "lcfc"
+    ],
+    "free": "Bookmakers thought it could never happen, and it cost them millions.",
+    "clues": [
+     [
+      1,
+      "Name",
+      "Founded in 1884, but took the current name in 1919"
+     ],
+     [
+      1,
+      "Shirts",
+      "Blue"
+     ],
+     [
+      2,
+      "Old ground",
+      "Filbert Street"
+     ],
+     [
+      2,
+      "Manager",
+      "Claudio Ranieri, in their greatest season"
+     ],
+     [
+      3,
+      "Greatest season",
+      "Champions of England in 2016, at odds of 5,000 to 1"
+     ]
+    ],
+    "fact": "They had been bottom of the league at Christmas only the season before.",
+    "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+   },
+   {
+    "kind": "Technique",
+    "answer": "Panenka",
+    "ok": [
+     "panenka penalty",
+     "the panenka",
+     "a panenka"
+    ],
+    "free": "It takes nerve, and it looks very silly when it fails.",
+    "clues": [
+     [
+      1,
+      "Flight",
+      "Slow, and down the middle"
+     ],
+     [
+      1,
+      "First famous victim",
+      "The goalkeeper Sepp Maier"
+     ],
+     [
+      2,
+      "First big moment",
+      "Belgrade, 1976"
+     ],
+     [
+      2,
+      "Used from",
+      "The penalty spot"
+     ],
+     [
+      3,
+      "Name",
+      "The Czechoslovak midfielder who won the Euros with it"
+     ]
+    ],
+    "fact": "Its inventor practised it in training by betting beer and chocolate against his goalkeeper.",
+    "source": "https://en.wikipedia.org/wiki/Panenka_(penalty_kick)"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Process",
+    "answer": "Photosynthesis",
+    "ok": [
+     "photo synthesis"
+    ],
+    "free": "It’s billions of years old, and you’re breathing in its leftovers.",
+    "clues": [
+     [
+      1,
+      "Ingredients",
+      "Water and carbon dioxide"
+     ],
+     [
+      1,
+      "Not only",
+      "Algae and some bacteria do it too"
+     ],
+     [
+      2,
+      "Where",
+      "Inside chloroplasts"
+     ],
+     [
+      2,
+      "Waste product",
+      "Oxygen"
+     ],
+     [
+      3,
+      "Power source",
+      "Plants use it to turn sunlight into sugar"
+     ]
+    ],
+    "fact": "The oxygen comes from the water, not from the carbon dioxide.",
+    "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+   },
+   {
+    "kind": "Person",
+    "answer": "Marie Curie",
+    "ok": [
+     "curie",
+     "madame curie",
+     "maria sklodowska curie",
+     "marie sklodowska curie",
+     "maria sklodowska"
+    ],
+    "free": "This scientist’s notebooks are still kept in lead-lined boxes.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "Warsaw, 1867"
+     ],
+     [
+      1,
+      "War work",
+      "Took mobile X-ray units to the front"
+     ],
+     [
+      2,
+      "A first",
+      "The first person to win two Nobel Prizes"
+     ],
+     [
+      2,
+      "Family",
+      "Shared a Nobel with her husband, and their daughter won one too"
+     ],
+     [
+      3,
+      "Discoveries",
+      "Polonium and radium"
+     ]
+    ],
+    "fact": "She is still the only person to have won Nobel Prizes in two different sciences.",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie"
+   },
+   {
+    "kind": "Limit",
+    "answer": "Chandrasekhar limit",
+    "ok": [
+     "chandrasekhar",
+     "chandrasekhar mass",
+     "the chandrasekhar limit"
+    ],
+    "free": "It’s a number, about 1.4, and going over it ends badly.",
+    "clues": [
+     [
+      1,
+      "Unit",
+      "Masses of the Sun"
+     ],
+     [
+      1,
+      "Where it came from",
+      "A 19-year-old worked on it on a voyage from India to England"
+     ],
+     [
+      2,
+      "Applies to",
+      "White dwarfs"
+     ],
+     [
+      2,
+      "Go past it",
+      "Collapse, or a type Ia supernova"
+     ],
+     [
+      3,
+      "Name",
+      "An Indian-American physicist who shared the 1983 Nobel Prize"
+     ]
+    ],
+    "fact": "Arthur Eddington ridiculed the idea in public in 1935. It took decades to be fully accepted.",
+    "source": "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Game",
+    "answer": "Tetris",
+    "ok": [],
+    "free": "The story goes that it was written to test a new computer.",
+    "clues": [
+     [
+      1,
+      "Made in",
+      "The mid-1980s"
+     ],
+     [
+      1,
+      "First machine",
+      "An Elektronika 60, a Soviet computer"
+     ],
+     [
+      2,
+      "Music",
+      "Its best-known tune is a Russian folk song"
+     ],
+     [
+      2,
+      "Big break",
+      "Came in the box with the Game Boy"
+     ],
+     [
+      3,
+      "How it plays",
+      "Falling blocks that vanish in full lines"
+     ]
+    ],
+    "fact": "In 2023, a 13-year-old became the first person known to have crashed the NES version by reaching its limit.",
+    "source": "https://en.wikipedia.org/wiki/Tetris"
+   },
+   {
+    "kind": "Game",
+    "answer": "The Legend of Zelda: Breath of the Wild",
+    "ok": [
+     "breath of the wild",
+     "botw",
+     "zelda breath of the wild",
+     "legend of zelda breath of the wild",
+     "zelda botw"
+    ],
+    "free": "You can walk to the last boss almost as soon as you start.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2017"
+     ],
+     [
+      1,
+      "Annoyance",
+      "Weapons keep breaking"
+     ],
+     [
+      2,
+      "The start",
+      "The hero wakes up after a century asleep"
+     ],
+     [
+      2,
+      "Machines",
+      "Out on the Wii U, and on the Switch’s launch day"
+     ],
+     [
+      3,
+      "Hero",
+      "Link, in a ruined Hyrule"
+     ]
+    ],
+    "fact": "Its makers first tried out ideas in a 2D version that looked like the 1986 original.",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild"
+   },
+   {
+    "kind": "Game",
+    "answer": "Outer Wilds",
+    "ok": [],
+    "free": "You have 22 minutes, again and again.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2019"
+     ],
+     [
+      1,
+      "What you keep",
+      "Only what you’ve learned"
+     ],
+     [
+      2,
+      "Your kit",
+      "A scout launcher, a signalscope and a rickety ship"
+     ],
+     [
+      2,
+      "The end of each loop",
+      "The sun explodes"
+     ],
+     [
+      3,
+      "Often mixed up with",
+      "An Obsidian role-playing game with a very similar name"
+     ]
+    ],
+    "fact": "It began as a student’s master’s thesis.",
+    "source": "https://en.wikipedia.org/wiki/Outer_Wilds"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Song",
+    "answer": "Bohemian Rhapsody",
+    "ok": [
+     "bo rhap",
+     "bohemian rapsody"
+    ],
+    "free": "People in the business said it was far too long for the radio.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1975"
+     ],
+     [
+      1,
+      "What’s missing",
+      "A chorus"
+     ],
+     [
+      2,
+      "Second life",
+      "A hit again in the 1990s, after a scene in Wayne’s World"
+     ],
+     [
+      2,
+      "Shape",
+      "Ballad, then opera, then hard rock"
+     ],
+     [
+      3,
+      "Band",
+      "Queen"
+     ]
+    ],
+    "fact": "It has been the UK’s Christmas number one twice, in 1975 and 1991.",
+    "source": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
+   },
+   {
+    "kind": "Person",
+    "answer": "Miles Davis",
+    "ok": [
+     "miles dewey davis"
+    ],
+    "free": "Changed direction so often that several styles count him as a founder.",
+    "clues": [
+     [
+      1,
+      "Grew up in",
+      "East St. Louis, Illinois"
+     ],
+     [
+      1,
+      "Studies",
+      "Left Juilliard to play in clubs"
+     ],
+     [
+      2,
+      "Instrument",
+      "Trumpet"
+     ],
+     [
+      2,
+      "His bands",
+      "John Coltrane and Herbie Hancock played in them"
+     ],
+     [
+      3,
+      "Famous album",
+      "Kind of Blue"
+     ]
+    ],
+    "fact": "Kind of Blue was recorded in just two days in 1959.",
+    "source": "https://en.wikipedia.org/wiki/Miles_Davis"
+   },
+   {
+    "kind": "Song",
+    "answer": "Blue Monday",
+    "ok": [],
+    "free": "The story goes that every copy sold lost the label money.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1983"
+     ],
+     [
+      1,
+      "Length",
+      "More than seven minutes"
+     ],
+     [
+      2,
+      "Sleeve",
+      "Looks like a floppy disk"
+     ],
+     [
+      2,
+      "Record",
+      "The best-selling 12-inch single in history"
+     ],
+     [
+      3,
+      "Band",
+      "New Order"
+     ]
+    ],
+    "fact": "The band and song title aren’t written on the sleeve in words, only in a code of coloured blocks.",
+    "source": "https://en.wikipedia.org/wiki/Blue_Monday_(New_Order_song)"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Film",
+    "answer": "Jaws",
+    "ok": [],
+    "free": "Its star kept breaking down, so we hardly see it.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1975"
+     ],
+     [
+      1,
+      "Filmed on",
+      "Martha’s Vineyard"
+     ],
+     [
+      2,
+      "Director",
+      "Steven Spielberg"
+     ],
+     [
+      2,
+      "Music",
+      "Two notes, by John Williams"
+     ],
+     [
+      3,
+      "Villain",
+      "A great white shark"
+     ]
+    ],
+    "fact": "The crew called the mechanical star Bruce, after the director’s lawyer.",
+    "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
+   },
+   {
+    "kind": "TV series",
+    "answer": "Fawlty Towers",
+    "ok": [
+     "faulty towers"
+    ],
+    "free": "Only twelve episodes were ever made.",
+    "clues": [
+     [
+      1,
+      "On air",
+      "1975 and 1979"
+     ],
+     [
+      1,
+      "Set in",
+      "Torquay"
+     ],
+     [
+      2,
+      "Writers",
+      "A couple who had divorced before the second series ended"
+     ],
+     [
+      2,
+      "Waiter",
+      "Manuel, from Barcelona"
+     ],
+     [
+      3,
+      "Owner",
+      "Basil, played by John Cleese"
+     ]
+    ],
+    "fact": "It was inspired by a real hotel where the Monty Python team stayed in 1970.",
+    "source": "https://en.wikipedia.org/wiki/Fawlty_Towers"
+   },
+   {
+    "kind": "Film",
+    "answer": "Rashomon",
+    "ok": [
+     "rashomon 1950"
+    ],
+    "free": "Everyone who was there tells it differently.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1950"
+     ],
+     [
+      1,
+      "Prize",
+      "The Golden Lion at Venice"
+     ],
+     [
+      2,
+      "Director",
+      "Akira Kurosawa"
+     ],
+     [
+      2,
+      "Opening",
+      "Men shelter from the rain under a ruined gate"
+     ],
+     [
+      3,
+      "Legacy",
+      "Gave its name to the effect where witnesses contradict each other"
+     ]
+    ],
+    "fact": "It helped to open Western cinemas to Japanese film.",
+    "source": "https://en.wikipedia.org/wiki/Rashomon"
+   }
+  ],
+  "places": [
+   {
+    "kind": "City",
+    "answer": "Venice",
+    "ok": [
+     "venezia"
+    ],
+    "free": "Cars have to stop at its edge.",
+    "clues": [
+     [
+      1,
+      "Built on",
+      "More than a hundred small islands"
+     ],
+     [
+      1,
+      "History",
+      "Centre of a republic that lasted about a thousand years"
+     ],
+     [
+      2,
+      "Rulers",
+      "They were called doges"
+     ],
+     [
+      2,
+      "Country",
+      "Italy"
+     ],
+     [
+      3,
+      "Getting about",
+      "Gondolas on canals"
+     ]
+    ],
+    "fact": "The word quarantine comes from the local word for the forty days that ships had to wait.",
+    "source": "https://en.wikipedia.org/wiki/Venice"
+   },
+   {
+    "kind": "Natural place",
+    "answer": "Lake Baikal",
+    "ok": [
+     "baikal"
+    ],
+    "free": "It’s at least 25 million years old, which is very old for its kind.",
+    "clues": [
+     [
+      1,
+      "Shape",
+      "A long, thin crescent"
+     ],
+     [
+      1,
+      "Resident",
+      "A seal that lives only in fresh water"
+     ],
+     [
+      2,
+      "Share",
+      "Over a fifth of the world’s fresh surface water"
+     ],
+     [
+      2,
+      "Country",
+      "Russia"
+     ],
+     [
+      3,
+      "Record",
+      "The deepest of its kind on Earth"
+     ]
+    ],
+    "fact": "More than 300 rivers and streams flow into it, and only one flows out.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
+   },
+   {
+    "kind": "Country",
+    "answer": "Lesotho",
+    "ok": [
+     "kingdom of lesotho"
+    ],
+    "free": "If you leave by land, you have only one choice of neighbour.",
+    "clues": [
+     [
+      1,
+      "Height",
+      "All of it is at least 1,400 metres up"
+     ],
+     [
+      1,
+      "Independent since",
+      "1966, from Britain"
+     ],
+     [
+      2,
+      "Flag",
+      "Has a hat on it"
+     ],
+     [
+      2,
+      "Capital",
+      "Maseru"
+     ],
+     [
+      3,
+      "Where",
+      "A kingdom completely surrounded by South Africa"
+     ]
+    ],
+    "fact": "Only two other independent states sit entirely inside one country: San Marino and Vatican City.",
+    "source": "https://en.wikipedia.org/wiki/Lesotho"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Novel",
+    "answer": "Frankenstein",
+    "ok": [
+     "frankenstein or the modern prometheus",
+     "frankenstein the modern prometheus"
+    ],
+    "free": "It began as a ghost story contest on a wet holiday.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1818"
+     ],
+     [
+      1,
+      "Where it began",
+      "Beside Lake Geneva"
+     ],
+     [
+      2,
+      "Author",
+      "She was 18 when she started it"
+     ],
+     [
+      2,
+      "Second title",
+      "The Modern Prometheus"
+     ],
+     [
+      3,
+      "Common mix-up",
+      "People give the scientist’s name to his monster"
+     ]
+    ],
+    "fact": "That dark, cold summer was caused by the eruption of Mount Tambora the year before.",
+    "source": "https://en.wikipedia.org/wiki/Frankenstein"
+   },
+   {
+    "kind": "Author",
+    "answer": "Agatha Christie",
+    "ok": [
+     "christie",
+     "dame agatha christie"
+    ],
+    "free": "Went missing for eleven days in 1926, and never explained it.",
+    "clues": [
+     [
+      1,
+      "War work",
+      "A hospital dispensary, handling poisons"
+     ],
+     [
+      1,
+      "Second husband",
+      "An archaeologist"
+     ],
+     [
+      2,
+      "On stage",
+      "Wrote the world’s longest-running play"
+     ],
+     [
+      2,
+      "Sales",
+      "Often listed as the best-selling novelist ever"
+     ],
+     [
+      3,
+      "Characters",
+      "Hercule Poirot and Miss Marple"
+     ]
+    ],
+    "fact": "When she killed off Poirot, The New York Times ran an obituary for him on its front page.",
+    "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
+   },
+   {
+    "kind": "Novel",
+    "answer": "One Hundred Years of Solitude",
+    "ok": [
+     "100 years of solitude",
+     "a hundred years of solitude",
+     "hundred years of solitude",
+     "cien anos de soledad"
+    ],
+    "free": "Keeping track of the family is hard, because so many of them share a name.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1967"
+     ],
+     [
+      1,
+      "First printed in",
+      "Buenos Aires"
+     ],
+     [
+      2,
+      "First line",
+      "A man facing a firing squad remembers seeing ice"
+     ],
+     [
+      2,
+      "Town",
+      "Macondo"
+     ],
+     [
+      3,
+      "Author",
+      "Gabriel García Márquez"
+     ]
+    ],
+    "fact": "Its author won the Nobel Prize in Literature in 1982.",
+    "source": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"
+   }
+  ]
+ }
+}

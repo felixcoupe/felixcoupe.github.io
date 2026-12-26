@@ -1,0 +1,950 @@
+{
+ "date": "2026-12-28",
+ "themes": {
+  "history": [
+   {
+    "kind": "Place",
+    "answer": "Pompeii",
+    "ok": [
+     "pompei",
+     "pompeji"
+    ],
+    "free": "Its last day has been kept better than almost any other.",
+    "clues": [
+     [
+      1,
+      "Found again",
+      "Digging began in 1748"
+     ],
+     [
+      1,
+      "On the walls",
+      "Graffiti, shop signs and election slogans"
+     ],
+     [
+      2,
+      "Where",
+      "Near modern Naples"
+     ],
+     [
+      2,
+      "When it ended",
+      "AD 79"
+     ],
+     [
+      3,
+      "What happened",
+      "Vesuvius buried it"
+     ]
+    ],
+    "fact": "The famous figures are plaster casts, made by filling the hollows that bodies left in the ash.",
+    "source": "https://en.wikipedia.org/wiki/Pompeii"
+   },
+   {
+    "kind": "Object",
+    "answer": "Rosetta Stone",
+    "ok": [
+     "rosetta",
+     "the rosetta stone"
+    ],
+    "free": "A dull official notice that turned out to be priceless.",
+    "clues": [
+     [
+      1,
+      "Found by",
+      "French soldiers in 1799"
+     ],
+     [
+      1,
+      "Seen today in",
+      "The British Museum"
+     ],
+     [
+      2,
+      "Issued for",
+      "A king called Ptolemy"
+     ],
+     [
+      2,
+      "The text",
+      "One decree in three scripts"
+     ],
+     [
+      3,
+      "What it unlocked",
+      "How to read Egyptian hieroglyphs"
+     ]
+    ],
+    "fact": "Jean-François Champollion announced his breakthrough in 1822.",
+    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+   },
+   {
+    "kind": "Alliance",
+    "answer": "Hanseatic League",
+    "ok": [
+     "the hanseatic league",
+     "hansa",
+     "the hansa",
+     "hanse",
+     "hansa league"
+    ],
+    "free": "It wasn’t a country, but it went to war with one and won.",
+    "clues": [
+     [
+      1,
+      "Strongest",
+      "From the 1200s to the 1400s"
+     ],
+     [
+      1,
+      "Cargo",
+      "Herring, furs, timber, grain and wax"
+     ],
+     [
+      2,
+      "Offices in",
+      "London, Bruges, Bergen and Novgorod"
+     ],
+     [
+      2,
+      "Leading town",
+      "Lübeck"
+     ],
+     [
+      3,
+      "What it was",
+      "A network of north German trading towns"
+     ]
+    ],
+    "fact": "The airline Lufthansa takes part of its name from it.",
+    "source": "https://en.wikipedia.org/wiki/Hanseatic_League"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Player",
+    "answer": "Pelé",
+    "ok": [
+     "edson arantes do nascimento"
+    ],
+    "free": "Scored twice in a World Cup final at 17.",
+    "clues": [
+     [
+      1,
+      "Real first name",
+      "Edson, after the inventor Thomas Edison"
+     ],
+     [
+      1,
+      "Last club",
+      "New York Cosmos"
+     ],
+     [
+      2,
+      "Main club",
+      "Santos"
+     ],
+     [
+      2,
+      "Country",
+      "Brazil"
+     ],
+     [
+      3,
+      "Record",
+      "The only man to win three World Cups"
+     ]
+    ],
+    "fact": "Brazil declared him an official national treasure in 1961, partly to stop him moving abroad.",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+   },
+   {
+    "kind": "Moment",
+    "answer": "Hand of God",
+    "ok": [
+     "the hand of god",
+     "hand of god goal",
+     "maradona hand of god",
+     "maradonas hand of god"
+    ],
+    "free": "The referee missed it. Almost nobody else did.",
+    "clues": [
+     [
+      1,
+      "Where",
+      "The Azteca, Mexico City"
+     ],
+     [
+      1,
+      "Year",
+      "1986"
+     ],
+     [
+      2,
+      "Four minutes later",
+      "The same man scored one of the greatest goals ever"
+     ],
+     [
+      2,
+      "Match",
+      "Argentina v England, in the quarter-finals"
+     ],
+     [
+      3,
+      "Who",
+      "Diego Maradona, using his fist"
+     ]
+    ],
+    "fact": "The shirt he wore that day sold for £7.1 million in 2022.",
+    "source": "https://en.wikipedia.org/wiki/The_hand_of_God"
+   },
+   {
+    "kind": "Tactic",
+    "answer": "Catenaccio",
+    "ok": [
+     "catenacio",
+     "cattenaccio",
+     "catenaccio system"
+    ],
+    "free": "Fans of it see an art. Everyone else falls asleep.",
+    "clues": [
+     [
+      1,
+      "Roots",
+      "A Swiss system of the 1930s, the verrou"
+     ],
+     [
+      1,
+      "Key player",
+      "A spare defender behind all the others"
+     ],
+     [
+      2,
+      "Ideal score",
+      "1–0"
+     ],
+     [
+      2,
+      "Made famous by",
+      "Helenio Herrera’s Inter in the 1960s"
+     ],
+     [
+      3,
+      "Name",
+      "Italian for a door bolt"
+     ]
+    ],
+    "fact": "Celtic’s attacking side beat Inter in the 1967 European Cup final, which was seen as its defeat.",
+    "source": "https://en.wikipedia.org/wiki/Catenaccio"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Molecule",
+    "answer": "DNA",
+    "ok": [
+     "deoxyribonucleic acid",
+     "double helix",
+     "the double helix"
+    ],
+    "free": "Stretch out what’s in one of your cells, and it’s about two metres long.",
+    "clues": [
+     [
+      1,
+      "Alphabet",
+      "Four letters"
+     ],
+     [
+      1,
+      "First isolated",
+      "1869, from pus on used bandages"
+     ],
+     [
+      2,
+      "Famous picture",
+      "Photo 51"
+     ],
+     [
+      2,
+      "Shape",
+      "A twisted ladder"
+     ],
+     [
+      3,
+      "Job",
+      "It carries your genes"
+     ]
+    ],
+    "fact": "You share about 99.9% of yours with every other person.",
+    "source": "https://en.wikipedia.org/wiki/DNA"
+   },
+   {
+    "kind": "Object in space",
+    "answer": "Halley’s Comet",
+    "ok": [
+     "halley",
+     "comet halley",
+     "halleys",
+     "1p halley"
+    ],
+    "free": "It makes an appearance in the Bayeux Tapestry.",
+    "clues": [
+     [
+      1,
+      "Last seen",
+      "1986"
+     ],
+     [
+      1,
+      "Famous fan",
+      "Mark Twain was born and died in years when it came"
+     ],
+     [
+      2,
+      "Due back",
+      "2061"
+     ],
+     [
+      2,
+      "How often",
+      "About every 76 years"
+     ],
+     [
+      3,
+      "Name",
+      "The English astronomer who predicted its return"
+     ]
+    ],
+    "fact": "The Giotto spacecraft flew within 600 kilometres of its core in 1986.",
+    "source": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+   },
+   {
+    "kind": "Animal",
+    "answer": "Tardigrade",
+    "ok": [
+     "tardigrades",
+     "water bear",
+     "water bears",
+     "moss piglet",
+     "moss piglets"
+    ],
+    "free": "Some of them survived ten days in open space.",
+    "clues": [
+     [
+      1,
+      "Legs",
+      "Eight, with claws"
+     ],
+     [
+      1,
+      "Size",
+      "Mostly under a millimetre"
+     ],
+     [
+      2,
+      "Look for it in",
+      "Damp moss"
+     ],
+     [
+      2,
+      "Survival trick",
+      "Dries up into a ball called a tun, and waits"
+     ],
+     [
+      3,
+      "Looks like",
+      "A plump, slow bear, seen through a microscope"
+     ]
+    ],
+    "fact": "Its name means “slow stepper”.",
+    "source": "https://en.wikipedia.org/wiki/Tardigrade"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Game",
+    "answer": "Super Mario Bros.",
+    "ok": [
+     "super mario brothers",
+     "super mario bros",
+     "super mario",
+     "mario bros",
+     "mario",
+     "super mario bros 1"
+    ],
+    "free": "Its clouds and its bushes are the same drawing.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1985"
+     ],
+     [
+      1,
+      "Maker",
+      "Nintendo"
+     ],
+     [
+      2,
+      "Lead designer",
+      "Shigeru Miyamoto"
+     ],
+     [
+      2,
+      "First level",
+      "World 1-1"
+     ],
+     [
+      3,
+      "Hero",
+      "A plumber who saves a princess from Bowser"
+     ]
+    ],
+    "fact": "The whole game takes up about 40 kilobytes, less than most photos.",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+   },
+   {
+    "kind": "Game",
+    "answer": "The Sims",
+    "ok": [
+     "sims",
+     "the sims 1",
+     "sims 1"
+    ],
+    "free": "It grew out of an idea for designing houses.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2000"
+     ],
+     [
+      1,
+      "Language",
+      "Everyone speaks a made-up one"
+     ],
+     [
+      2,
+      "Designer",
+      "Will Wright"
+     ],
+     [
+      2,
+      "Players’ cruel trick",
+      "Taking the ladder out of the pool"
+     ],
+     [
+      3,
+      "How it plays",
+      "Run the daily lives of little people"
+     ]
+    ],
+    "fact": "Will Wright got the idea after losing his home in the Oakland firestorm of 1991.",
+    "source": "https://en.wikipedia.org/wiki/The_Sims_(video_game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Disco Elysium",
+    "ok": [
+     "disco elysium the final cut"
+    ],
+    "free": "In this one, your own necktie gives you advice.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2019"
+     ],
+     [
+      1,
+      "Skills",
+      "They talk to you, and they don’t agree"
+     ],
+     [
+      2,
+      "Studio",
+      "ZA/UM, which began in Estonia"
+     ],
+     [
+      2,
+      "Main character",
+      "A detective who has forgotten who he is"
+     ],
+     [
+      3,
+      "Where",
+      "A murder case in the city of Revachol"
+     ]
+    ],
+    "fact": "Its lead writer had already set a novel in the same world.",
+    "source": "https://en.wikipedia.org/wiki/Disco_Elysium"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Album",
+    "answer": "Thriller",
+    "ok": [],
+    "free": "Seven of its nine songs came out as singles.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "November 1982"
+     ],
+     [
+      1,
+      "Producer",
+      "Quincy Jones"
+     ],
+     [
+      2,
+      "Guests",
+      "Eddie Van Halen and Paul McCartney"
+     ],
+     [
+      2,
+      "Famous video",
+      "Dancing zombies"
+     ],
+     [
+      3,
+      "Artist",
+      "Michael Jackson"
+     ]
+    ],
+    "fact": "It’s the best-selling album in the world.",
+    "source": "https://en.wikipedia.org/wiki/Thriller_(album)"
+   },
+   {
+    "kind": "Composer",
+    "answer": "Ludwig van Beethoven",
+    "ok": [
+     "beethoven",
+     "ludwig von beethoven",
+     "van beethoven"
+    ],
+    "free": "Said to have counted out 60 coffee beans for each cup.",
+    "clues": [
+     [
+      1,
+      "Born in",
+      "Bonn"
+     ],
+     [
+      1,
+      "Change of heart",
+      "Scratched out a dedication to Napoleon"
+     ],
+     [
+      2,
+      "Count",
+      "Nine symphonies, but only one opera"
+     ],
+     [
+      2,
+      "Famous opening",
+      "Short, short, short, long"
+     ],
+     [
+      3,
+      "Struggle",
+      "Went deaf, and went on composing"
+     ]
+    ],
+    "fact": "At the first night of his Ninth, he had to be turned round to see the applause.",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+   },
+   {
+    "kind": "Band",
+    "answer": "Kraftwerk",
+    "ok": [],
+    "free": "Their first hit was cut down from a 22-minute piece about a drive.",
+    "clues": [
+     [
+      1,
+      "From",
+      "Düsseldorf"
+     ],
+     [
+      1,
+      "On stage",
+      "Robots stood in for them"
+     ],
+     [
+      2,
+      "Borrowed by",
+      "Afrika Bambaataa, for Planet Rock"
+     ],
+     [
+      2,
+      "Name means",
+      "Power station"
+     ],
+     [
+      3,
+      "Songs",
+      "The Model and Autobahn"
+     ]
+    ],
+    "fact": "Ralf Hütter and Florian Schneider met as music students.",
+    "source": "https://en.wikipedia.org/wiki/Kraftwerk"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Film",
+    "answer": "Toy Story",
+    "ok": [
+     "toy story 1"
+    ],
+    "free": "An early version made its hero so nasty that work was stopped.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1995"
+     ],
+     [
+      1,
+      "A first",
+      "The first full-length film made entirely on computers"
+     ],
+     [
+      2,
+      "Studio",
+      "Pixar"
+     ],
+     [
+      2,
+      "The boy",
+      "Andy"
+     ],
+     [
+      3,
+      "Stars",
+      "Woody and Buzz Lightyear"
+     ]
+    ],
+    "fact": "The people who made it call the screening that stopped it the Black Friday Incident.",
+    "source": "https://en.wikipedia.org/wiki/Toy_Story"
+   },
+   {
+    "kind": "Director",
+    "answer": "Alfred Hitchcock",
+    "ok": [
+     "hitchcock",
+     "sir alfred hitchcock"
+    ],
+    "free": "Look carefully and you’ll spot him in most of his own films.",
+    "clues": [
+     [
+      1,
+      "Born in",
+      "London, 1899"
+     ],
+     [
+      1,
+      "Oscars",
+      "Five nominations for best director, no win"
+     ],
+     [
+      2,
+      "On TV",
+      "Stepped into a drawing of his own profile"
+     ],
+     [
+      2,
+      "Composer",
+      "Often worked with Bernard Herrmann"
+     ],
+     [
+      3,
+      "Films",
+      "Psycho, Vertigo and The Birds"
+     ]
+    ],
+    "fact": "For Psycho he asked cinemas to let nobody in once the film had started.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+   },
+   {
+    "kind": "Film",
+    "answer": "Metropolis",
+    "ok": [
+     "metropolis 1927"
+    ],
+    "free": "Large parts of it were missing for about 80 years.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1927"
+     ],
+     [
+      1,
+      "Found again",
+      "In a museum in Buenos Aires, in 2008"
+     ],
+     [
+      2,
+      "Director",
+      "Fritz Lang"
+     ],
+     [
+      2,
+      "Story",
+      "The rich live high up, the workers underground"
+     ],
+     [
+      3,
+      "Famous figure",
+      "A metal robot made to look like a woman called Maria"
+     ]
+    ],
+    "fact": "It was one of the most expensive films of its day.",
+    "source": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+   }
+  ],
+  "places": [
+   {
+    "kind": "River",
+    "answer": "Amazon River",
+    "ok": [
+     "amazon",
+     "the amazon",
+     "river amazon",
+     "the amazon river"
+    ],
+    "free": "It’s thousands of kilometres long, and no bridge crosses its main course.",
+    "clues": [
+     [
+      1,
+      "Starts in",
+      "The Andes"
+     ],
+     [
+      1,
+      "Residents",
+      "Pink dolphins"
+     ],
+     [
+      2,
+      "Ends in",
+      "Brazil"
+     ],
+     [
+      2,
+      "Record",
+      "Carries far more water than any other"
+     ],
+     [
+      3,
+      "Around it",
+      "The largest rainforest on Earth"
+     ]
+    ],
+    "fact": "It carries about a fifth of all the river water that reaches the world’s oceans.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_River"
+   },
+   {
+    "kind": "Country",
+    "answer": "Bhutan",
+    "ok": [
+     "kingdom of bhutan"
+    ],
+    "free": "Its capital has no traffic lights.",
+    "clues": [
+     [
+      1,
+      "Television",
+      "Not allowed until 1999"
+     ],
+     [
+      1,
+      "In its constitution",
+      "At least 60% must stay forest"
+     ],
+     [
+      2,
+      "Neighbours",
+      "China and India"
+     ],
+     [
+      2,
+      "Flag",
+      "A white dragon"
+     ],
+     [
+      3,
+      "It measures",
+      "Gross National Happiness"
+     ]
+    ],
+    "fact": "Climbing its highest mountains is banned, so Gangkhar Puensum may be the highest unclimbed peak on Earth.",
+    "source": "https://en.wikipedia.org/wiki/Bhutan"
+   },
+   {
+    "kind": "Place",
+    "answer": "Darvaza gas crater",
+    "ok": [
+     "door to hell",
+     "the door to hell",
+     "gates of hell",
+     "gate to hell",
+     "gateway to hell",
+     "darvaza",
+     "darvaza crater",
+     "derweze",
+     "shining of karakum"
+    ],
+    "free": "It’s thought to be an accident that got out of hand.",
+    "clues": [
+     [
+      1,
+      "Size",
+      "60 to 70 metres across"
+     ],
+     [
+      1,
+      "Best seen",
+      "At night"
+     ],
+     [
+      2,
+      "Desert",
+      "The Karakum"
+     ],
+     [
+      2,
+      "Country",
+      "Turkmenistan"
+     ],
+     [
+      3,
+      "What it is",
+      "A pit of gas that has burned for decades"
+     ]
+    ],
+    "fact": "Nobody is sure when it was lit. The usual story says 1971, but local geologists have said the 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Play",
+    "answer": "Romeo and Juliet",
+    "ok": [
+     "romeo juliet",
+     "romeo n juliet"
+    ],
+    "free": "The whole love story takes less than a week.",
+    "clues": [
+     [
+      1,
+      "Written",
+      "In the 1590s"
+     ],
+     [
+      1,
+      "Helper",
+      "A friar with a risky plan"
+     ],
+     [
+      2,
+      "Where",
+      "Verona"
+     ],
+     [
+      2,
+      "Families",
+      "Montagues and Capulets"
+     ],
+     [
+      3,
+      "Author",
+      "Shakespeare, on two young lovers"
+     ]
+    ],
+    "fact": "In the play, the famous balcony is never mentioned: the text only says “window”.",
+    "source": "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Moby-Dick",
+    "ok": [
+     "moby dick",
+     "mobydick",
+     "moby dick or the whale"
+    ],
+    "free": "It sold badly, and its author died almost forgotten.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1851"
+     ],
+     [
+      1,
+      "Detours",
+      "Whole chapters on the anatomy of an animal"
+     ],
+     [
+      2,
+      "Ship",
+      "The Pequod"
+     ],
+     [
+      2,
+      "Narrator",
+      "He asks you to call him Ishmael"
+     ],
+     [
+      3,
+      "The hunt",
+      "Captain Ahab wants revenge on a white whale"
+     ]
+    ],
+    "fact": "It was partly inspired by the Essex, a ship that was sunk by a sperm whale in 1820.",
+    "source": "https://en.wikipedia.org/wiki/Moby-Dick"
+   },
+   {
+    "kind": "Epic",
+    "answer": "Epic of Gilgamesh",
+    "ok": [
+     "gilgamesh",
+     "the epic of gilgamesh"
+    ],
+    "free": "Forgotten for some two thousand years, then dug up in the 1800s.",
+    "clues": [
+     [
+      1,
+      "Written on",
+      "Clay tablets"
+     ],
+     [
+      1,
+      "The search",
+      "How to live for ever"
+     ],
+     [
+      2,
+      "Where",
+      "Mesopotamia"
+     ],
+     [
+      2,
+      "Best friend",
+      "Enkidu, a wild man"
+     ],
+     [
+      3,
+      "Its hero",
+      "The king of Uruk, in one of the oldest stories we have"
+     ]
+    ],
+    "fact": "It tells of a great flood, with a boat and birds sent out to look for land.",
+    "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+   }
+  ]
+ }
+}

@@ -14,9 +14,10 @@ async function refresh(env) {
   if (!r.ok) throw new Error('manifest ' + r.status);
   const m = await r.json(), list = Object.entries(m.files || {});
   if (cur && cur.id === m.id) return memo = cur;
-  if (!m.files['index.html'] || list.length > 40) throw new Error('manifest not valid');
+  if (!m.files['index.html'] || list.length > 900) throw new Error('manifest not valid');
   if (cur && cur.count && m.count < cur.count * .85) throw new Error('too few records: ' + m.count + ' after ' + cur.count);
-  const have = new Set((await env.FILES.list({ prefix: 'f:' })).keys.map(k => k.name));
+  const have = new Set((await env.FILES.list({ prefix: 'f:' })).keys.map(k => k.name)); // the first 1,000 only, so also:
+  for (const f of Object.values(cur?.files || {})) have.add('f:' + f.sha);
   for (const [path, f] of list) {
     if (!/^[\w.-]+$/.test(path) || !/^[0-9a-f]{64}$/.test(f.sha) || !TYPES[path.split('.').pop()]) throw new Error('bad entry ' + path);
     if (have.has('f:' + f.sha)) continue;

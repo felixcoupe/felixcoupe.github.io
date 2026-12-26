@@ -1,0 +1,950 @@
+{
+ "date": "2026-12-27",
+ "themes": {
+  "history": [
+   {
+    "kind": "Structure",
+    "answer": "Berlin Wall",
+    "ok": [
+     "the berlin wall",
+     "berliner mauer"
+    ],
+    "free": "It went up almost overnight.",
+    "clues": [
+     [
+      1,
+      "Lasted",
+      "28 years"
+     ],
+     [
+      1,
+      "Length",
+      "About 155 kilometres"
+     ],
+     [
+      2,
+      "Built",
+      "From August 1961"
+     ],
+     [
+      2,
+      "Famous crossing",
+      "Checkpoint Charlie"
+     ],
+     [
+      3,
+      "What it did",
+      "Split a German city between East and West"
+     ]
+    ],
+    "fact": "It has now been gone for longer than it stood.",
+    "source": "https://en.wikipedia.org/wiki/Berlin_Wall"
+   },
+   {
+    "kind": "Person",
+    "answer": "Genghis Khan",
+    "ok": [
+     "genghis",
+     "chinggis khan",
+     "temujin",
+     "ghengis khan",
+     "gengis khan"
+    ],
+    "free": "Nobody knows where he is buried.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "Around 1162"
+     ],
+     [
+      1,
+      "Childhood",
+      "Lost his father young, and the clan left the family behind"
+     ],
+     [
+      2,
+      "The name",
+      "It’s a title. He was born with another one"
+     ],
+     [
+      2,
+      "Grandson",
+      "Kublai"
+     ],
+     [
+      3,
+      "Founded",
+      "The Mongol Empire"
+     ]
+    ],
+    "fact": "Even his birth year is disputed: historians have argued for 1155, 1162 and 1167.",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan"
+   },
+   {
+    "kind": "Event",
+    "answer": "Tulip mania",
+    "ok": [
+     "tulipmania",
+     "tulip fever",
+     "tulip bubble",
+     "tulip craze",
+     "tulip mania bubble"
+    ],
+    "free": "For a few weeks the prices made sense. Then nobody turned up to buy.",
+    "clues": [
+     [
+      1,
+      "Peak",
+      "The winter of 1636 to 1637"
+     ],
+     [
+      1,
+      "What was sold",
+      "Often only a promise, for something still in the ground"
+     ],
+     [
+      2,
+      "Where",
+      "The Dutch Republic"
+     ],
+     [
+      2,
+      "Most wanted",
+      "Striped ones. The stripes came from a virus"
+     ],
+     [
+      3,
+      "Often called",
+      "The first famous bubble, over a flower"
+     ]
+    ],
+    "fact": "Historians now think that the damage was much smaller than the legend says.",
+    "source": "https://en.wikipedia.org/wiki/Tulip_mania"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Stadium",
+    "answer": "Wembley Stadium",
+    "ok": [
+     "wembley",
+     "the new wembley",
+     "new wembley"
+    ],
+    "free": "Its first final drew far more people than it was built for.",
+    "clues": [
+     [
+      1,
+      "First opened",
+      "1923"
+     ],
+     [
+      1,
+      "Helpful animal",
+      "A pale horse called Billie"
+     ],
+     [
+      2,
+      "Lost landmark",
+      "Twin towers"
+     ],
+     [
+      2,
+      "Holds",
+      "90,000"
+     ],
+     [
+      3,
+      "Home of",
+      "The England team and the FA Cup final"
+     ]
+    ],
+    "fact": "The arch over the new one is 133 metres high.",
+    "source": "https://en.wikipedia.org/wiki/Wembley_Stadium"
+   },
+   {
+    "kind": "Player",
+    "answer": "Johan Cruyff",
+    "ok": [
+     "cruyff",
+     "johan cruijff",
+     "cruijff",
+     "johan cruyf"
+    ],
+    "free": "Wore 14 when starting players wore 1 to 11.",
+    "clues": [
+     [
+      1,
+      "World Cup",
+      "Lost the only final he played in"
+     ],
+     [
+      1,
+      "As a coach",
+      "Swapped cigarettes for lollipops"
+     ],
+     [
+      2,
+      "Clubs",
+      "Ajax and Barcelona, as player and coach"
+     ],
+     [
+      2,
+      "Country",
+      "The Netherlands"
+     ],
+     [
+      3,
+      "The move",
+      "A trick turn that’s named after him"
+     ]
+    ],
+    "fact": "He won the Ballon d’Or three times, in 1971, 1973 and 1974.",
+    "source": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+   },
+   {
+    "kind": "Match",
+    "answer": "Maracanazo",
+    "ok": [
+     "the maracanazo",
+     "maracanaco",
+     "maracana blow",
+     "1950 world cup final",
+     "uruguay v brazil 1950",
+     "brazil v uruguay 1950",
+     "agony of maracana"
+    ],
+    "free": "Newspapers had already named the champions before kick-off.",
+    "clues": [
+     [
+      1,
+      "When",
+      "July 1950"
+     ],
+     [
+      1,
+      "Crowd",
+      "More than 170,000, and then silence"
+     ],
+     [
+      2,
+      "Winning goal",
+      "Alcides Ghiggia"
+     ],
+     [
+      2,
+      "Score",
+      "2–1 to the visitors"
+     ],
+     [
+      3,
+      "What happened",
+      "Uruguay beat Brazil in Rio to win the World Cup"
+     ]
+    ],
+    "fact": "Brazil gave up their white shirts afterwards. A newspaper contest led to the yellow ones.",
+    "source": "https://en.wikipedia.org/wiki/Maracanazo"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Object",
+    "answer": "Black hole",
+    "ok": [
+     "black holes",
+     "a black hole"
+    ],
+    "free": "The first picture of one came out in 2019.",
+    "clues": [
+     [
+      1,
+      "Origin",
+      "Some very big stars end this way"
+     ],
+     [
+      1,
+      "Time",
+      "Clocks near one run slow"
+     ],
+     [
+      2,
+      "Edge",
+      "It’s called the event horizon"
+     ],
+     [
+      2,
+      "Near us",
+      "A huge one sits at the centre of the Milky Way"
+     ],
+     [
+      3,
+      "Famous for",
+      "Not even light gets out"
+     ]
+    ],
+    "fact": "The one at the heart of our galaxy is about four million times the mass of the Sun.",
+    "source": "https://en.wikipedia.org/wiki/Black_hole"
+   },
+   {
+    "kind": "Discovery",
+    "answer": "Penicillin",
+    "ok": [
+     "penicilin",
+     "penecillin"
+    ],
+    "free": "It was found because someone left a mess behind when they went on holiday.",
+    "clues": [
+     [
+      1,
+      "When",
+      "1928"
+     ],
+     [
+      1,
+      "Where",
+      "St Mary’s Hospital, London"
+     ],
+     [
+      2,
+      "Found by",
+      "Alexander Fleming"
+     ],
+     [
+      2,
+      "Source",
+      "A mould"
+     ],
+     [
+      3,
+      "What it is",
+      "The first antibiotic to be widely used"
+     ]
+    ],
+    "fact": "Its Oxford developers rubbed the mould into their coats, so that it would survive if they had to flee.",
+    "source": "https://en.wikipedia.org/wiki/Penicillin"
+   },
+   {
+    "kind": "Theorem",
+    "answer": "Noether’s theorem",
+    "ok": [
+     "noether",
+     "noethers first theorem",
+     "noether theorem"
+    ],
+    "free": "It explains why some things can never run out.",
+    "clues": [
+     [
+      1,
+      "Field",
+      "Where mathematics meets physics"
+     ],
+     [
+      1,
+      "Published",
+      "1918"
+     ],
+     [
+      2,
+      "Its author",
+      "Taught for years at a university without pay"
+     ],
+     [
+      2,
+      "Example",
+      "Energy is conserved because the laws of physics don’t change over time"
+     ],
+     [
+      3,
+      "What it says",
+      "Every symmetry has a matching conservation law"
+     ]
+    ],
+    "fact": "Some of its author’s lectures were advertised under David Hilbert’s name, as women weren’t allowed to teach.",
+    "source": "https://en.wikipedia.org/wiki/Noether%27s_theorem"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Game",
+    "answer": "Pac-Man",
+    "ok": [
+     "pacman",
+     "puck man",
+     "puckman"
+    ],
+    "free": "Its star may owe his shape to a missing slice.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1980"
+     ],
+     [
+      1,
+      "Name change",
+      "One letter was too easy for vandals to alter"
+     ],
+     [
+      2,
+      "Maker",
+      "Namco"
+     ],
+     [
+      2,
+      "Enemies",
+      "Blinky, Pinky, Inky and Clyde"
+     ],
+     [
+      3,
+      "How it plays",
+      "Eat every dot in the maze"
+     ]
+    ],
+    "fact": "A bug makes level 256 impossible to finish: half of the screen turns to nonsense.",
+    "source": "https://en.wikipedia.org/wiki/Pac-Man"
+   },
+   {
+    "kind": "Game",
+    "answer": "Portal",
+    "ok": [
+     "portal 1"
+    ],
+    "free": "It grew out of a student project.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2007"
+     ],
+     [
+      1,
+      "Sold in",
+      "The Orange Box"
+     ],
+     [
+      2,
+      "Best friend",
+      "A cube with a heart on it"
+     ],
+     [
+      2,
+      "Villain",
+      "GLaDOS"
+     ],
+     [
+      3,
+      "How it plays",
+      "Shoot two linked holes, then walk through them"
+     ]
+    ],
+    "fact": "The song at the end, Still Alive, was written by Jonathan Coulton.",
+    "source": "https://en.wikipedia.org/wiki/Portal_(video_game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Shadow of the Colossus",
+    "ok": [
+     "wander and the colossus",
+     "sotc"
+    ],
+    "free": "There are only sixteen enemies in the whole game.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2005"
+     ],
+     [
+      1,
+      "Companion",
+      "A horse called Agro"
+     ],
+     [
+      2,
+      "Why",
+      "To bring a girl back to life"
+     ],
+     [
+      2,
+      "Maker",
+      "Team Ico, led by Fumito Ueda"
+     ],
+     [
+      3,
+      "Enemies",
+      "Giants that you have to climb"
+     ]
+    ],
+    "fact": "Early plans had 48 enemies. The team cut them to 16.",
+    "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Band",
+    "answer": "ABBA",
+    "ok": [],
+    "free": "They reportedly turned down a billion dollars to go on tour again.",
+    "clues": [
+     [
+      1,
+      "Formed in",
+      "Stockholm, 1972"
+     ],
+     [
+      1,
+      "Return",
+      "A new album in 2021, after 40 years"
+     ],
+     [
+      2,
+      "Big break",
+      "Won Eurovision in 1974"
+     ],
+     [
+      2,
+      "Name",
+      "Made from the members’ initials"
+     ],
+     [
+      3,
+      "Songs",
+      "Dancing Queen and Waterloo"
+     ]
+    ],
+    "fact": "A Swedish fish-canning company already had the name, and agreed to share it.",
+    "source": "https://en.wikipedia.org/wiki/ABBA"
+   },
+   {
+    "kind": "Instrument",
+    "answer": "Theremin",
+    "ok": [
+     "the theremin",
+     "theramin",
+     "thereminvox",
+     "termenvox",
+     "etherphone",
+     "aetherphone"
+    ],
+    "free": "It was invented by accident, in Soviet research on sensors.",
+    "clues": [
+     [
+      1,
+      "Invented",
+      "Around 1920"
+     ],
+     [
+      1,
+      "Famous maker",
+      "Robert Moog built these before synthesisers"
+     ],
+     [
+      2,
+      "Often heard in",
+      "1950s science fiction films"
+     ],
+     [
+      2,
+      "Parts",
+      "Two metal antennas"
+     ],
+     [
+      3,
+      "How to play it",
+      "Move your hands near it, and never touch it"
+     ]
+    ],
+    "fact": "The Beach Boys’ Good Vibrations uses an instrument that sounds like one, but isn’t.",
+    "source": "https://en.wikipedia.org/wiki/Theremin"
+   },
+   {
+    "kind": "Ballet",
+    "answer": "The Rite of Spring",
+    "ok": [
+     "rite of spring",
+     "le sacre du printemps",
+     "sacre du printemps",
+     "rites of spring"
+    ],
+    "free": "Its first night is remembered for the noise from the audience.",
+    "clues": [
+     [
+      1,
+      "First night",
+      "29 May 1913"
+     ],
+     [
+      1,
+      "Where",
+      "The Théâtre des Champs-Élysées, Paris"
+     ],
+     [
+      2,
+      "Steps by",
+      "Vaslav Nijinsky"
+     ],
+     [
+      2,
+      "Opens with",
+      "A strangely high bassoon"
+     ],
+     [
+      3,
+      "Composer",
+      "Igor Stravinsky"
+     ]
+    ],
+    "fact": "Disney used the music for the dinosaurs in Fantasia.",
+    "source": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "TV series",
+    "answer": "The Simpsons",
+    "ok": [
+     "simpsons"
+    ],
+    "free": "Its creator named most of the main characters after his own family.",
+    "clues": [
+     [
+      1,
+      "Began",
+      "Its own show started in December 1989"
+     ],
+     [
+      1,
+      "First seen on",
+      "The Tracey Ullman Show"
+     ],
+     [
+      2,
+      "Where",
+      "Springfield"
+     ],
+     [
+      2,
+      "Look",
+      "Yellow skin"
+     ],
+     [
+      3,
+      "Family",
+      "Homer, Marge, Bart, Lisa and Maggie"
+     ]
+    ],
+    "fact": "It’s the longest-running American animated series and sitcom.",
+    "source": "https://en.wikipedia.org/wiki/The_Simpsons"
+   },
+   {
+    "kind": "Film",
+    "answer": "Casablanca",
+    "ok": [],
+    "free": "The line that everyone quotes from it is never said in it.",
+    "clues": [
+     [
+      1,
+      "First shown",
+      "1942"
+     ],
+     [
+      1,
+      "Prize",
+      "The Oscar for Best Picture"
+     ],
+     [
+      2,
+      "Everyone wants",
+      "Letters of transit"
+     ],
+     [
+      2,
+      "Stars",
+      "Humphrey Bogart and Ingrid Bergman"
+     ],
+     [
+      3,
+      "Where",
+      "Rick’s café, in Morocco"
+     ]
+    ],
+    "fact": "Many of the actors playing refugees were refugees from Nazi Europe themselves.",
+    "source": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+   },
+   {
+    "kind": "Film",
+    "answer": "The Third Man",
+    "ok": [
+     "third man",
+     "3rd man",
+     "the 3rd man"
+    ],
+    "free": "One instrument plays its whole soundtrack.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1949"
+     ],
+     [
+      1,
+      "Writer",
+      "Graham Greene"
+     ],
+     [
+      2,
+      "The instrument",
+      "A zither"
+     ],
+     [
+      2,
+      "Final chase",
+      "Through the sewers"
+     ],
+     [
+      3,
+      "Where",
+      "Vienna after the war, with Orson Welles as Harry Lime"
+     ]
+    ],
+    "fact": "Orson Welles added the film’s famous speech about cuckoo clocks himself.",
+    "source": "https://en.wikipedia.org/wiki/The_Third_Man"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Mountain",
+    "answer": "Mount Everest",
+    "ok": [
+     "everest",
+     "mt everest",
+     "sagarmatha",
+     "chomolungma",
+     "qomolangma"
+    ],
+    "free": "It’s still growing, by a few millimetres a year.",
+    "clues": [
+     [
+      1,
+      "Name",
+      "After a surveyor who objected to the honour"
+     ],
+     [
+      1,
+      "Earlier label",
+      "Peak XV"
+     ],
+     [
+      2,
+      "First climbed",
+      "29 May 1953"
+     ],
+     [
+      2,
+      "Border",
+      "Nepal and China"
+     ],
+     [
+      3,
+      "Record",
+      "The highest point above sea level"
+     ]
+    ],
+    "fact": "Its official height, agreed in 2020, is 8,848.86 metres.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+   },
+   {
+    "kind": "City",
+    "answer": "Istanbul",
+    "ok": [
+     "constantinople",
+     "byzantium",
+     "stamboul"
+    ],
+    "free": "It has been the capital of more than one empire.",
+    "clues": [
+     [
+      1,
+      "Famous residents",
+      "Its street cats"
+     ],
+     [
+      1,
+      "Surprise",
+      "Its country’s biggest city, but not the capital"
+     ],
+     [
+      2,
+      "Water",
+      "The Bosphorus"
+     ],
+     [
+      2,
+      "Landmark",
+      "Hagia Sophia"
+     ],
+     [
+      3,
+      "Position",
+      "On two continents, Europe and Asia"
+     ]
+    ],
+    "fact": "Its Grand Bazaar has more than 4,000 shops.",
+    "source": "https://en.wikipedia.org/wiki/Istanbul"
+   },
+   {
+    "kind": "Islands",
+    "answer": "Svalbard",
+    "ok": [
+     "spitsbergen",
+     "svalbard islands"
+    ],
+    "free": "You don’t need a visa to live here.",
+    "clues": [
+     [
+      1,
+      "Going for a walk?",
+      "Take something to scare off polar bears"
+     ],
+     [
+      1,
+      "Treaty",
+      "Signed in Paris in 1920"
+     ],
+     [
+      2,
+      "Belongs to",
+      "Norway"
+     ],
+     [
+      2,
+      "Main town",
+      "Longyearbyen"
+     ],
+     [
+      3,
+      "Safe store",
+      "A vault with seeds from all over the world"
+     ]
+    ],
+    "fact": "In Longyearbyen the sun stays down from late October to mid-February.",
+    "source": "https://en.wikipedia.org/wiki/Svalbard"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Character",
+    "answer": "Sherlock Holmes",
+    "ok": [
+     "sherlock",
+     "holmes"
+    ],
+    "free": "His author got tired of him, killed him off, and had to bring him back.",
+    "clues": [
+     [
+      1,
+      "First seen",
+      "1887"
+     ],
+     [
+      1,
+      "Plays",
+      "The violin"
+     ],
+     [
+      2,
+      "Retires to",
+      "Sussex, to keep bees"
+     ],
+     [
+      2,
+      "Enemy",
+      "Professor Moriarty"
+     ],
+     [
+      3,
+      "Address",
+      "221B Baker Street"
+     ]
+    ],
+    "fact": "He never says “Elementary, my dear Watson” in the original stories.",
+    "source": "https://en.wikipedia.org/wiki/Sherlock_Holmes"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Nineteen Eighty-Four",
+    "ok": [
+     "1984"
+    ],
+    "free": "Its author finished it on a Scottish island, seriously ill.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1949"
+     ],
+     [
+      1,
+      "Earlier title",
+      "The Last Man in Europe"
+     ],
+     [
+      2,
+      "First line",
+      "The clocks are striking thirteen"
+     ],
+     [
+      2,
+      "Main character",
+      "Winston Smith"
+     ],
+     [
+      3,
+      "Who’s watching",
+      "Big Brother"
+     ]
+    ],
+    "fact": "It gave English the words doublethink, thoughtcrime and Newspeak.",
+    "source": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Middlemarch",
+    "ok": [
+     "middle march"
+    ],
+    "free": "The author used a man’s name.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "In eight parts, in 1871 and 1872"
+     ],
+     [
+      1,
+      "Second title",
+      "A Study of Provincial Life"
+     ],
+     [
+      2,
+      "Fan",
+      "Virginia Woolf thought it a rare novel for grown-ups"
+     ],
+     [
+      2,
+      "Main character",
+      "Dorothea Brooke"
+     ],
+     [
+      3,
+      "Author",
+      "George Eliot"
+     ]
+    ],
+    "fact": "It began as two separate stories, which the author decided to join.",
+    "source": "https://en.wikipedia.org/wiki/Middlemarch"
+   }
+  ]
+ }
+}

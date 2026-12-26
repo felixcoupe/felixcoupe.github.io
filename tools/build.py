@@ -11,6 +11,9 @@ if d == 'data-centre-map':  # the infographic plots must belong to this list of 
         import subprocess
         subprocess.run([sys.executable, 'tools/map/layout.py'], check=True)
         if stale(): sys.exit('tools/map/layout.py did not update the plots, so nothing was built')
+if d == 'third-degree':  # check the puzzles first, and write nothing if one is not right
+    import subprocess
+    if subprocess.run([sys.executable, 'tools/third-degree/build.py']).returncode: sys.exit('nothing was built')
 shutil.rmtree(out, ignore_errors=True); os.makedirs(out); files = {}
 for n in sorted(os.listdir(d)):
     if not os.path.isfile(f'{d}/{n}'): continue
@@ -19,5 +22,6 @@ for n in sorted(os.listdir(d)):
     s = hashlib.sha256(b).hexdigest(); files[n] = {'sha': s, 'size': len(b)}; open(f'{out}/{s}', 'wb').write(b)
 count = 0
 if os.path.exists(f'{d}/sites.json'): count = len(json.load(open(f'{d}/sites.json')).get('s', []))
+if d == 'third-degree': count = len(json.load(open(f'{d}/days.json'))['days'])  # the Worker refuses a version that lost days
 m = {'id': hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:16], 'made': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'count': count, 'files': files}
 json.dump(m, open(f'{out}/manifest.json', 'w'), indent=1); print(d, m['id'], len(files), 'files', sum(f['size'] for f in files.values()) // 1024, 'KB', count, 'records')
