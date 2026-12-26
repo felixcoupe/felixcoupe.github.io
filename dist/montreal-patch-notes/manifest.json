@@ -1,15 +1,15 @@
 {
- "id": "d526effe934c10eb",
- "made": "2026-12-26T08:07Z",
+ "id": "0e421b21d4a5d34d",
+ "made": "2026-12-26T08:19Z",
  "count": 0,
  "files": {
   "fr.html": {
-   "sha": "7f7687c730d6f3d5498e8a83488778e7543be6b3ee9ffb9359048fd51aece383",
-   "size": 27574
+   "sha": "cb0c41d57724d933721c76501958604ca577900c2c2831d5a32a5c0078070282",
+   "size": 27799
   },
   "index.html": {
-   "sha": "0c9ed095e105d8bd7db95b1a3932117ddd530f929a32db21e1f73a2f138cd5ff",
-   "size": 27258
+   "sha": "a662ec13f8ee1bd01757e7e99b5d41acf1df2392f3cd0c73edbaa6ca3544b183",
+   "size": 27454
   },
   "preview-fr.png": {
    "sha": "662d56138b3eb5ecc3c7e065812d86c0b8d40674348f5bfefab4f64122b8dd92",

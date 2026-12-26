@@ -42,15 +42,15 @@ p{margin:0}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px
 header{background:var(--sky)}
 header .in{padding:clamp(24px,4vw,48px) 0 0;margin:0 max(5vw,16px)}
 @media(min-width:1200px){header .in{margin:auto}}
-h1{font-size:clamp(44px,8vw,84px)}
+h1{font-size:clamp(44px,7vw,84px)}
 header p{font-size:clamp(18px,2.2vw,22px);line-height:1.4;max-width:34em;margin-top:12px}
 header .ver{font-weight:600}
 /* The language switch: two halves of one button, with the current language filled in. */
 nav{display:flex;width:fit-content;margin:0 0 16px auto;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
-nav a{display:grid;place-items:center;min-height:42px;padding:0 14px;font-weight:600;font-size:16px;text-decoration:none}
+nav a{display:grid;place-items:center;min-height:44px;padding:0 14px;font-weight:600;font-size:16px;text-decoration:none}
 nav a:hover{text-decoration:underline}nav a[aria-current]{background:var(--ink);color:var(--sky)}nav a:focus-visible{outline-offset:-5px}
 @media(min-width:760px){header .in{position:relative}nav{position:absolute;right:0;top:clamp(24px,4vw,48px);margin:0}}
-header svg{display:block;width:100%;height:clamp(270px,38vw,460px);margin-top:12px}
+header svg{display:block;width:100%;height:clamp(270px,min(38vw,52vh),460px);margin-top:12px}
 svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;fill:#fff}
 </style>
 <header>
@@ -60,7 +60,7 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:70
   <p class="ver">Patch 26.51, en ligne du 14 au 20 décembre 2026</p>
   <p>Être propriétaire ou se stationner n’importe comment, ça coûte plus cher. Un boulevard est enfin fini. L’hiver, lui, ne charge toujours pas.</p>
  </div>
- <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Une rue de triplex en brique à Montréal, avec un escalier extérieur. Un cône orange, un nid-de-poule et l’hiver absent portent des étiquettes de jeu vidéo.">
+ <svg viewBox="350 0 500 420" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Une rue de triplex en brique à Montréal, avec un escalier extérieur. Un cône orange, un nid-de-poule et l’hiver absent portent des étiquettes de jeu vidéo.">
   <defs>
    <g id="w"><path d="M0 0h44v66H0z" fill="#2b1a1c"/><path d="M4 4h36v58H4z" fill="var(--glass)"/><path d="M4 4h36L4 40z" fill="#fff" opacity=".28"/><path d="M4 32h36v3H4z" fill="#2b1a1c"/><path d="M-4 66h52v7H-4z" fill="#e8dccb"/></g>
    <g id="d"><path d="M0 0h46v92H0z" fill="#2b1a1c"/><path d="M5 5h36v87H5z" fill="#2f6d74"/><path d="M11 12h24v34H11z" fill="var(--glass)"/><circle cx="35" cy="56" r="2.500" fill="#e8dccb"/></g>
@@ -68,7 +68,9 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:70
   <!-- the mountain and its cross -->
   <path d="M0 260C180 150 330 60 560 70S960 190 1200 170V420H0z" fill="var(--hill)"/>
   <path d="M560 70V34m-11 11h22" stroke="var(--ink)" stroke-width="3" opacity=".55" fill="none"/>
-  <!-- three triplexes -->
+  <!-- The triplexes, drawn once. Copies on both sides carry the street on for wide screens. -->
+  <use href="#street" x="-2480"/><use href="#street" x="2480"/><use href="#street" x="-1240"/><use href="#street" x="1240"/>
+  <g id="street">
   <path d="M-20 128h330v202H-20z" fill="#b4694a"/><path d="M-24 116h338v14H-24z" fill="#e8dccb"/>
   <path d="M310 98h330v232H310z" fill="#98382a"/><path d="M304 84h342v16H304z" fill="#3b2024"/><path d="M430 84l45-26 45 26z" fill="#3b2024"/>
   <path d="M640 122h330v208H640z" fill="#7b3e46"/><path d="M634 110h342v14H634z" fill="#e8dccb"/>
@@ -83,9 +85,10 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:70
   <path d="M404 204v-34h92v34M418 204v-34m14 34v-34m14 34v-34m14 34v-34m14 34v-34" stroke="#1c1418" stroke-width="3" fill="none"/>
   <path d="M500 206h12v13h12v13h12v13h12v13h12v13h12v13h12v13h12v13h12v13h-17L495 213z" fill="#1c1418"/>
   <path d="M500 172L612 292M518 212v-20m24 46v-21m24 47v-21m24 47v-21m22 48v-27" stroke="#1c1418" stroke-width="3" fill="none"/>
+  </g>
   <!-- sidewalk and road -->
-  <path d="M0 326h1200v18H0z" fill="#c9c1bb"/><path d="M0 344h1200v76H0z" fill="#3a3340"/><path d="M0 344h1200v5H0z" fill="#000" opacity=".25"/>
-  <path d="M40 384h90v6H40zM210 384h90v6h-90zM960 384h90v6h-90zM1110 384h90v6h-90z" fill="#e8dccb" opacity=".6"/>
+  <path d="M-3000 326h7200v18h-7200z" fill="#c9c1bb"/><path d="M-3000 344h7200v76h-7200z" fill="#3a3340"/><path d="M-3000 344h7200v5h-7200z" fill="#000" opacity=".25"/>
+  <path d="M300 387H-3000M960 387H4200" stroke="#e8dccb" stroke-width="6" stroke-dasharray="90 80" opacity=".6" fill="none"/>
   <!-- pothole -->
   <path d="M640 390c10-22 60-24 104-22 52 2 96 6 92 24-4 20-60 22-108 20-50-2-96-4-88-22z" fill="#1a151f"/>
   <path d="M664 393c16-12 60-12 92-10 34 2 56 6 50 14-8 10-54 10-84 9-32-1-66-4-58-13z" fill="var(--sky)"/><path d="M690 392c24-5 56-4 74-1" stroke="#fff" stroke-width="3" opacity=".6" fill="none"/>
@@ -104,7 +107,7 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:70
 section h2{font-size:clamp(36px,5vw,52px)}
 section .sub{font-size:18px;margin:6px 0 clamp(16px,2.500vw,28px)}
 /* Three columns on a computer: the number, the words, the picture. Two on a tablet, one on a phone. */
-article{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,300px);gap:6px 32px;align-items:start;padding:26px 0;border-top:2px solid color-mix(in srgb,currentColor 30%,transparent)}
+article{display:grid;grid-template-columns:minmax(0,215px) minmax(0,1fr) minmax(0,300px);gap:6px 32px;align-items:start;padding:26px 0;border-top:2px solid color-mix(in srgb,currentColor 30%,transparent)}
 figure{margin:0}figure svg{display:block;width:100%;height:auto}figcaption{font-size:15px;line-height:1.4;margin-top:8px}
 .map{background:var(--water);border:4px solid #1f1726;border-radius:14px}
 .map text{fill:var(--ink);stroke:var(--near);paint-order:stroke;stroke-linejoin:round}.map text.n{fill:#fff;stroke:none}
@@ -182,10 +185,14 @@ article .src{font-size:15px;margin-top:8px}
 </div></section>
 
 <style>
-dl{margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+dl{margin:20px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+@media(max-width:1000px){dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){dl{grid-template-columns:minmax(0,1fr)}}
 sup{font-size:.65em;line-height:0}dl svg{display:block;height:150px;width:auto;max-width:100%;margin-bottom:14px}dl .map{height:150px}
 dt{font:700 27px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;color:#ff9a5c;margin-bottom:6px}
 dd{margin:0}
+/* Big monitors: everything is enlarged together, so the page isn't a thin strip in the middle. */
+@media(min-width:1700px){.in{zoom:1.2}}
+@media(min-width:2300px){.in{zoom:1.5}header svg{height:clamp(270px,52vh,640px)}}
 footer{font-size:16px}footer p{max-width:68ch}footer p+p{margin-top:10px}
 </style>
 <section class="band next"><div class="in">
