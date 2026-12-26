@@ -1,15 +1,15 @@
 {
- "id": "b646cebdd763bdb8",
- "made": "2026-12-26T08:00Z",
+ "id": "d526effe934c10eb",
+ "made": "2026-12-26T08:07Z",
  "count": 0,
  "files": {
   "fr.html": {
-   "sha": "de6b1591670e03edd1ca5d26532ba54fecbddbceeade2a19c92be0f9de4bc216",
-   "size": 27510
+   "sha": "7f7687c730d6f3d5498e8a83488778e7543be6b3ee9ffb9359048fd51aece383",
+   "size": 27574
   },
   "index.html": {
-   "sha": "88018a266ef96050ef7b9177e896860ce34c3196fb2b311901c9a07222bd8ae8",
-   "size": 27185
+   "sha": "0c9ed095e105d8bd7db95b1a3932117ddd530f929a32db21e1f73a2f138cd5ff",
+   "size": 27258
   },
   "preview-fr.png": {
    "sha": "662d56138b3eb5ecc3c7e065812d86c0b8d40674348f5bfefab4f64122b8dd92",
@@ -18,6 +18,10 @@
   "preview.png": {
    "sha": "58f188d00004538b48e0e052e9f57b920c0f7a251e539f2919fc4c5104ab5bda",
    "size": 28138
+  },
+  "switch.js": {
+   "sha": "cd40ef8d9111e3df536ef029e2d6fdaf62da8710802cb1d202db8758d26856d3",
+   "size": 1378
   }
  }
 }
