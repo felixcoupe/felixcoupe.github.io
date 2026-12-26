@@ -14,6 +14,9 @@ if d == 'data-centre-map':  # the infographic plots must belong to this list of 
 if d == 'third-degree':  # check the puzzles first, and write nothing if one is not right
     import subprocess
     if subprocess.run([sys.executable, 'tools/third-degree/build.py']).returncode: sys.exit('nothing was built')
+if d == 'montreal-patch-notes':  # an issue goes live unread, so nothing is built if one check fails
+    import subprocess
+    if subprocess.run([sys.executable, '-B', 'tools/patch-notes/check.py']).returncode: sys.exit('nothing was built')
 shutil.rmtree(out, ignore_errors=True); os.makedirs(out); files = {}
 for n in sorted(os.listdir(d)):
     if not os.path.isfile(f'{d}/{n}'): continue

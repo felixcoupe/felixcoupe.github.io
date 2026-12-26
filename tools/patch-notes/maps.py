@@ -1,18 +1,15 @@
 """Draws the small maps in montreal-patch-notes: python3 tools/patch-notes/maps.py
 Each map fills the gap between <!--map NAME--> and <!--/map-->, so everything else in the page is written by hand.
-To place something new, give xy() its longitude and latitude, and add a map to MAPS."""
-import json, os, re
+The maps of the week are described under "maps" in the newest file in tools/patch-notes/issues (see README.md).
+"defs" (the shapes that all maps share) is always drawn. "rem", "lasalle" and "homes" are special maps, drawn below."""
+import glob, json, os, re, sys
 here = os.path.dirname(os.path.abspath(__file__)); S = json.load(open(here + '/shapes.json'))
 folder = here + '/../../montreal-patch-notes/'
 PAGES = {'index.html': {}, 'fr.html': {  # the French page gets the same maps, with these words swapped
- 'St. Lawrence River': 'Fleuve Saint-Laurent', 'Rue Gordon': 'Rue Gordon', '3e Avenue': '3e Avenue', 'Downtown': 'Centre-ville', 'Old Montréal': 'Vieux-Montréal',
+ 'St. Lawrence River': 'Fleuve Saint-Laurent', 'Rue Gordon': 'Rue Gordon', '3e Avenue': '3e Avenue', 'Downtown': 'Centre-ville',
  'Street map of Verdun by the river. The rebuilt part of boulevard LaSalle, from 3e Avenue to rue Gordon, is marked in orange.': 'Plan de Verdun au bord du fleuve. La partie refaite du boulevard LaSalle, de la 3e Avenue à la rue Gordon, est en orange.',
  'Map of central Montréal with the number of housing projects in each borough: ': 'Carte du centre de Montréal avec le nombre de projets de logements par arrondissement : ', ', and 1 further up the island.': ', et 1 plus loin dans l’île.',
- 'Map of Montréal with pins on Saint-Laurent and Parc Jean-Drapeau.': 'Carte de Montréal avec des repères à Saint-Laurent et au parc Jean-Drapeau.',
- 'Map of southwest Montréal with a pin on Aréna Georges-Mantha.': 'Carte du sud-ouest de Montréal avec un repère à l’aréna Georges-Mantha.',
- 'Map of the REM light rail network, from Deux-Montagnes and Anse-à-l’Orme in the west, through downtown, to Brossard on the South Shore.': 'Carte du REM, de Deux-Montagnes et de l’Anse-à-l’Orme, à l’ouest, jusqu’à Brossard, sur la Rive-Sud, en passant par le centre-ville.',
- 'Map of downtown Montréal with a pin on Place de la Grande-Paix in Old Montréal.': 'Carte du centre-ville de Montréal avec un repère à la place de la Grande-Paix, dans le Vieux-Montréal.',
- 'Map with Le Sud-Ouest borough marked.': 'Carte où l’arrondissement du Sud-Ouest est indiqué.'}}
+ 'Map of the REM light rail network, from Deux-Montagnes and Anse-à-l’Orme in the west, through downtown, to Brossard on the South Shore.': 'Carte du REM, de Deux-Montagnes et de l’Anse-à-l’Orme, à l’ouest, jusqu’à Brossard, sur la Rive-Sud, en passant par le centre-ville.'}}
 xy = lambda lon, lat: (round((lon + 73.65) * 1560.51, 1), round(-(lat - 45.5) * 2226.4, 1))
 slug = lambda n: 'b-' + re.sub('[^a-z]+', '-', n.lower().translate(str.maketrans('éèêîïôâç', 'eeeiioac')))
 defs = f'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="land" d="{S["land"]}"/><g id="city">' + ''.join(f'<path id="{slug(n)}" d="{p}"/>' for n, p in S['boroughs'].items()) + '</g><g id="pin"><ellipse cx="0" cy="0" rx="13" ry="3.500" fill="#1f1726" opacity=".35"/><path d="M-12-3h24l2 4h-28z" fill="#b8420a"/><path d="M-2.500-32h5L10-3h-20z" fill="#ff7a2b"/><path d="M-4.500-23h9l2 7h-13z" fill="#fff"/></g></defs></svg>'
@@ -53,21 +50,60 @@ def lasalle():
             + pin(k, 135.3, 91.2, .95) + tag(k, 133.6, 97.4, '3e Avenue', 'end') + tag(k, 133.8, 86.2, 'Rue Gordon', 'end') + tag(k, 149.4, 81.4, 'St. Lawrence River', 'end', 14)
             + '<g transform="translate(144.300 97.600)"><circle r="4.700" fill="var(--water)" stroke="#1f1726" stroke-width=".35"/><g transform="scale(.0098) translate(110 70)"><use href="#city" fill="var(--near)"/><circle cx="135" cy="91" r="46" fill="#ff7a2b" stroke="#1f1726" stroke-width="22"/></g></g></svg>')
 
-paix = xy(-73.5548492, 45.5019892); arena = xy(-73.59552, 45.466947); e67 = xy(-73.5340211, 45.5115782)
-MAPS = {
- 'defs': defs,
- 'lasalle': lasalle(),
- 'homes': base(-118, -192, 420, 330, 'Map of central Montréal with the number of housing projects in each borough: Plateau 5, Sud-Ouest 5, Mercier–Hochelaga-Maisonneuve 3, Ville-Marie 2, Villeray–Saint-Michel–Parc-Extension 2, Verdun 2, Rosemont 1, Outremont 1, Ahuntsic-Cartierville 1, and 1 further up the island.', homes, [h[0] for h in HOMES]),
- 'winter': base(-215, -170, 460, 345, 'Map of Montréal with pins on Saint-Laurent and Parc Jean-Drapeau.', lambda k: pin(k, -98, 14) + pin(k, *e67) + tag(k, -98, 42, 'Saint-Laurent', 'middle') + tag(k, 236, 2, 'Parc Jean-Drapeau', 'end'), ['Saint-Laurent']),
- 'arena': base(0, -8, 200, 150, 'Map of southwest Montréal with a pin on Aréna Georges-Mantha.', lambda k: pin(k, *arena) + tag(k, arena[0], arena[1] + 17 * k, 'Aréna Georges-Mantha', 'middle') + tag(k, 126, 26, 'Le Sud-Ouest', 'middle', 13), ['Le Sud-Ouest']),
- 'rem': base(-450, -330, 850, 637, 'Map of the REM light rail network, from Deux-Montagnes and Anse-à-l’Orme in the west, through downtown, to Brossard on the South Shore.', rem),
- 'paix': base(70, -50, 112, 84, 'Map of downtown Montréal with a pin on Place de la Grande-Paix in Old Montréal.', lambda k: pin(k, *paix) + tag(k, paix[0] - 13 * k, paix[1] - 8 * k, 'Old Montréal', 'end') + tag(k, 122, -36, 'Ville-Marie', 'middle', 13), ['Ville-Marie']),
- 'sudouest': base(-20, -52, 260, 195, 'Map with Le Sud-Ouest borough marked.', lambda k: tag(k, 107, 72, 'Le Sud-Ouest', 'middle', 17), ['Le Sud-Ouest']),
-}
-for name, words in PAGES.items():
-    s = open(folder + name).read()
-    for n, m in MAPS.items():
-        for a in sorted(words, key=len, reverse=True): m = m.replace(a, words[a])
-        s, c = re.subn(rf'(<!--map {n}-->).*?(<!--/map-->)', lambda q: q[1] + m + q[2], s, flags=re.S)
-        if c != 1: print(name, n, f'FOUND {c} TIMES')
-    open(folder + name, 'w').write(s); print(name, 'done')
+
+def rings(path):  # the outline of a borough as lists of points
+    out = []
+    for c, a in re.findall(r'([Mlz])([^Mlz]*)', path):
+        n = [float(v) for v in re.findall(r'-?\d*\.?\d+', a)]; pts = list(zip(n[::2], n[1::2]))
+        if c == 'M': out.append([pts[0]])
+        if c == 'l':
+            for dx, dy in pts: x, y = out[-1][-1]; out[-1].append((x + dx, y + dy))
+    return out
+def inside(borough, x, y):
+    hit = False
+    for r in rings(S['boroughs'][borough]):
+        for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1]):
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1: hit = not hit
+    return hit
+
+SIDE = {'below': (0, 17, 'middle'), 'above': (0, -38, 'middle'), 'left': (-15, -8, 'end'), 'right': (15, -8, 'start')}
+def drawn(name, m, lang):
+    """A map from its description: centre, km, on, pins, words, alt."""
+    w = m['km'] * 20; h = w * .75; cx, cy = xy(*m['centre']); x0, y0 = round(cx - w / 2, 1), round(cy - h / 2, 1); k = w / 300
+    if m['km'] < 5: sys.exit(f'{name}: at least 5 km wide, because these maps have no streets')
+    for b in m.get('on', []) + [p['in'] for p in m.get('pins', []) if p.get('in')]:
+        if b not in S['boroughs']: sys.exit(f'{name}: no borough called {b}. Choose from: ' + ', '.join(S['boroughs']))
+    o = ''; boxes = []
+    def label(x, y, t, anchor, size):
+        n = len(t) * size * .47 * k; l = x - (n if anchor == 'end' else n / 2 if anchor == 'middle' else 0)
+        if l < x0 + 2 * k or l + n > x0 + w - 2 * k or y > y0 + h - 4 * k or y < y0 + 14 * k: sys.exit(f'{name}: the label "{t}" runs off the map. Change its side, the centre or km')
+        for L, T, R, B, u in boxes:
+            if l < R and l + n > L and y - size * k < B and y > T: sys.exit(f'{name}: "{t}" and "{u}" overlap')
+        boxes.append((l, y - size * k, l + n, y, t)); return tag(k, round(x, 1), round(y, 1), t, anchor, size)
+    for p in m.get('pins', []):
+        x, y = xy(*p['at'])
+        if p.get('in') and not inside(p['in'], x, y): sys.exit(f'{name}: the pin "{p["en"]}" is not in {p["in"]}. Check its longitude and latitude')
+        if not (x0 + 12 * k < x < x0 + w - 12 * k and y0 + 34 * k < y < y0 + h - 4 * k): sys.exit(f'{name}: the pin "{p["en"]}" is off the map')
+        o += pin(k, x, y); dx, dy, an = SIDE[p.get('side', 'below')]
+        if p.get(lang): o += label(x + dx * k, y + dy * k, p[lang], an, 15)
+    for t in m.get('words', []): x, y = xy(*t['at']); o += label(x, y, t[lang], 'middle', 13)
+    return base(x0, y0, w, h, m['alt'][lang].replace('"', '&quot;'), lambda _: o, m.get('on', []))
+
+def french(m):
+    words = PAGES['fr.html']
+    for a in sorted(words, key=len, reverse=True): m = m.replace(a, words[a])
+    return m
+SPECIAL = {'rem': lambda: base(-450, -330, 850, 637, 'Map of the REM light rail network, from Deux-Montagnes and Anse-à-l’Orme in the west, through downtown, to Brossard on the South Shore.', rem),
+ 'lasalle': lasalle,
+ 'homes': lambda: base(-118, -192, 420, 330, 'Map of central Montréal with the number of housing projects in each borough: Plateau 5, Sud-Ouest 5, Mercier–Hochelaga-Maisonneuve 3, Ville-Marie 2, Villeray–Saint-Michel–Parc-Extension 2, Verdun 2, Rosemont 1, Outremont 1, Ahuntsic-Cartierville 1, and 1 further up the island.', homes, [h[0] for h in HOMES])}
+
+if __name__ == '__main__':
+    issue = json.load(open(sorted(glob.glob(here + '/issues/*.json'))[-1]))
+    for name in PAGES:
+        lang = 'fr' if name == 'fr.html' else 'en'; s = open(folder + name).read(); M = {'defs': defs}
+        for n, m in issue['maps'].items():
+            M[n] = drawn(n, m, lang) if isinstance(m, dict) else french(SPECIAL[m]()) if lang == 'fr' else SPECIAL[m]()
+        have = re.findall(r'<!--map ([\w-]+)-->', s)
+        if sorted(have) != sorted(M): sys.exit(f'{name}: the page has the maps {sorted(have)}, the issue file {sorted(M)}')
+        for n, m in M.items(): s = re.sub(rf'(<!--map {n}-->).*?(<!--/map-->)', lambda q: q[1] + m + q[2], s, flags=re.S)
+        open(folder + name, 'w').write(s); print(name, len(M) - 1, 'maps drawn')

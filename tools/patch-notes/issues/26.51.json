@@ -1,0 +1,541 @@
+{
+ "patch": "26.51",
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "design_change": "one shared style line for both languages",
+ "maps": {
+  "lasalle": "lasalle",
+  "homes": "homes",
+  "winter": {
+   "centre": [
+    -73.6185,
+    45.4997
+   ],
+   "km": 23,
+   "on": [
+    "Saint-Laurent"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.7128,
+      45.4937
+     ],
+     "in": "Saint-Laurent",
+     "en": "Saint-Laurent",
+     "fr": "Saint-Laurent"
+    },
+    {
+     "at": [
+      -73.5340211,
+      45.5115782
+     ],
+     "en": "Parc Jean-Drapeau",
+     "fr": "Parc Jean-Drapeau",
+     "side": "below"
+    }
+   ],
+   "alt": {
+    "en": "Map of Montréal with pins on Saint-Laurent and Parc Jean-Drapeau.",
+    "fr": "Carte de Montréal avec des repères à Saint-Laurent et au parc Jean-Drapeau."
+   }
+  },
+  "arena": {
+   "centre": [
+    -73.5859,
+    45.4699
+   ],
+   "km": 10,
+   "on": [
+    "Le Sud-Ouest"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.59552,
+      45.466947
+     ],
+     "in": "Le Sud-Ouest",
+     "en": "Aréna Georges-Mantha",
+     "fr": "Aréna Georges-Mantha"
+    }
+   ],
+   "words": [
+    {
+     "at": [
+      -73.5693,
+      45.4883
+     ],
+     "en": "Le Sud-Ouest",
+     "fr": "Le Sud-Ouest"
+    }
+   ],
+   "alt": {
+    "en": "Map of southwest Montréal with a pin on Aréna Georges-Mantha.",
+    "fr": "Carte du sud-ouest de Montréal avec un repère à l’aréna Georges-Mantha."
+   }
+  },
+  "paix": {
+   "centre": [
+    -73.5693,
+    45.5036
+   ],
+   "km": 5.6,
+   "on": [
+    "Ville-Marie"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.5548492,
+      45.5019892
+     ],
+     "in": "Ville-Marie",
+     "en": "Old Montréal",
+     "fr": "Vieux-Montréal",
+     "side": "left"
+    }
+   ],
+   "words": [
+    {
+     "at": [
+      -73.5718,
+      45.5162
+     ],
+     "en": "Ville-Marie",
+     "fr": "Ville-Marie"
+    }
+   ],
+   "alt": {
+    "en": "Map of downtown Montréal with a pin on Place de la Grande-Paix in Old Montréal.",
+    "fr": "Carte du centre-ville de Montréal avec un repère à la place de la Grande-Paix, dans le Vieux-Montréal."
+   }
+  },
+  "sudouest": {
+   "centre": [
+    -73.5795,
+    45.4795
+   ],
+   "km": 13,
+   "on": [
+    "Le Sud-Ouest"
+   ],
+   "words": [
+    {
+     "at": [
+      -73.5814,
+      45.4677
+     ],
+     "en": "Le Sud-Ouest",
+     "fr": "Le Sud-Ouest"
+    }
+   ],
+   "alt": {
+    "en": "Map with Le Sud-Ouest borough marked.",
+    "fr": "Carte où l’arrondissement du Sud-Ouest est indiqué."
+   }
+  }
+ },
+ "stories": [
+  {
+   "title": "Boulevard LaSalle, Verdun",
+   "claims": [
+    "pipes from 1914 replaced, with sewers, road and sidewalks; work from September 2025; traffic back to normal; greenery in spring"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/actualites/le-boulevard-lasalle-fait-peau-neuve-125042",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://montreal.ca/articles/reconstruction-du-boulevard-lasalle-de-la-3e-avenue-la-rue-gordon-95390",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Pothole-filling machines",
+   "claims": [
+    "16 machines this winter against 2; 6 owned and 10 paid for by the private sector; aim of 150 to 180 km in 2027 against about 50 km a year",
+    "Radio-Canada: four machines last winter, often broken down"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.citynews.ca/2026/12/20/super-el-nino-could-montreal-potholes",
+     "official": false,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://ici.radio-canada.ca/article/info/2308216/nid-de-poule-montreal-reclamations-colmatage",
+     "official": false,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Social and affordable housing",
+   "claims": [
+    "$5.5 million in interest-free loans, 23 projects, more than 2,200 homes"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/communiques-de-presse/ladministration-martinez-ferrada-investit-55-m-fonds-plancher-pour-demarrer-23-projets-de-logements",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Property tax on homes, 2027",
+   "claims": [
+    "average of 6.5%, first version 9.8%, reserve for infrastructure"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/articles/budget-2027-et-pdi-2027-2036-de-montreal-122187",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.noovo.info/regions/grand-montreal/article/hausse-de-taxes-municipales-de-65-le-budget-2027-de-la-ville-de-montreal-adopte/",
+     "official": false,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "The basic parking ticket",
+   "claims": [
+    "$67 to $70 and $79 to $82 from 1 February; $299 unchanged"
+   ],
+   "sources": [
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-en/pdf_avis/pdfav43135.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.narcity.com/fr/montreal/contraventions-stationnement-montreal-2027",
+     "official": false,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-fr/pdf_avis/pdfav43134.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Winter fails to load",
+   "claims": [
+    "season opened Saturday; sliding hill closed for lack of snow; Saint-Laurent rinks not open for the holidays"
+   ],
+   "sources": [
+    {
+     "url": "https://www.parcjeandrapeau.com/fr/glissade-libre-luge-traineau-famille-hiver-montreal",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://montreal.ca/en/news/stay-active-during-holidays-saint-laurent-105265",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://montreal.ca/actualites/bouge-pendant-les-fetes-saint-laurent-105265",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Potholes keep respawning",
+   "claims": [
+    "CityNews: the city says about 12,000 to 17,000",
+    "La Presse, 14 July: more than 17,800 reports in the first six months of 2026, and 12,330 in 2025"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.citynews.ca/2026/12/20/super-el-nino-could-montreal-potholes",
+     "official": false,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-07-14/nids-de-poule/montreal-veut-relancer-le-colmatage-automatise.php",
+     "official": false,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Aréna Georges-Mantha, Sud-Ouest",
+   "claims": [
+    "free skate cancelled on 14, 15 and 16 December because of broken equipment"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/actualites/annulation-du-patinage-libre-le-16-decembre-larena-georges-mantha-125061",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "The Great Peace of Montréal",
+   "claims": [
+    "council's official recognition; signed 4 August 1701; dozens of First Nations"
+   ],
+   "sources": [
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-en/pdf_avis/pdfav43135.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?i=69205&id=1937",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-fr/pdf_avis/pdfav43134.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_fra.aspx?i=69205&id=1937",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Fire safety rules",
+   "claims": [
+    "old by-law replaced, new one in force on 22 December"
+   ],
+   "sources": [
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-en/pdf_avis/pdfav43135.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "http://applicatif.ville.montreal.qc.ca/som-fr/pdf_avis/pdfav43134.pdf",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "End of January",
+   "claims": [
+    "tax bills usually go out at the end of January"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/how-to/pay-your-tax-account",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://montreal.ca/payer-ses-taxes-municipales",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "1 February",
+   "claims": [
+    "new ticket prices from 1 February; street parking up, usually by 25 cents an hour"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mtlblog.com/montreal-parking-tickets-cost-2027",
+     "official": false,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.narcity.com/fr/montreal/contraventions-stationnement-montreal-2027",
+     "official": false,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "1 to 5 February",
+   "claims": [
+    "public test of the zoning rules, booths from 1 to 5 February, noon to 5 p.m."
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/actualites/modernisation-du-reglement-durbanisme-kiosques-dinformation-125380",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Fall 2027",
+   "claims": [
+    "5% more metro service from fall 2027, evening and outside rush hour"
+   ],
+   "sources": [
+    {
+     "url": "https://www.stm.info/en/press-room/press-releases-and-news/la-stm-presente-son-budget-2027-et-programme-des-immobilisations-2027-2036",
+     "official": true,
+     "opened": "2026-12-26"
+    },
+    {
+     "url": "https://www.stm.info/salle-de-presse/communiques-et-nouvelles/la-stm-presente-son-budget-2027-et-programme-des-immobilisations-2027-2036",
+     "official": true,
+     "opened": "2026-12-26"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  }
+ ],
+ "tested": "54623e79b697e577"
+}
