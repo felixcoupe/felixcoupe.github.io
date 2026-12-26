@@ -1,0 +1,15 @@
+{
+ "id": "3b4d49d14f8273ef",
+ "made": "2026-12-26T00:11Z",
+ "count": 0,
+ "files": {
+  "index.html": {
+   "sha": "5d51e343270ed4000f384e1a489d7648d4df0fa0de8bf1a9f57474db14a7e215",
+   "size": 26827
+  },
+  "preview.png": {
+   "sha": "58f188d00004538b48e0e052e9f57b920c0f7a251e539f2919fc4c5104ab5bda",
+   "size": 28138
+  }
+ }
+}
