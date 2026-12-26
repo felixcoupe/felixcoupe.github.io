@@ -7,7 +7,7 @@ srv = subprocess.Popen([sys.executable, '-m', 'http.server', PORT, '--bind', '12
 try:
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None)
-        for w, h in ((360, 640), (1280, 800)):
+        for w, h in ((360, 640), (820, 1180), (844, 390), (1280, 800)):
             for d in sys.argv[1:]:
                 c = b.new_context(viewport={'width': w, 'height': h}, reduced_motion='reduce'); p = c.new_page(); p.set_default_timeout(8000)
                 p.route('https://**', lambda r: r.abort()); p.on('pageerror', lambda e: bad.append(str(e))); p.clock.set_fixed_time(d + 'T12:00:00Z'); p.goto(B); p.wait_for_selector('.tile')

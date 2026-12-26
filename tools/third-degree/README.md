@@ -6,7 +6,7 @@ A daily guessing game. Eight themes (`history football science games music scree
 | --- | --- |
 | `days/YYYY-MM-DD.json` | The puzzles, one file for each day. Edit these. |
 | `build.py` | Checks every day and writes the files in `third-degree/`. `python3 tools/build.py third-degree` runs it for you. |
-| `test.py DATE...` | Plays those days in a browser at phone and computer size. |
+| `test.py DATE...` | Plays those days in a browser at phone, iPad and computer size. |
 | `look.py` | Looks facts up in saved Wikipedia pages. |
 | `../../third-degree/match.js` | Decides whether a guess is right, close or wrong. |
 
@@ -29,3 +29,4 @@ A day changes at midnight where the player is, so the first players get it at 10
 ## His wishes
 
 - The site is always light, also on a device in dark mode. (26 December 2026)
+- It is made for phones, iPads (both ways round) and computers. `--z` in `app.css` enlarges the page on bigger screens. (26 December 2026)
