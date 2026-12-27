@@ -1,0 +1,1000 @@
+{
+ "date": "2026-12-30",
+ "themes": {
+  "history": [
+   {
+    "kind": "Place",
+    "answer": "Machu Picchu",
+    "ok": [
+     "macchu picchu",
+     "machu pichu",
+     "macchu pichu",
+     "machupicchu",
+     "machu pikchu"
+    ],
+    "free": "Built with great care, and left behind about a century later.",
+    "clues": [
+     [
+      1,
+      "Height",
+      "2,430 metres above the sea"
+     ],
+     [
+      1,
+      "Walls",
+      "Stones cut to fit, with nothing to stick them"
+     ],
+     [
+      2,
+      "Made famous by",
+      "Hiram Bingham, in 1911"
+     ],
+     [
+      2,
+      "Country",
+      "Peru"
+     ],
+     [
+      3,
+      "Builders",
+      "The Incas, high on a mountain ridge"
+     ]
+    ],
+    "fact": "Its name is often translated as “old mountain”, but its builders may have called it Huayna Picchu.",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+   },
+   {
+    "kind": "Event",
+    "answer": "Boston Tea Party",
+    "ok": [
+     "the boston tea party",
+     "tea party",
+     "the tea party"
+    ],
+    "free": "It took three hours, and ruined about 340 chests.",
+    "clues": [
+     [
+      1,
+      "Date",
+      "16 December 1773"
+     ],
+     [
+      1,
+      "Disguise",
+      "Some dressed as Mohawk warriors"
+     ],
+     [
+      2,
+      "Ships",
+      "Dartmouth, Eleanor and Beaver"
+     ],
+     [
+      2,
+      "Who did it",
+      "The Sons of Liberty"
+     ],
+     [
+      3,
+      "What they did",
+      "Threw a taxed cargo into an American harbour"
+     ]
+    ],
+    "fact": "The name we use wasn’t printed until 1834. Before that, people spoke of “the destruction of the tea”.",
+    "source": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+   },
+   {
+    "kind": "Ruler",
+    "answer": "Hatshepsut",
+    "ok": [
+     "hatchepsut",
+     "hatshepsout",
+     "hatchepsout",
+     "queen hatshepsut",
+     "hatshetsup",
+     "maatkare"
+    ],
+    "free": "Statues give this ruler a beard. It was part of the job.",
+    "clues": [
+     [
+      1,
+      "Ruled",
+      "About 20 years, in the 1400s BC"
+     ],
+     [
+      1,
+      "After death",
+      "Name and pictures were chiselled off the walls"
+     ],
+     [
+      2,
+      "Expedition",
+      "To the Land of Punt"
+     ],
+     [
+      2,
+      "Temple",
+      "Deir el-Bahari"
+     ],
+     [
+      3,
+      "Role",
+      "A woman who ruled Egypt as pharaoh"
+     ]
+    ],
+    "fact": "Her ships came home from Punt with 31 live myrrh trees.",
+    "source": "https://en.wikipedia.org/wiki/Hatshepsut"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Club",
+    "answer": "Real Madrid",
+    "ok": [
+     "real",
+     "real madrid cf",
+     "real madrid club de futbol",
+     "madrid cf"
+    ],
+    "free": "A new cup began in the 1950s, and this club won it five years running.",
+    "clues": [
+     [
+      1,
+      "Shirts",
+      "White, in honour of an English team"
+     ],
+     [
+      1,
+      "Gift from a king",
+      "A crown for the badge, in 1920"
+     ],
+     [
+      2,
+      "Star of the 1950s",
+      "Alfredo Di Stéfano"
+     ],
+     [
+      2,
+      "Ground",
+      "The Santiago Bernabéu"
+     ],
+     [
+      3,
+      "Great rival",
+      "Barcelona, in El Clásico"
+     ]
+    ],
+    "fact": "“Real” means “royal”. King Alfonso XIII gave the club the title in 1920.",
+    "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+   },
+   {
+    "kind": "Object",
+    "answer": "Vuvuzela",
+    "ok": [
+     "vuvuzelas",
+     "vuvusela",
+     "vuvuzella",
+     "lepatata"
+    ],
+    "free": "TV companies looked for ways to filter it out.",
+    "clues": [
+     [
+      1,
+      "Length",
+      "About 65 centimetres"
+     ],
+     [
+      1,
+      "Plays",
+      "One note, around B flat"
+     ],
+     [
+      2,
+      "Country",
+      "South Africa"
+     ],
+     [
+      2,
+      "World-famous in",
+      "2010, at the World Cup"
+     ],
+     [
+      3,
+      "What it is",
+      "A plastic horn that fans blow at the match"
+     ]
+    ],
+    "fact": "The London Olympics of 2012 put it on the list of things that you couldn’t bring in.",
+    "source": "https://en.wikipedia.org/wiki/Vuvuzela"
+   },
+   {
+    "kind": "Player",
+    "answer": "Lev Yashin",
+    "ok": [
+     "yashin",
+     "lev iachine",
+     "lew jaschin",
+     "lev jashin",
+     "lev ivanovich yashin"
+    ],
+    "free": "Won a national cup in two different sports.",
+    "clues": [
+     [
+      1,
+      "The other sport",
+      "Ice hockey"
+     ],
+     [
+      1,
+      "Only club",
+      "Dynamo Moscow"
+     ],
+     [
+      2,
+      "Nickname",
+      "The Black Spider"
+     ],
+     [
+      2,
+      "Position",
+      "Goalkeeper"
+     ],
+     [
+      3,
+      "A first",
+      "The first goalkeeper to win the Ballon d’Or, in 1963"
+     ]
+    ],
+    "fact": "He’s said to have saved more than 150 penalties. The prize for the best goalkeeper is now named after him.",
+    "source": "https://en.wikipedia.org/wiki/Lev_Yashin"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Animal",
+    "answer": "Tyrannosaurus rex",
+    "ok": [
+     "t rex",
+     "trex",
+     "tyrannosaurus",
+     "tyrannosaur",
+     "tyranosaurus rex",
+     "tyranosaurus"
+    ],
+    "free": "One of the most famous ones is called Sue.",
+    "clues": [
+     [
+      1,
+      "Lived in",
+      "Western North America"
+     ],
+     [
+      1,
+      "Longest tooth",
+      "About 30 centimetres, root and all"
+     ],
+     [
+      2,
+      "Hands",
+      "Two fingers on each"
+     ],
+     [
+      2,
+      "Lived until",
+      "66 million years ago"
+     ],
+     [
+      3,
+      "Name means",
+      "Tyrant lizard king"
+     ]
+    ],
+    "fact": "It lived closer in time to us than to Stegosaurus.",
+    "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   },
+   {
+    "kind": "Object in space",
+    "answer": "Andromeda Galaxy",
+    "ok": [
+     "andromeda",
+     "the andromeda galaxy",
+     "m31",
+     "messier 31",
+     "andromeda nebula",
+     "great andromeda nebula",
+     "ngc 224"
+    ],
+    "free": "Look up at it, and you see light that set out 2.5 million years ago.",
+    "clues": [
+     [
+      1,
+      "Oldest description",
+      "A small cloud, said al-Sufi in about 964"
+     ],
+     [
+      1,
+      "Seen with",
+      "Just your eyes, on a dark night"
+     ],
+     [
+      2,
+      "Heading",
+      "Towards us, at about 110 kilometres a second"
+     ],
+     [
+      2,
+      "Who measured it",
+      "Edwin Hubble, who showed it’s far outside the Milky Way"
+     ],
+     [
+      3,
+      "What it is",
+      "The nearest big spiral of stars to our own"
+     ]
+    ],
+    "fact": "It and the Milky Way have about a 50% chance of colliding within the next 10 billion years.",
+    "source": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+   },
+   {
+    "kind": "Mathematician",
+    "answer": "Srinivasa Ramanujan",
+    "ok": [
+     "ramanujan",
+     "srinivasa ramanujan iyengar",
+     "s ramanujan",
+     "ramanujam",
+     "srinivasa ramanujam"
+    ],
+    "free": "Nine pages in the post changed this clerk’s life.",
+    "clues": [
+     [
+      1,
+      "Office",
+      "The Port Trust in Madras"
+     ],
+     [
+      1,
+      "Wrote to",
+      "G. H. Hardy, at Cambridge"
+     ],
+     [
+      2,
+      "Lost and found",
+      "A notebook, which turned up in 1976"
+     ],
+     [
+      2,
+      "Taxi number",
+      "1729, which he found very interesting"
+     ],
+     [
+      3,
+      "Film about him",
+      "The Man Who Knew Infinity"
+     ]
+    ],
+    "fact": "1729 is the smallest number that is the sum of two cubes in two ways: 1³ + 12³ and 9³ + 10³.",
+    "source": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Board game",
+    "answer": "Monopoly",
+    "ok": [
+     "monopoly board game",
+     "monopoly game"
+    ],
+    "free": "It grew out of a game that was meant to warn us about greed.",
+    "clues": [
+     [
+      1,
+      "Ancestor",
+      "The Landlord’s Game, by Lizzie Magie"
+     ],
+     [
+      1,
+      "First street names",
+      "From Atlantic City, New Jersey"
+     ],
+     [
+      2,
+      "Pieces",
+      "A top hat, a boot, an iron and a Scottie dog"
+     ],
+     [
+      2,
+      "Worst corner",
+      "Go to Jail"
+     ],
+     [
+      3,
+      "Aim",
+      "Buy streets, build hotels, ruin your friends"
+     ]
+    ],
+    "fact": "In the Second World War, special sets with hidden escape maps were made for prisoners of war.",
+    "source": "https://en.wikipedia.org/wiki/Monopoly_(game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Street Fighter II",
+    "ok": [
+     "street fighter 2",
+     "street fighter",
+     "sf2",
+     "sfii",
+     "sf ii",
+     "street fighter two",
+     "street fighter ii the world warrior",
+     "street fighter 2 the world warrior",
+     "street fighter ii turbo"
+    ],
+    "free": "One of its best ideas was found by accident, during a bug check.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1991, in arcades"
+     ],
+     [
+      1,
+      "Maker",
+      "Capcom"
+     ],
+     [
+      2,
+      "Bonus stage",
+      "Smash up a car"
+     ],
+     [
+      2,
+      "Accident",
+      "Combos: hits that flow into each other"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "Ryu, Ken, Chun-Li and Guile"
+     ]
+    ],
+    "fact": "Its boxer looks a lot like Mike Tyson. In Japan he was called M. Bison; elsewhere, he’s Balrog.",
+    "source": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+   },
+   {
+    "kind": "Game",
+    "answer": "Return of the Obra Dinn",
+    "ok": [
+     "obra dinn",
+     "the return of the obra dinn",
+     "return of obra dinn",
+     "the obra dinn",
+     "return to the obra dinn"
+    ],
+    "free": "All you get is a book and a very strange watch.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2018"
+     ],
+     [
+      1,
+      "Looks like",
+      "A game on an early Macintosh, in two colours"
+     ],
+     [
+      2,
+      "Your job",
+      "Insurance inspector for the East India Company"
+     ],
+     [
+      2,
+      "Maker",
+      "Lucas Pope, who also made Papers, Please"
+     ],
+     [
+      3,
+      "Task",
+      "Find out what happened to all 60 people on a ship"
+     ]
+    ],
+    "fact": "To stop you guessing, it mostly confirms your answers three people at a time.",
+    "source": "https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Band",
+    "answer": "The Beatles",
+    "ok": [
+     "beatles",
+     "the fab four",
+     "fab four",
+     "beetles",
+     "the beetles"
+    ],
+    "free": "One record company turned them down: guitar groups were on the way out.",
+    "clues": [
+     [
+      1,
+      "Practised in",
+      "The clubs of Hamburg"
+     ],
+     [
+      1,
+      "Last concert",
+      "On a London roof, in January 1969"
+     ],
+     [
+      2,
+      "Producer",
+      "George Martin"
+     ],
+     [
+      2,
+      "Home town",
+      "Liverpool"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "John, Paul, George and Ringo"
+     ]
+    ],
+    "fact": "In one week of April 1964, they held all of the top five places in the American chart.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles"
+   },
+   {
+    "kind": "Singer",
+    "answer": "Aretha Franklin",
+    "ok": [
+     "aretha",
+     "franklin",
+     "queen of soul",
+     "the queen of soul",
+     "aretha louise franklin"
+    ],
+    "free": "The man who wrote the song said that she had taken it away from him.",
+    "clues": [
+     [
+      1,
+      "Grew up in",
+      "Detroit"
+     ],
+     [
+      1,
+      "Stood in for",
+      "Pavarotti at the 1998 Grammys, singing Puccini"
+     ],
+     [
+      2,
+      "A first",
+      "The first woman in the Rock and Roll Hall of Fame"
+     ],
+     [
+      2,
+      "On film",
+      "Runs a café in The Blues Brothers"
+     ],
+     [
+      3,
+      "Songs",
+      "Respect, Think and Chain of Fools"
+     ]
+    ],
+    "fact": "In 1985, Michigan declared her voice a natural resource of the state.",
+    "source": "https://en.wikipedia.org/wiki/Aretha_Franklin"
+   },
+   {
+    "kind": "Ensemble",
+    "answer": "Gamelan",
+    "ok": [
+     "gamelan orchestra",
+     "gamelan music",
+     "javanese gamelan",
+     "balinese gamelan",
+     "gamelang",
+     "gamelan ensemble"
+    ],
+    "free": "Each one has its own tuning, so no two sound quite alike.",
+    "clues": [
+     [
+      1,
+      "Famous fan",
+      "Claude Debussy, who heard one in Paris in 1889"
+     ],
+     [
+      1,
+      "Material",
+      "Mostly bronze"
+     ],
+     [
+      2,
+      "Often plays for",
+      "Dances and shadow puppets"
+     ],
+     [
+      2,
+      "Country",
+      "Indonesia"
+     ],
+     [
+      3,
+      "What it is",
+      "An orchestra of gongs, metal bars and drums"
+     ]
+    ],
+    "fact": "UNESCO added it to its list of the world’s living heritage in 2021.",
+    "source": "https://en.wikipedia.org/wiki/Gamelan"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Character",
+    "answer": "Darth Vader",
+    "ok": [
+     "vader",
+     "anakin skywalker",
+     "anakin",
+     "lord vader",
+     "dark vador",
+     "dart vader",
+     "darth vadar"
+    ],
+    "free": "One man wore the costume. Another gave the voice.",
+    "clues": [
+     [
+      1,
+      "First film",
+      "1977"
+     ],
+     [
+      1,
+      "Kept secret",
+      "The man in the suit was given a false line to say"
+     ],
+     [
+      2,
+      "Breathing",
+      "Recorded with a diver’s scuba gear"
+     ],
+     [
+      2,
+      "Serves",
+      "An evil emperor, far, far away"
+     ],
+     [
+      3,
+      "Family",
+      "Luke Skywalker’s father"
+     ]
+    ],
+    "fact": "James Earl Jones thought his part too small, and asked not to be named in the first two films.",
+    "source": "https://en.wikipedia.org/wiki/Darth_Vader"
+   },
+   {
+    "kind": "TV series",
+    "answer": "Twin Peaks",
+    "ok": [
+     "twin peeks",
+     "twin peaks the return"
+    ],
+    "free": "Good coffee, cherry pie and a great many secrets.",
+    "clues": [
+     [
+      1,
+      "Began",
+      "1990"
+     ],
+     [
+      1,
+      "Third season",
+      "Came 26 years after the second"
+     ],
+     [
+      2,
+      "Composer",
+      "Angelo Badalamenti"
+     ],
+     [
+      2,
+      "Hero",
+      "Dale Cooper of the FBI"
+     ],
+     [
+      3,
+      "Big question",
+      "Who killed Laura Palmer?"
+     ]
+    ],
+    "fact": "Its scariest face was a set dresser. David Lynch saw him moving furniture and gave him a part.",
+    "source": "https://en.wikipedia.org/wiki/Twin_Peaks"
+   },
+   {
+    "kind": "Director",
+    "answer": "Agnès Varda",
+    "ok": [
+     "varda",
+     "agnes varda"
+    ],
+    "free": "Had seen only about 20 films before deciding to make one.",
+    "clues": [
+     [
+      1,
+      "Born in",
+      "Brussels, in 1928"
+     ],
+     [
+      1,
+      "First job",
+      "Photographer for a theatre in Paris"
+     ],
+     [
+      2,
+      "Husband",
+      "Jacques Demy, who made films too"
+     ],
+     [
+      2,
+      "Documentary",
+      "The Gleaners and I"
+     ],
+     [
+      3,
+      "Best-known film",
+      "Cléo from 5 to 7"
+     ]
+    ],
+    "fact": "At the Venice Biennale of 2003, she walked around dressed as a potato.",
+    "source": "https://en.wikipedia.org/wiki/Agn%C3%A8s_Varda"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Natural place",
+    "answer": "Grand Canyon",
+    "ok": [
+     "the grand canyon",
+     "grand canyon national park",
+     "the grand canyon national park",
+     "grand canyon arizona"
+    ],
+    "free": "There’s a village down there that gets its post by mule.",
+    "clues": [
+     [
+      1,
+      "Length",
+      "446 kilometres"
+     ],
+     [
+      1,
+      "On show",
+      "Nearly two billion years of rock"
+     ],
+     [
+      2,
+      "First trip by boat",
+      "John Wesley Powell, in 1869"
+     ],
+     [
+      2,
+      "Cut by",
+      "The Colorado River"
+     ],
+     [
+      3,
+      "What it is",
+      "A huge gorge in Arizona, over 1.8 kilometres deep"
+     ]
+    ],
+    "fact": "The village is Supai, home of the Havasupai people. The nearest road is 13 kilometres away.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Canyon"
+   },
+   {
+    "kind": "Country",
+    "answer": "Singapore",
+    "ok": [
+     "republic of singapore",
+     "singapura",
+     "singapour"
+    ],
+    "free": "It has grown by more than a quarter since the 1960s.",
+    "clues": [
+     [
+      1,
+      "How it grew",
+      "With sand, out into the sea"
+     ],
+     [
+      1,
+      "Mascot",
+      "Half lion, half fish"
+     ],
+     [
+      2,
+      "Hard to buy",
+      "Chewing gum, since 1992"
+     ],
+     [
+      2,
+      "Independent since",
+      "1965"
+     ],
+     [
+      3,
+      "Where",
+      "An island at the tip of the Malay Peninsula"
+     ]
+    ],
+    "fact": "Its old name, Singapura, means “lion city”.",
+    "source": "https://en.wikipedia.org/wiki/Singapore"
+   },
+   {
+    "kind": "City",
+    "answer": "Samarkand",
+    "ok": [
+     "samarqand",
+     "samarcand",
+     "samarcande",
+     "marakanda",
+     "maracanda"
+    ],
+    "free": "Alexander the Great took it. So did Genghis Khan.",
+    "clues": [
+     [
+      1,
+      "Lived from",
+      "Trade on the Silk Road"
+     ],
+     [
+      1,
+      "Night sky",
+      "A prince built an observatory here in the 1420s"
+     ],
+     [
+      2,
+      "Main square",
+      "The Registan"
+     ],
+     [
+      2,
+      "Made his capital by",
+      "Timur, also called Tamerlane"
+     ],
+     [
+      3,
+      "Country",
+      "Uzbekistan"
+     ]
+    ],
+    "fact": "The story goes that it learned to make paper from two prisoners, taken in a battle in 751.",
+    "source": "https://en.wikipedia.org/wiki/Samarkand"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Stories",
+    "answer": "The Jungle Book",
+    "ok": [
+     "jungle book",
+     "the jungle books",
+     "jungle books",
+     "le livre de la jungle"
+    ],
+    "free": "Dreamed up in snowy Vermont, and set somewhere much hotter.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1894"
+     ],
+     [
+      1,
+      "Also in it",
+      "A white seal, and a mongoose who fights snakes"
+     ],
+     [
+      2,
+      "Used by",
+      "The Cub Scouts"
+     ],
+     [
+      2,
+      "Author",
+      "Rudyard Kipling"
+     ],
+     [
+      3,
+      "Characters",
+      "Mowgli, Baloo, Bagheera and Shere Khan"
+     ]
+    ],
+    "fact": "When the idea came to him, the snow outside his cottage lay level with the window sill.",
+    "source": "https://en.wikipedia.org/wiki/The_Jungle_Book"
+   },
+   {
+    "kind": "Poet",
+    "answer": "Emily Dickinson",
+    "ok": [
+     "dickinson",
+     "emily",
+     "emily dickenson",
+     "dickenson",
+     "emily elizabeth dickinson"
+    ],
+    "free": "Hardly anyone knew how much she’d written until her sister found it.",
+    "clues": [
+     [
+      1,
+      "Home",
+      "Amherst, Massachusetts"
+     ],
+     [
+      1,
+      "Other collection",
+      "424 pressed plants"
+     ],
+     [
+      2,
+      "Favourite mark",
+      "The dash"
+     ],
+     [
+      2,
+      "Count",
+      "Nearly 1,800, but only ten printed in her lifetime"
+     ],
+     [
+      3,
+      "Famous opening",
+      "Death stops his carriage for her"
+     ]
+    ],
+    "fact": "She made 40 little handmade books of her poems, and nobody knew about them until she had died.",
+    "source": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+   },
+   {
+    "kind": "Novel",
+    "answer": "The Master and Margarita",
+    "ok": [
+     "master and margarita",
+     "master margarita",
+     "master i margarita",
+     "the master and margaret",
+     "master and margherita",
+     "the master and margherita"
+    ],
+    "free": "Its author burned the first version and began again.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1966, long after the author had died"
+     ],
+     [
+      1,
+      "Troublemaker",
+      "A huge black cat called Behemoth"
+     ],
+     [
+      2,
+      "Where",
+      "Moscow, in the 1930s"
+     ],
+     [
+      2,
+      "Author",
+      "Mikhail Bulgakov"
+     ],
+     [
+      3,
+      "Story",
+      "The Devil visits a country that doesn’t believe in him"
+     ]
+    ],
+    "fact": "It gave Mick Jagger the idea for “Sympathy for the Devil”.",
+    "source": "https://en.wikipedia.org/wiki/The_Master_and_Margarita"
+   }
+  ]
+ }
+}

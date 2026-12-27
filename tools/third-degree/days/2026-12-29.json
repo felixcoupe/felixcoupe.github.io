@@ -1,0 +1,996 @@
+{
+ "date": "2026-12-29",
+ "themes": {
+  "history": [
+   {
+    "kind": "Warriors",
+    "answer": "Samurai",
+    "ok": [
+     "samurais",
+     "samurai warriors",
+     "samurai warrior",
+     "bushi"
+    ],
+    "free": "Famous fighters who, after a long peace, often did office work.",
+    "clues": [
+     [
+      1,
+      "Sign of rank",
+      "Two swords, worn together"
+     ],
+     [
+      1,
+      "Lost their privileges",
+      "In the 1870s"
+     ],
+     [
+      2,
+      "Served",
+      "Lords called daimyo"
+     ],
+     [
+      2,
+      "One without a master",
+      "A ronin"
+     ],
+     [
+      3,
+      "Where",
+      "Japan, as its warrior class"
+     ]
+    ],
+    "fact": "Long before the sword became their symbol, the ideal one was an archer on horseback.",
+    "source": "https://en.wikipedia.org/wiki/Samurai"
+   },
+   {
+    "kind": "Document",
+    "answer": "Magna Carta",
+    "ok": [
+     "magna charta",
+     "the magna carta",
+     "great charter",
+     "the great charter"
+    ],
+    "free": "It was cancelled after ten weeks. People still quote it 800 years later.",
+    "clues": [
+     [
+      1,
+      "Written in",
+      "Latin, on sheepskin"
+     ],
+     [
+      1,
+      "Small print",
+      "Rules on fish weirs, widows and measures for ale"
+     ],
+     [
+      2,
+      "Where",
+      "Runnymede, a meadow by the Thames"
+     ],
+     [
+      2,
+      "When",
+      "June 1215"
+     ],
+     [
+      3,
+      "Who had to give in",
+      "King John of England, to his barons"
+     ]
+    ],
+    "fact": "Four copies from 1215 survive: two in the British Library, one in Lincoln and one in Salisbury.",
+    "source": "https://en.wikipedia.org/wiki/Magna_Carta"
+   },
+   {
+    "kind": "Ruler",
+    "answer": "Mansa Musa",
+    "ok": [
+     "musa",
+     "mansa moussa",
+     "musa i",
+     "mansa musa i",
+     "kankan musa",
+     "musa keita"
+    ],
+    "free": "This traveller’s presents are said to have upset the price of gold.",
+    "clues": [
+     [
+      1,
+      "Ruled",
+      "From about 1312 to 1337"
+     ],
+     [
+      1,
+      "Drawn in",
+      "The Catalan Atlas, a famous map of 1375"
+     ],
+     [
+      2,
+      "Great journey",
+      "Across the Sahara to Cairo and Mecca"
+     ],
+     [
+      2,
+      "Built in",
+      "Timbuktu, where his mosque still stands"
+     ],
+     [
+      3,
+      "Empire",
+      "Mali. Often called the richest person who ever lived"
+     ]
+    ],
+    "fact": "One writer said that gold was still cheap in Cairo twelve years after he passed through.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Rule",
+    "answer": "Offside",
+    "ok": [
+     "off side",
+     "offside rule",
+     "the offside rule",
+     "offsides",
+     "offside law",
+     "offside position"
+    ],
+    "free": "Everybody shouts about it. Not everybody can explain it.",
+    "clues": [
+     [
+      1,
+      "Doesn’t count from",
+      "A throw-in, a goal kick or a corner"
+     ],
+     [
+      1,
+      "Big change",
+      "1925. Goals went up by a third in England"
+     ],
+     [
+      2,
+      "The signal",
+      "A raised flag"
+     ],
+     [
+      2,
+      "Where you’re safe",
+      "In your own half"
+     ],
+     [
+      3,
+      "Watch this player",
+      "The second-last opponent, when the ball is played"
+     ]
+    ],
+    "fact": "When the rule was loosened in 1925, goals in the Football League jumped from 4,700 to 6,373 in a season.",
+    "source": "https://en.wikipedia.org/wiki/Offside_(association_football)"
+   },
+   {
+    "kind": "Player",
+    "answer": "Marta",
+    "ok": [
+     "marta vieira da silva",
+     "marta vieira",
+     "marta da silva"
+    ],
+    "free": "This player’s feet were pressed into cement at the Maracanã.",
+    "clues": [
+     [
+      1,
+      "Learned the game",
+      "In the street, with the boys"
+     ],
+     [
+      1,
+      "First club in Europe",
+      "Umeå, in Sweden"
+     ],
+     [
+      2,
+      "World’s best",
+      "FIFA’s player of the year, six times"
+     ],
+     [
+      2,
+      "Country",
+      "Brazil"
+     ],
+     [
+      3,
+      "A first",
+      "The first footballer to score at five World Cups"
+     ]
+    ],
+    "fact": "Pelé himself gave her the nickname “Pelé with skirts”.",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)"
+   },
+   {
+    "kind": "Match",
+    "answer": "Miracle of Bern",
+    "ok": [
+     "the miracle of bern",
+     "wunder von bern",
+     "das wunder von bern",
+     "1954 world cup final",
+     "world cup final 1954",
+     "1954 fifa world cup final",
+     "miracle of berne"
+    ],
+    "free": "The losers hadn’t lost for four years.",
+    "clues": [
+     [
+      1,
+      "Weather",
+      "Heavy rain"
+     ],
+     [
+      1,
+      "Secret weapon",
+      "Boots with screw-in studs"
+     ],
+     [
+      2,
+      "After eight minutes",
+      "The favourites led 2–0"
+     ],
+     [
+      2,
+      "Late winner",
+      "Helmut Rahn, six minutes from the end"
+     ],
+     [
+      3,
+      "Result",
+      "West Germany 3, Hungary 2"
+     ]
+    ],
+    "fact": "The same two teams had met earlier in the tournament, and Hungary had won that one 8–3.",
+    "source": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Sight",
+    "answer": "Rainbow",
+    "ok": [
+     "rainbows",
+     "a rainbow",
+     "double rainbow"
+    ],
+    "free": "The person next to you never sees quite the same one.",
+    "clues": [
+     [
+      1,
+      "True shape",
+      "A full circle, if you’re high enough to see it"
+     ],
+     [
+      1,
+      "Newton’s count",
+      "Seven parts, like the notes of a musical scale"
+     ],
+     [
+      2,
+      "How to face",
+      "With your back to the Sun"
+     ],
+     [
+      2,
+      "Ingredients",
+      "Light and drops of water"
+     ],
+     [
+      3,
+      "Order",
+      "Red on the outside, violet on the inside"
+     ]
+    ],
+    "fact": "When you see two at once, the outer one has its colours the other way round.",
+    "source": "https://en.wikipedia.org/wiki/Rainbow"
+   },
+   {
+    "kind": "Person",
+    "answer": "Ada Lovelace",
+    "ok": [
+     "lovelace",
+     "ada",
+     "countess of lovelace",
+     "ada byron",
+     "ada king",
+     "ada byron lovelace",
+     "lady lovelace",
+     "augusta ada king"
+    ],
+    "free": "Famous for the notes she added to somebody else’s article.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "London, 1815"
+     ],
+     [
+      1,
+      "Plan at twelve",
+      "To build herself wings and fly"
+     ],
+     [
+      2,
+      "Father",
+      "The poet Lord Byron"
+     ],
+     [
+      2,
+      "Worked with",
+      "Charles Babbage, on a machine he never finished"
+     ],
+     [
+      3,
+      "Often called",
+      "The first computer programmer"
+     ]
+    ],
+    "fact": "Her notes were about three times as long as the article that she had translated.",
+    "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+   },
+   {
+    "kind": "Object",
+    "answer": "Antikythera mechanism",
+    "ok": [
+     "antikythera",
+     "the antikythera mechanism",
+     "antikythera machine",
+     "antikythera device",
+     "antikythera computer",
+     "antikythera clock"
+    ],
+    "free": "Nothing as clever is known for more than a thousand years after it.",
+    "clues": [
+     [
+      1,
+      "Found",
+      "In 1901, among the wreckage of a ship"
+     ],
+     [
+      1,
+      "State",
+      "In 82 pieces"
+     ],
+     [
+      2,
+      "Inside",
+      "Bronze gears, 30 of them still visible"
+     ],
+     [
+      2,
+      "It could predict",
+      "Eclipses, and the Moon’s uneven path"
+     ],
+     [
+      3,
+      "What it was",
+      "An ancient Greek computer, worked by hand"
+     ]
+    ],
+    "fact": "It also kept track of when the ancient Olympic Games were due.",
+    "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Game",
+    "answer": "Minecraft",
+    "ok": [
+     "mine craft",
+     "minecraft java edition",
+     "minecraft bedrock"
+    ],
+    "free": "One of its monsters started out as a pig that went wrong.",
+    "clues": [
+     [
+      1,
+      "First public version",
+      "May 2009"
+     ],
+     [
+      1,
+      "Composer",
+      "C418"
+     ],
+     [
+      2,
+      "Made in",
+      "Sweden"
+     ],
+     [
+      2,
+      "After dark",
+      "Monsters come out, so build a shelter"
+     ],
+     [
+      3,
+      "Its world",
+      "Made of blocks that you dig up and stack"
+     ]
+    ],
+    "fact": "In its first days it was called Cave Game.",
+    "source": "https://en.wikipedia.org/wiki/Minecraft"
+   },
+   {
+    "kind": "Character",
+    "answer": "Lara Croft",
+    "ok": [
+     "lara",
+     "croft",
+     "lady lara croft",
+     "lara croft tomb raider"
+    ],
+    "free": "First planned as a man with a whip and a hat.",
+    "clues": [
+     [
+      1,
+      "First seen",
+      "1996"
+     ],
+     [
+      1,
+      "Nearly called",
+      "Laura Cruz"
+     ],
+     [
+      2,
+      "Birthplace",
+      "The studio Core Design, in Derby"
+     ],
+     [
+      2,
+      "Played on film by",
+      "Angelina Jolie and Alicia Vikander"
+     ],
+     [
+      3,
+      "Job",
+      "Archaeologist, with two pistols and a long plait"
+     ]
+    ],
+    "fact": "Derby asked the public to name its new ring road, and 89% of the votes went to Lara Croft Way.",
+    "source": "https://en.wikipedia.org/wiki/Lara_Croft"
+   },
+   {
+    "kind": "Game",
+    "answer": "Katamari Damacy",
+    "ok": [
+     "katamari",
+     "katamari damashii",
+     "katamari damashi",
+     "katamari damacy reroll",
+     "katamari damaci"
+    ],
+    "free": "Its hero is five centimetres tall, and has the sky to repair.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2004, for the PlayStation 2"
+     ],
+     [
+      1,
+      "Kept in",
+      "The Museum of Modern Art, New York"
+     ],
+     [
+      2,
+      "Designer",
+      "Keita Takahashi"
+     ],
+     [
+      2,
+      "Hero’s father",
+      "The King of All Cosmos, who broke the stars"
+     ],
+     [
+      3,
+      "How it plays",
+      "Roll a sticky ball over things until it’s huge"
+     ]
+    ],
+    "fact": "Its name means roughly “clump spirit”, and it was made for about a tenth of the price of a big game.",
+    "source": "https://en.wikipedia.org/wiki/Katamari_Damacy"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Singer",
+    "answer": "Elvis Presley",
+    "ok": [
+     "elvis",
+     "presley",
+     "elvis aaron presley",
+     "the king",
+     "the king of rock and roll",
+     "king of rock and roll",
+     "king of rock n roll"
+    ],
+    "free": "Paid to make his own first record. Said it was a birthday present.",
+    "clues": [
+     [
+      1,
+      "Born in",
+      "Tupelo, Mississippi"
+     ],
+     [
+      1,
+      "First label",
+      "Sun Records, in Memphis"
+     ],
+     [
+      2,
+      "On television",
+      "In January 1957, shown only from the waist up"
+     ],
+     [
+      2,
+      "Comeback",
+      "A TV show in 1968, in black leather"
+     ],
+     [
+      3,
+      "Home",
+      "Graceland"
+     ]
+    ],
+    "fact": "His only concerts outside the United States were a few in Canada, in 1957.",
+    "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+   },
+   {
+    "kind": "Work",
+    "answer": "The Four Seasons",
+    "ok": [
+     "four seasons",
+     "le quattro stagioni",
+     "quattro stagioni",
+     "the 4 seasons",
+     "4 seasons",
+     "vivaldi four seasons",
+     "vivaldis four seasons",
+     "vivaldi the four seasons"
+    ],
+    "free": "Listen for the barking dog. It’s played on a viola.",
+    "clues": [
+     [
+      1,
+      "Printed in",
+      "Amsterdam, in 1725"
+     ],
+     [
+      1,
+      "Comes with",
+      "Poems that tell you what’s going on"
+     ],
+     [
+      2,
+      "Written for",
+      "Solo violin and strings"
+     ],
+     [
+      2,
+      "In the music",
+      "Birds, a storm, a hunt and a frozen lake"
+     ],
+     [
+      3,
+      "Composer",
+      "Antonio Vivaldi"
+     ]
+    ],
+    "fact": "Nobody knows for certain who wrote the poems. It may have been Vivaldi himself.",
+    "source": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+   },
+   {
+    "kind": "Album",
+    "answer": "Buena Vista Social Club",
+    "ok": [
+     "buena vista",
+     "buena vista social",
+     "the buena vista social club"
+    ],
+    "free": "The guests couldn’t come, so they made a different record in six days.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1997"
+     ],
+     [
+      1,
+      "Producer",
+      "Ry Cooder"
+     ],
+     [
+      2,
+      "Opening song",
+      "Chan Chan"
+     ],
+     [
+      2,
+      "Film about it",
+      "Directed by Wim Wenders"
+     ],
+     [
+      3,
+      "Who’s on it",
+      "Veterans of Cuban music, such as Ibrahim Ferrer"
+     ]
+    ],
+    "fact": "The first plan was to bring in musicians from Africa, but their visas never arrived.",
+    "source": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "TV series",
+    "answer": "Friends",
+    "ok": [
+     "friends tv show",
+     "friends tv series",
+     "friends the tv show"
+    ],
+    "free": "It was first offered to television as Insomnia Cafe.",
+    "clues": [
+     [
+      1,
+      "Ran",
+      "1994 to 2004"
+     ],
+     [
+      1,
+      "Theme song by",
+      "The Rembrandts"
+     ],
+     [
+      2,
+      "Where they sit",
+      "On an orange sofa in a coffee house"
+     ],
+     [
+      2,
+      "Set in",
+      "New York, but filmed in California"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "Ross, Rachel, Monica, Chandler, Joey and Phoebe"
+     ]
+    ],
+    "fact": "By the last two seasons, each of its six stars earned a million dollars an episode.",
+    "source": "https://en.wikipedia.org/wiki/Friends"
+   },
+   {
+    "kind": "Film",
+    "answer": "Spirited Away",
+    "ok": [
+     "sen to chihiro no kamikakushi",
+     "sen and chihiro",
+     "chihiro",
+     "le voyage de chihiro",
+     "sen to chihiro"
+    ],
+    "free": "Its heroine must work hard, and must not forget her name.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2001"
+     ],
+     [
+      1,
+      "Where she works",
+      "A bathhouse for some very odd guests"
+     ],
+     [
+      2,
+      "Her parents",
+      "Turned into pigs"
+     ],
+     [
+      2,
+      "Studio",
+      "Ghibli"
+     ],
+     [
+      3,
+      "Director",
+      "Hayao Miyazaki, with a silent guest called No-Face"
+     ]
+    ],
+    "fact": "Miyazaki made it with a friend’s ten-year-old daughter in mind.",
+    "source": "https://en.wikipedia.org/wiki/Spirited_Away"
+   },
+   {
+    "kind": "Actor",
+    "answer": "Buster Keaton",
+    "ok": [
+     "keaton",
+     "joseph frank keaton"
+    ],
+    "free": "Learned as a boy that people laughed more if he didn’t.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "Kansas, 1895"
+     ],
+     [
+      1,
+      "Hat",
+      "A pork pie, which he made himself"
+     ],
+     [
+      2,
+      "Nickname",
+      "The Great Stone Face"
+     ],
+     [
+      2,
+      "Famous stunt",
+      "A house front falls on him, and a window saves him"
+     ],
+     [
+      3,
+      "Films",
+      "The General and Sherlock Jr."
+     ]
+    ],
+    "fact": "The falling wall was real and weighed two tons. The window left him only a few inches to spare.",
+    "source": "https://en.wikipedia.org/wiki/Buster_Keaton"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Building",
+    "answer": "Eiffel Tower",
+    "ok": [
+     "tour eiffel",
+     "la tour eiffel",
+     "eiffel",
+     "the eiffel tower"
+    ],
+    "free": "It was only meant to stand for 20 years.",
+    "clues": [
+     [
+      1,
+      "Fresh paint",
+      "About 60 tonnes, every seven years or so"
+     ],
+     [
+      1,
+      "On hot days",
+      "Its top leans away from the sun"
+     ],
+     [
+      2,
+      "Built for",
+      "The World’s Fair of 1889"
+     ],
+     [
+      2,
+      "Saved by",
+      "Its use as a giant radio mast"
+     ],
+     [
+      3,
+      "City",
+      "Paris"
+     ]
+    ],
+    "fact": "The story goes that Montréal’s mayor made a secret deal to borrow it for the World’s Fair of 1967.",
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "kind": "Ancient city",
+    "answer": "Petra",
+    "ok": [
+     "petra jordan",
+     "raqmu"
+    ],
+    "free": "You reach it through a crack in the rock, more than a kilometre long.",
+    "clues": [
+     [
+      1,
+      "Builders",
+      "The Nabataeans"
+     ],
+     [
+      1,
+      "Clever with",
+      "Rainwater, caught and stored in the desert"
+     ],
+     [
+      2,
+      "On film",
+      "Indiana Jones and the Last Crusade"
+     ],
+     [
+      2,
+      "Country",
+      "Jordan"
+     ],
+     [
+      3,
+      "Look",
+      "Tombs and temples carved into rose-red cliffs"
+     ]
+    ],
+    "fact": "A stone urn on its most famous front has bullet marks. People believed that treasure was inside.",
+    "source": "https://en.wikipedia.org/wiki/Petra"
+   },
+   {
+    "kind": "Islands",
+    "answer": "Tristan da Cunha",
+    "ok": [
+     "tristan",
+     "tristan de cunha",
+     "tristan dacunha",
+     "tristao da cunha"
+    ],
+    "free": "The way there is a six-day voyage by ship. There’s no other.",
+    "clues": [
+     [
+      1,
+      "Named after",
+      "A Portuguese explorer who couldn’t land"
+     ],
+     [
+      1,
+      "Fields",
+      "The Potato Patches"
+     ],
+     [
+      2,
+      "Ocean",
+      "The South Atlantic"
+     ],
+     [
+      2,
+      "Only village",
+      "Edinburgh of the Seven Seas"
+     ],
+     [
+      3,
+      "Often called",
+      "The most remote place where people live"
+     ]
+    ],
+    "fact": "A volcano drove everyone off in 1961. Two years later, most of the families went home.",
+    "source": "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Legend",
+    "answer": "Robin Hood",
+    "ok": [
+     "robin of locksley",
+     "robin of loxley",
+     "robyn hode",
+     "robin",
+     "robin hode"
+    ],
+    "free": "Later stories made him a lord. The oldest ones didn’t.",
+    "clues": [
+     [
+      1,
+      "Wears",
+      "Lincoln green"
+     ],
+     [
+      1,
+      "Best at",
+      "Archery"
+     ],
+     [
+      2,
+      "Enemy",
+      "The Sheriff of Nottingham"
+     ],
+     [
+      2,
+      "Companions",
+      "Little John and Friar Tuck"
+     ],
+     [
+      3,
+      "Habit",
+      "Takes from the rich and gives to the poor"
+     ]
+    ],
+    "fact": "Maid Marian isn’t in the earliest tales. She seems to have joined him by way of the May Games.",
+    "source": "https://en.wikipedia.org/wiki/Robin_Hood"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Don Quixote",
+    "ok": [
+     "quixote",
+     "don quijote",
+     "quijote",
+     "don quixote de la mancha",
+     "don quijote de la mancha",
+     "don quichotte"
+    ],
+    "free": "Its hero has read far too many books.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "In two parts, in 1605 and 1615"
+     ],
+     [
+      1,
+      "Trouble",
+      "Someone else brought out a fake second part"
+     ],
+     [
+      2,
+      "Horse",
+      "Rocinante"
+     ],
+     [
+      2,
+      "Author",
+      "Miguel de Cervantes"
+     ],
+     [
+      3,
+      "Famous scene",
+      "He charges at windmills, sure that they’re giants"
+     ]
+    ],
+    "fact": "When we call a mad, noble plan “quixotic”, we’re talking about him.",
+    "source": "https://en.wikipedia.org/wiki/Don_Quixote"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Things Fall Apart",
+    "ok": [
+     "thing fall apart",
+     "things fall appart",
+     "everything falls apart"
+    ],
+    "free": "Its manuscript lay gathering dust in a London typing office.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1958"
+     ],
+     [
+      1,
+      "Title from",
+      "A poem by W. B. Yeats"
+     ],
+     [
+      2,
+      "Hero",
+      "Okonkwo, a champion wrestler"
+     ],
+     [
+      2,
+      "Where",
+      "Umuofia, in what is now Nigeria"
+     ],
+     [
+      3,
+      "Author",
+      "Chinua Achebe"
+     ]
+    ],
+    "fact": "It has been translated into more than 50 languages.",
+    "source": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+   }
+  ]
+ }
+}
