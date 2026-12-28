@@ -1,0 +1,596 @@
+{
+ "patch": "26.52",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "maps": {
+  "martin": {
+   "centre": [
+    -73.655,
+    45.4505
+   ],
+   "km": 10,
+   "on": [
+    "Lachine"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.651947,
+      45.445958
+     ],
+     "in": "Lachine",
+     "en": "Aréna Martin-Lapointe",
+     "fr": "Aréna Martin-Lapointe"
+    }
+   ],
+   "words": [
+    {
+     "at": [
+      -73.695,
+      45.4405
+     ],
+     "en": "Lachine",
+     "fr": "Lachine"
+    }
+   ],
+   "alt": {
+    "en": "Map of southwest Montréal with a pin on Aréna Martin-Lapointe, in Lachine.",
+    "fr": "Carte du sud-ouest de Montréal avec un repère à l’aréna Martin-Lapointe, à Lachine."
+   }
+  },
+  "museum": {
+   "centre": [
+    -73.5745,
+    45.504
+   ],
+   "km": 5.6,
+   "on": [
+    "Ville-Marie"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.5801,
+      45.4987
+     ],
+     "in": "Ville-Marie",
+     "en": "Museum of Fine Arts",
+     "fr": "Musée des beaux-arts"
+    }
+   ],
+   "words": [
+    {
+     "at": [
+      -73.5718,
+      45.5162
+     ],
+     "en": "Ville-Marie",
+     "fr": "Ville-Marie"
+    }
+   ],
+   "alt": {
+    "en": "Map of downtown Montréal with a pin on the Museum of Fine Arts.",
+    "fr": "Carte du centre-ville de Montréal avec un repère au Musée des beaux-arts."
+   }
+  },
+  "parking": {
+   "centre": [
+    -73.8,
+    45.495
+   ],
+   "km": 22,
+   "on": [
+    "Pierrefonds-Roxboro"
+   ],
+   "words": [
+    {
+     "at": [
+      -73.8,
+      45.462
+     ],
+     "en": "West Island",
+     "fr": "Ouest-de-l’Île"
+    },
+    {
+     "at": [
+      -73.832,
+      45.505
+     ],
+     "en": "Pierrefonds-Roxboro",
+     "fr": "Pierrefonds-Roxboro"
+    }
+   ],
+   "alt": {
+    "en": "Map of the West Island with the borough of Pierrefonds-Roxboro marked.",
+    "fr": "Carte de l’ouest de l’île où l’arrondissement de Pierrefonds-Roxboro est indiqué."
+   }
+  },
+  "rem": "rem",
+  "radisson": {
+   "centre": [
+    -73.545,
+    45.59
+   ],
+   "km": 11,
+   "on": [
+    "Mercier-Hochelaga-Maisonneuve"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.539444,
+      45.588889
+     ],
+     "in": "Mercier-Hochelaga-Maisonneuve",
+     "en": "Radisson",
+     "fr": "Radisson"
+    }
+   ],
+   "alt": {
+    "en": "Map of the east of Montréal with a pin on Radisson metro station.",
+    "fr": "Carte de l’est de Montréal avec un repère à la station de métro Radisson."
+   }
+  },
+  "skaters": {
+   "centre": [
+    -73.55,
+    45.512
+   ],
+   "km": 8,
+   "on": [
+    "Ville-Marie"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.536116,
+      45.511968
+     ],
+     "in": "Ville-Marie",
+     "en": "Skaters’ trail",
+     "fr": "Sentier des patineurs"
+    }
+   ],
+   "alt": {
+    "en": "Map of central Montréal with a pin on the skaters’ trail at Parc Jean-Drapeau.",
+    "fr": "Carte du centre de Montréal avec un repère au sentier des patineurs du parc Jean-Drapeau."
+   }
+  },
+  "morin": {
+   "centre": [
+    -73.675,
+    45.446
+   ],
+   "km": 13,
+   "on": [
+    "Lachine"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.681868,
+      45.439351
+     ],
+     "in": "Lachine",
+     "en": "Aréna Pete Morin",
+     "fr": "Aréna Pete Morin"
+    }
+   ],
+   "alt": {
+    "en": "Map of Lachine with a pin on Aréna Pierre Pete Morin.",
+    "fr": "Carte de Lachine avec un repère à l’aréna Pierre Pete Morin."
+   }
+  },
+  "skates": {
+   "centre": [
+    -73.79,
+    45.508
+   ],
+   "km": 11,
+   "on": [
+    "Pierrefonds-Roxboro"
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.783918,
+      45.50491
+     ],
+     "in": "Pierrefonds-Roxboro",
+     "en": "Parc d’À-Ma-Baie",
+     "fr": "Parc d’À-Ma-Baie"
+    }
+   ],
+   "alt": {
+    "en": "Map with a pin on parc d’À-Ma-Baie, in Pierrefonds-Roxboro.",
+    "fr": "Carte avec un repère au parc d’À-Ma-Baie, à Pierrefonds-Roxboro."
+   }
+  }
+ },
+ "stories": [
+  {
+   "title": "Aréna Martin-Lapointe, Lachine",
+   "claims": [
+    "closed since 2021 (project page); reopened at the end of 2026, organizations first, open skate from 5 January 2027; new boards and glass, LED lighting, renovated locker rooms, new stands with heated benches (arena page)"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/places/arena-martin-lapointe",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/lieux/arena-martin-lapointe",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/en/articles/renovations-arena-martin-lapointe-75083",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/articles/renovations-de-larena-martin-lapointe-75083",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Montreal Museum of Fine Arts",
+   "claims": [
+    "22 December 2026 to 2 January 2027, free for residents of Quebec: collection and three temporary exhibitions; one exhibition excluded; online booking also for children; closed 25 and 28 December and 1 January"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mbam.qc.ca/en/the-museums-gift-of-the-holiday-26-27",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.mbam.qc.ca/fr/musee-cadeau-26-27",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Overnight parking, Pierrefonds-Roxboro",
+   "claims": [
+    "no enforcement of the 1 a.m. to 7 a.m. ban from 23 December to 3 January inclusive (12 nights), for family gatherings; other rules and signs stay; parking banned day and night when more than 5 cm is forecast; usual enforcement from 4 January"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/alerts/overnight-street-parking-is-allowed-from-12232026-to-01032027-pierrefondsroxboro",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/alertes/levee-de-linterdiction-de-stationnement-sur-rue-la-nuit-du-23122026-au-03012027-arrondissement-de-pierrefondsroxboro",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Weekend mornings on the REM",
+   "claims": [
+    "late opening at 7:30 a.m. on the whole network, Saturdays and Sundays in January except 16 and 17; airport branch tests and maintenance; shuttles from 5:30 a.m. to the start of service"
+   ],
+   "sources": [
+    {
+     "url": "https://rem.info/en/planned-interruptions-schedule",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://rem.info/fr/calendrier-interruptions-planifiees",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Bus 822, Longue-Pointe",
+   "claims": [
+    "from 4 January 2027 six trips are removed: 11:30, 11:50, 12:15, 12:35, 12:55 and 13:15; tunnel work nearing completion; Monday to Friday; lines 22, 33 and 85 as alternatives; starts and ends at Radisson"
+   ],
+   "sources": [
+    {
+     "url": "https://www.stm.info/en/network-guide/bus/guide-to-the-822-bus-line",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.stm.info/guide-reseau/bus/ligne-822",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Winter loads, then crashes",
+   "claims": [
+    "about 5 cm on Monday 21 December, first significant snowfall (CityNews)",
+    "15.1 °C in Montréal on 24 December, with rain (MétéoMédia, 25 December)",
+    "officially a green Christmas; the rain wiped out the snow; a white Christmas needs 2 cm on the ground at 7 a.m. on 25 December (MétéoMédia)",
+    "left out on purpose: CityNews says the snow of 21 December was the latest first snow, but La Presse and The Canadian Press give 9 December"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.citynews.ca/2026/12/21/snow-springlike-temperatures-christmas-week-montreal",
+     "official": false,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/temperatures-exceptionnelles-pour-un-mois-de-decembre-presque-un-record",
+     "official": false,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/noel-blanc-le-verdict-est-tombe",
+     "official": false,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Skaters’ trail, Parc Jean-Drapeau",
+   "claims": [
+    "refrigerated trail of 3 by 457 metres; season launched but activity suspended for now and schedule removed because of conditions; ice condition poor, updated on 26 December at 9:04 (French page)"
+   ],
+   "sources": [
+    {
+     "url": "https://www.parcjeandrapeau.com/en/skaters-trail-skating-rink-ice-skate-activity-winter-montreal/",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.parcjeandrapeau.com/fr/sentier-des-patineurs-patinoire-patin-glace-activite-hiver-montreal/",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "Aréna Pierre « Pete » Morin, Lachine",
+   "claims": [
+    "notice of 27 December: reopens on 28 December with the planned programming",
+    "holiday schedule 27 to 30 December: for everyone Monday to Wednesday 9 a.m. to 4 p.m.; free periods; built in 1937 (arena page)"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/alertes/reouverture-larena-pierre-pete-morin-le-28122026-arrondissement-de-lachine",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/en/places/arena-pierre-pete-morin",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/lieux/arena-pierre-pete-morin",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "When do the snow trucks come?",
+   "claims": [
+    "posted on 21 December at 10:35: under 2.5 cm de-icer and abrasives; 2.5 to 15 cm cleared and pushed to the side; more than 15 cm loading operation, no-parking signs, cars towed if they block it, snow blown into trucks"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/actualites/quand-ramasse-t-la-neige-126156",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "31 December",
+   "claims": [
+    "metro extended by about 2 hours in the night of 31 December except on the Blue Line (STM); REM in service all night on the whole network (REM)"
+   ],
+   "sources": [
+    {
+     "url": "https://www.stm.info/en/network-guide/tourist-locations-events/newyears",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://www.stm.info/guide-reseau/lieux-touristiques-evenements/nouvel-an",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://rem.info/en/news/new-years-eve-all-night-service-and-upcoming-holiday-schedule",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "January",
+   "claims": [
+    "special collection of natural trees after the holidays, made into wood chips; dates by address in Info-collectes"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/how-to/get-details-about-christmas-trees-collections",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-arbres-de-noel",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "9 January",
+   "claims": [
+    "around 100 pairs of skates to borrow free of charge on Saturdays from 9 January to 27 February, weather permitting"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/articles/circonflexe-container-parc-da-ma-baie-borrow-equipment-free-122550",
+     "official": true,
+     "opened": "2026-12-28"
+    },
+    {
+     "url": "https://montreal.ca/articles/le-conteneur-circonflexe-du-parc-da-ma-baie-pret-dequipement-gratuit-122550",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  },
+  {
+   "title": "25 January",
+   "claims": [
+    "messages until 25 January; may be shown on the borough’s digital information displays on 14 February"
+   ],
+   "sources": [
+    {
+     "url": "https://montreal.ca/actualites/affichez-votre-amour-123613",
+     "official": true,
+     "opened": "2026-12-28"
+    }
+   ],
+   "risk": {
+    "person": "no",
+    "crime": "no",
+    "court": "no",
+    "blame": "no",
+    "private": "no",
+    "copied": "no",
+    "divisive": "no",
+    "harm": "no"
+   }
+  }
+ ],
+ "tested": "2a2498b4935cf7ea"
+}
