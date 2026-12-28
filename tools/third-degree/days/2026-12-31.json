@@ -1,0 +1,1051 @@
+{
+ "date": "2026-12-31",
+ "themes": {
+  "history": [
+   {
+    "kind": "Mission",
+    "answer": "Apollo 11",
+    "ok": [
+     "apollo 11 mission",
+     "apollo",
+     "apollo xi",
+     "apollo eleven",
+     "moon landing",
+     "the moon landing",
+     "first moon landing",
+     "the first moon landing",
+     "1969 moon landing"
+    ],
+    "free": "A felt-tip pen helped them to get home.",
+    "clues": [
+     [
+      1,
+      "Audience",
+      "About 600 million people, live"
+     ],
+     [
+      1,
+      "Souvenirs",
+      "21.5 kilograms of rock and dust"
+     ],
+     [
+      2,
+      "Afterwards",
+      "21 days in quarantine"
+     ],
+     [
+      2,
+      "Set off",
+      "From Florida, on 16 July 1969"
+     ],
+     [
+      3,
+      "Crew",
+      "Neil Armstrong, Buzz Aldrin and Michael Collins"
+     ]
+    ],
+    "fact": "The flag that they planted didn’t stay up. Buzz Aldrin saw it fall over as they took off again.",
+    "source": "https://en.wikipedia.org/wiki/Apollo_11"
+   },
+   {
+    "kind": "Person",
+    "answer": "Florence Nightingale",
+    "ok": [
+     "nightingale",
+     "florence",
+     "miss nightingale",
+     "florance nightingale",
+     "florence nightingail"
+    ],
+    "free": "Used to carry a pet owl around in a pocket.",
+    "clues": [
+     [
+      1,
+      "Talent",
+      "Statistics, shown in clever charts"
+     ],
+     [
+      1,
+      "A first",
+      "The first woman to get the Order of Merit, in 1907"
+     ],
+     [
+      2,
+      "First name",
+      "Taken from the Italian city where she was born"
+     ],
+     [
+      2,
+      "War",
+      "The Crimean War, at a hospital in Scutari"
+     ],
+     [
+      3,
+      "Known as",
+      "The Lady with the Lamp, who changed nursing for good"
+     ]
+    ],
+    "fact": "Her sister was partly named after a place too: Parthenope, a Greek settlement where Naples now stands.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale"
+   },
+   {
+    "kind": "Admiral",
+    "answer": "Zheng He",
+    "ok": [
+     "cheng ho",
+     "zhenghe",
+     "admiral zheng he",
+     "zheng",
+     "zeng he",
+     "zhang he",
+     "ma he",
+     "ma sanbao",
+     "sanbao",
+     "san bao",
+     "sam po"
+    ],
+    "free": "Sailed out with hundreds of ships, and brought home ostriches.",
+    "clues": [
+     [
+      1,
+      "Voyages",
+      "Seven, between 1405 and 1433"
+     ],
+     [
+      1,
+      "First fleet",
+      "317 ships and almost 28,000 men"
+     ],
+     [
+      2,
+      "Went as far as",
+      "Arabia and East Africa"
+     ],
+     [
+      2,
+      "Sent by",
+      "The Yongle Emperor"
+     ],
+     [
+      3,
+      "Command",
+      "The great treasure fleet of Ming China"
+     ]
+    ],
+    "fact": "A giraffe reached the Chinese court in those years too. It was a present from the Sultan of Bengal.",
+    "source": "https://en.wikipedia.org/wiki/Zheng_He"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Object",
+    "answer": "Red card",
+    "ok": [
+     "the red card",
+     "a red card",
+     "red cards",
+     "penalty card",
+     "carton rouge",
+     "tarjeta roja",
+     "rote karte",
+     "cartellino rosso"
+    ],
+    "free": "The idea came to someone at a traffic light in London.",
+    "clues": [
+     [
+      1,
+      "Introduced at",
+      "The World Cup of 1970, in Mexico"
+     ],
+     [
+      1,
+      "Why it works",
+      "You understand it, whatever language you speak"
+     ],
+     [
+      2,
+      "Thought up by",
+      "Ken Aston, an English referee"
+     ],
+     [
+      2,
+      "First at a World Cup",
+      "Carlos Caszely of Chile, in 1974"
+     ],
+     [
+      3,
+      "What it tells you",
+      "You’re off, and your team is one player short"
+     ]
+    ],
+    "fact": "After a match in 1966, England’s manager had to ask FIFA who had been booked. That muddle gave us the cards.",
+    "source": "https://en.wikipedia.org/wiki/Penalty_card"
+   },
+   {
+    "kind": "Club",
+    "answer": "Boca Juniors",
+    "ok": [
+     "boca",
+     "club atletico boca juniors",
+     "ca boca juniors",
+     "boca junior",
+     "bocca juniors",
+     "los xeneizes",
+     "xeneizes"
+    ],
+    "free": "Its colours were chosen by the next ship to sail into port.",
+    "clues": [
+     [
+      1,
+      "Started by",
+      "Sons of Italian immigrants, in 1905"
+     ],
+     [
+      1,
+      "Shirts",
+      "Blue and yellow, because the ship was Swedish"
+     ],
+     [
+      2,
+      "Ground",
+      "Nicknamed the Chocolate Box"
+     ],
+     [
+      2,
+      "City",
+      "Buenos Aires"
+     ],
+     [
+      3,
+      "Great rival",
+      "River Plate, in the Superclásico"
+     ]
+    ],
+    "fact": "The story goes that they needed new colours because they lost a match. The winners kept the old ones.",
+    "source": "https://en.wikipedia.org/wiki/Boca_Juniors"
+   },
+   {
+    "kind": "Team",
+    "answer": "Dick, Kerr Ladies",
+    "ok": [
+     "dick kerrs ladies",
+     "dick kerr",
+     "dick kerrs",
+     "dick kerr ladies fc",
+     "dick kerrs ladies fc",
+     "dick kerr ladies football club",
+     "preston ladies"
+    ],
+    "free": "It all began in a factory yard, during tea breaks.",
+    "clues": [
+     [
+      1,
+      "Years",
+      "1917 to 1965"
+     ],
+     [
+      1,
+      "Day job",
+      "Making ammunition for the First World War"
+     ],
+     [
+      2,
+      "Biggest crowd",
+      "53,000 at Goodison Park, on Boxing Day 1920"
+     ],
+     [
+      2,
+      "Star",
+      "Lily Parr, who had a kick like a mule"
+     ],
+     [
+      3,
+      "Shut out",
+      "Women’s football was banned from FA grounds in 1921"
+     ]
+    ],
+    "fact": "They played 755 games, and lost only 34 of them.",
+    "source": "https://en.wikipedia.org/wiki/Dick,_Kerr_Ladies_F.C."
+   }
+  ],
+  "science": [
+   {
+    "kind": "Number",
+    "answer": "Pi",
+    "ok": [
+     "the number pi",
+     "pie",
+     "3.14",
+     "3.1415",
+     "3.14159",
+     "3.1416"
+    ],
+    "free": "People learn it by heart for fun, though nobody will ever reach the end.",
+    "clues": [
+     [
+      1,
+      "Around 250 BC",
+      "Archimedes closed in on it with a 96-sided shape"
+     ],
+     [
+      1,
+      "In politics",
+      "A bill in Indiana nearly got it wrong by law, in 1897"
+     ],
+     [
+      2,
+      "Its day",
+      "14 March"
+     ],
+     [
+      2,
+      "Behaviour",
+      "It never ends, and never settles into a pattern"
+     ],
+     [
+      3,
+      "What it is",
+      "The distance around a circle, divided by its width"
+     ]
+    ],
+    "fact": "In 1853, William Shanks worked it out by hand to 607 digits. The 528th was wrong, and so was every one after it.",
+    "source": "https://en.wikipedia.org/wiki/Pi"
+   },
+   {
+    "kind": "Animal",
+    "answer": "Platypus",
+    "ok": [
+     "duck billed platypus",
+     "the platypus",
+     "platypuses",
+     "platipus",
+     "platapus",
+     "duckbill",
+     "ornithorhynchus",
+     "ornithorynque",
+     "ornithorhynque",
+     "schnabeltier"
+    ],
+    "free": "The first scientist to describe one checked it for stitches.",
+    "clues": [
+     [
+      1,
+      "Missing part",
+      "A working stomach"
+     ],
+     [
+      1,
+      "Hunts with",
+      "Its eyes, ears and nose shut"
+     ],
+     [
+      2,
+      "Weapon",
+      "A venomous spur on each back foot, if it’s a male"
+     ],
+     [
+      2,
+      "Home",
+      "Eastern Australia"
+     ],
+     [
+      3,
+      "Looks like",
+      "A beaver with a bird’s beak. It lays eggs, too"
+     ]
+    ],
+    "fact": "It has ten sex chromosomes. Most other mammals, including us, have two.",
+    "source": "https://en.wikipedia.org/wiki/Platypus"
+   },
+   {
+    "kind": "Physicist",
+    "answer": "Chien-Shiung Wu",
+    "ok": [
+     "wu",
+     "madame wu",
+     "chien shiung",
+     "c s wu",
+     "cs wu",
+     "wu chien shiung",
+     "wu jianxiong",
+     "jianxiong wu",
+     "dr wu"
+    ],
+    "free": "Did the famous experiment. Two colleagues got the Nobel Prize.",
+    "clues": [
+     [
+      1,
+      "Bedtime reading",
+      "Her father read to her from science journals"
+     ],
+     [
+      1,
+      "Born in",
+      "China, in 1912"
+     ],
+     [
+      2,
+      "Main ingredient",
+      "Cobalt-60, kept extremely cold"
+     ],
+     [
+      2,
+      "Nickname",
+      "The First Lady of Physics"
+     ],
+     [
+      3,
+      "Also called",
+      "The Chinese Marie Curie. She proved that parity can fail"
+     ]
+    ],
+    "fact": "In 1978 she won the very first Wolf Prize in Physics, 21 years after that Nobel Prize.",
+    "source": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Character",
+    "answer": "Pikachu",
+    "ok": [
+     "pikatchu",
+     "picachu",
+     "pickachu",
+     "pikachou",
+     "pika",
+     "detective pikachu"
+    ],
+    "free": "Its creator was thinking of squirrels.",
+    "clues": [
+     [
+      1,
+      "Created by",
+      "Atsuko Nishida, for a game of 1996"
+     ],
+     [
+      1,
+      "Name",
+      "Japanese sounds for a sparkle and for a mouse"
+     ],
+     [
+      2,
+      "Keeps in its cheeks",
+      "Electricity"
+     ],
+     [
+      2,
+      "Best friend",
+      "Ash Ketchum"
+     ],
+     [
+      3,
+      "Looks",
+      "Yellow, with a tail like a lightning bolt"
+     ]
+    ],
+    "fact": "To launch Pokémon in the United States, 700 toy Pikachus were dropped from a plane.",
+    "source": "https://en.wikipedia.org/wiki/Pikachu"
+   },
+   {
+    "kind": "Game",
+    "answer": "Doom",
+    "ok": [
+     "doom 1993",
+     "doom 1",
+     "doom i",
+     "the original doom",
+     "the ultimate doom",
+     "ultimate doom"
+    ],
+    "free": "People keep making it run on things that were never meant for games.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "December 1993"
+     ],
+     [
+      1,
+      "How it spread",
+      "The first of its three episodes was free"
+     ],
+     [
+      2,
+      "Set on",
+      "The moons of Mars, and then somewhere hotter"
+     ],
+     [
+      2,
+      "Made by",
+      "id Software, with John Carmack and John Romero"
+     ],
+     [
+      3,
+      "What you do",
+      "Shoot demons, or take a chainsaw to them"
+     ]
+    ],
+    "fact": "It has been made to run on smart thermostats, on pianos, and even inside itself.",
+    "source": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Dwarf Fortress",
+    "ok": [
+     "df",
+     "dwarven fortress",
+     "dwarfs fortress",
+     "dwarves fortress",
+     "dwarf fort",
+     "slaves to armok"
+    ],
+    "free": "Its fans say that losing is fun. They’ve had a lot of practice.",
+    "clues": [
+     [
+      1,
+      "First version",
+      "2006"
+     ],
+     [
+      1,
+      "Made by",
+      "Two brothers, who lived on donations for years"
+     ],
+     [
+      2,
+      "Looks",
+      "Letters and symbols: a cat is a grey c"
+     ],
+     [
+      2,
+      "Shown at",
+      "The Museum of Modern Art in New York, in 2012"
+     ],
+     [
+      3,
+      "Your job",
+      "Dig a mountain home for a band of short, moody miners"
+     ]
+    ],
+    "fact": "In 2011, its maker said that version 1.0 was at least 20 years away.",
+    "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Song",
+    "answer": "Auld Lang Syne",
+    "ok": [
+     "old lang syne",
+     "auld lang sine",
+     "old lang sine",
+     "auld lang zine",
+     "old lang sign",
+     "auld lang sign",
+     "auld lang syn",
+     "auld langsyne",
+     "ce nest quun au revoir",
+     "hotaru no hikari"
+    ],
+    "free": "Everybody joins in, even if they only know half the words.",
+    "clues": [
+     [
+      1,
+      "In Japan",
+      "Shops play the tune to send customers home"
+     ],
+     [
+      1,
+      "Arranged by",
+      "Haydn and Beethoven, among others"
+     ],
+     [
+      2,
+      "Sent to print by",
+      "Robert Burns, in 1788"
+     ],
+     [
+      2,
+      "Title means",
+      "Something like “long, long ago”"
+     ],
+     [
+      3,
+      "How to sing it",
+      "In a big circle, crossing your arms for the last verse"
+     ]
+    ],
+    "fact": "South Korea sang its national anthem to this tune until 1948.",
+    "source": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+   },
+   {
+    "kind": "Duo",
+    "answer": "Daft Punk",
+    "ok": [
+     "daftpunk",
+     "the daft punk",
+     "daft punks",
+     "daf punk"
+    ],
+    "free": "They took their name from a bad review of their old band.",
+    "clues": [
+     [
+      1,
+      "Home town",
+      "Paris"
+     ],
+     [
+      1,
+      "Years together",
+      "1993 to 2021"
+     ],
+     [
+      2,
+      "Cartoon film",
+      "Interstella 5555, made with Leiji Matsumoto"
+     ],
+     [
+      2,
+      "Faces",
+      "Hidden inside robot helmets"
+     ],
+     [
+      3,
+      "Songs",
+      "Around the World, One More Time and Get Lucky"
+     ]
+    ],
+    "fact": "Their own story: a sampler blew up at 9:09 on 9 September 1999, and they woke up as robots.",
+    "source": "https://en.wikipedia.org/wiki/Daft_Punk"
+   },
+   {
+    "kind": "Musician",
+    "answer": "Sister Rosetta Tharpe",
+    "ok": [
+     "rosetta tharpe",
+     "tharpe",
+     "sister rosetta",
+     "sister rosetta thorpe",
+     "rosetta thorpe",
+     "rosetta",
+     "sister tharpe",
+     "rosetta nubin"
+    ],
+    "free": "25,000 people bought a ticket for this wedding.",
+    "clues": [
+     [
+      1,
+      "Wedding venue",
+      "A stadium in Washington, in 1951"
+     ],
+     [
+      1,
+      "Born in",
+      "Cotton Plant, Arkansas"
+     ],
+     [
+      2,
+      "Railway concert",
+      "On a platform in Manchester in 1964, in the rain"
+     ],
+     [
+      2,
+      "Played",
+      "Gospel, on an electric guitar"
+     ],
+     [
+      3,
+      "Known as",
+      "The Godmother of Rock and Roll"
+     ]
+    ],
+    "fact": "Johnny Cash said that she was his favourite singer when he was a child.",
+    "source": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Film",
+    "answer": "The Wizard of Oz",
+    "ok": [
+     "wizard of oz",
+     "the wonderful wizard of oz",
+     "wonderful wizard of oz",
+     "le magicien doz",
+     "magicien doz",
+     "the wizard of ozz"
+    ],
+    "free": "In the book, the shoes were silver. The film had other plans.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1939"
+     ],
+     [
+      1,
+      "Special effect",
+      "A tornado made from 11 metres of muslin"
+     ],
+     [
+      2,
+      "Star",
+      "Judy Garland"
+     ],
+     [
+      2,
+      "Nearly cut",
+      "The song Over the Rainbow"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "Dorothy, a scarecrow, a tin man and a cowardly lion"
+     ]
+    ],
+    "fact": "For the horse that changes colour, they coloured white horses with powdered Jell-O.",
+    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz"
+   },
+   {
+    "kind": "Film",
+    "answer": "Parasite",
+    "ok": [
+     "parasites",
+     "gisaengchung",
+     "parasite 2019"
+    ],
+    "free": "That beautiful house was never a home. It was built for the camera.",
+    "clues": [
+     [
+      1,
+      "Began as",
+      "An idea for the stage"
+     ],
+     [
+      1,
+      "Lucky gift",
+      "A rock that’s meant to bring wealth"
+     ],
+     [
+      2,
+      "Country",
+      "South Korea"
+     ],
+     [
+      2,
+      "Director",
+      "Bong Joon Ho"
+     ],
+     [
+      3,
+      "A first",
+      "The first Best Picture winner that isn’t in English"
+     ]
+    ],
+    "fact": "The noodle dish “ram-don” got its name from the man who wrote the English subtitles.",
+    "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+   },
+   {
+    "kind": "TV series",
+    "answer": "The Prisoner",
+    "ok": [
+     "prisoner",
+     "the prisoner 1967",
+     "le prisonnier",
+     "the prisonner"
+    ],
+    "free": "He quit his job, packed a bag and woke up somewhere else.",
+    "clues": [
+     [
+      1,
+      "First shown",
+      "1967"
+     ],
+     [
+      1,
+      "Episodes",
+      "Only 17"
+     ],
+     [
+      2,
+      "Filmed in",
+      "Portmeirion, in Wales"
+     ],
+     [
+      2,
+      "Guard",
+      "A sort of giant balloon, called Rover"
+     ],
+     [
+      3,
+      "Hero",
+      "Number Six, a spy who can’t leave the Village"
+     ]
+    ],
+    "fact": "After the baffling last episode, its star Patrick McGoohan said that he had to go into hiding for a while.",
+    "source": "https://en.wikipedia.org/wiki/The_Prisoner"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Building",
+    "answer": "Taj Mahal",
+    "ok": [
+     "the taj mahal",
+     "taj",
+     "tajmahal",
+     "taj mahal agra",
+     "tash mahal"
+    ],
+    "free": "Its four towers lean outwards a little, on purpose.",
+    "clues": [
+     [
+      1,
+      "Workers",
+      "More than 20,000"
+     ],
+     [
+      1,
+      "In wartime",
+      "Covered in scaffolding, to fool bomber pilots"
+     ],
+     [
+      2,
+      "Built for",
+      "Shah Jahan, a Mughal emperor"
+     ],
+     [
+      2,
+      "Where",
+      "Agra, in India"
+     ],
+     [
+      3,
+      "What it is",
+      "A white marble tomb for an emperor’s wife"
+     ]
+    ],
+    "fact": "Oxen and elephants pulled the marble here. The earth ramp that was built for it was 15 kilometres long.",
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
+   },
+   {
+    "kind": "Natural place",
+    "answer": "Atacama Desert",
+    "ok": [
+     "atacama",
+     "the atacama desert",
+     "the atacama",
+     "desierto de atacama",
+     "desert datacama",
+     "atakama",
+     "atakama desert"
+    ],
+    "free": "A giant hand sticks out of the ground here.",
+    "clues": [
+     [
+      1,
+      "Length",
+      "About 1,600 kilometres"
+     ],
+     [
+      1,
+      "Good for",
+      "Telescopes: over 200 cloudless nights a year"
+     ],
+     [
+      2,
+      "Has played",
+      "Mars, on screen"
+     ],
+     [
+      2,
+      "Between",
+      "The Andes and the Pacific"
+     ],
+     [
+      3,
+      "Record",
+      "The driest place outside the poles, in the north of Chile"
+     ]
+    ],
+    "fact": "In rare wet years, parts of it burst into flower.",
+    "source": "https://en.wikipedia.org/wiki/Atacama_Desert"
+   },
+   {
+    "kind": "Town",
+    "answer": "Lalibela",
+    "ok": [
+     "lalibella",
+     "lalibala",
+     "roha",
+     "lalibela ethiopia",
+     "lallibela"
+    ],
+    "free": "The builders started at the top and worked their way down.",
+    "clues": [
+     [
+      1,
+      "Height",
+      "About 2,500 metres above the sea"
+     ],
+     [
+      1,
+      "Named after",
+      "A king who, they say, wanted a second Jerusalem"
+     ],
+     [
+      2,
+      "Visitor in the 1520s",
+      "A priest, who swore that he wasn’t making it up"
+     ],
+     [
+      2,
+      "Country",
+      "Ethiopia"
+     ],
+     [
+      3,
+      "Famous for",
+      "Churches cut out of solid rock, one shaped like a cross"
+     ]
+    ],
+    "fact": "The story goes that angels did the work.",
+    "source": "https://en.wikipedia.org/wiki/Lalibela"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Character",
+    "answer": "Pinocchio",
+    "ok": [
+     "the adventures of pinocchio",
+     "adventures of pinocchio",
+     "pinochio",
+     "pinnochio",
+     "pinocio",
+     "pinokio",
+     "pinocchio the puppet"
+    ],
+    "free": "His story was meant to end after chapter 15. The readers wouldn’t have it.",
+    "clues": [
+     [
+      1,
+      "First seen",
+      "In an Italian children’s magazine, in 1881"
+     ],
+     [
+      1,
+      "Bad behaviour",
+      "Throws a hammer at a talking cricket"
+     ],
+     [
+      2,
+      "Author",
+      "Carlo Collodi"
+     ],
+     [
+      2,
+      "Made by",
+      "Geppetto, out of a piece of wood"
+     ],
+     [
+      3,
+      "Problem",
+      "His nose grows when he lies"
+     ]
+    ],
+    "fact": "In the book, it isn’t a whale that swallows his father. It’s a dogfish, a mile long.",
+    "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio"
+   },
+   {
+    "kind": "Novel",
+    "answer": "The Count of Monte Cristo",
+    "ok": [
+     "count of monte cristo",
+     "monte cristo",
+     "le comte de monte cristo",
+     "comte de monte cristo",
+     "the count of monte christo",
+     "count of monte christo",
+     "the count of montecristo",
+     "montecristo",
+     "monte christo"
+    ],
+    "free": "The hero gets out by taking a dead man’s place.",
+    "clues": [
+     [
+      1,
+      "Began as",
+      "A serial, in 1844"
+     ],
+     [
+      1,
+      "Shares its name with",
+      "A brand of Cuban cigars"
+     ],
+     [
+      2,
+      "Prison",
+      "The Château d’If, at Marseille"
+     ],
+     [
+      2,
+      "Author",
+      "Alexandre Dumas"
+     ],
+     [
+      3,
+      "Story",
+      "Edmond Dantès finds a treasure and plans his revenge"
+     ]
+    ],
+    "fact": "The cigars are said to be named after it because it was read aloud to the workers as they rolled them.",
+    "source": "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo"
+   },
+   {
+    "kind": "Novel",
+    "answer": "The Tale of Genji",
+    "ok": [
+     "tale of genji",
+     "genji",
+     "genji monogatari",
+     "the tales of genji",
+     "tales of genji",
+     "le dit du genji",
+     "dit du genji",
+     "the story of genji"
+    ],
+    "free": "One of its chapters is just a title, with nothing underneath.",
+    "clues": [
+     [
+      1,
+      "Written",
+      "In the early 1000s"
+     ],
+     [
+      1,
+      "Length",
+      "54 chapters"
+     ],
+     [
+      2,
+      "Seen on",
+      "A 2,000 yen note"
+     ],
+     [
+      2,
+      "Author",
+      "Murasaki Shikibu, a lady-in-waiting"
+     ],
+     [
+      3,
+      "Story",
+      "The life and loves of a Japanese emperor’s son"
+     ]
+    ],
+    "fact": "Its characters are hardly ever called by name. At the court of the time, that would have been rude.",
+    "source": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+   }
+  ]
+ }
+}
