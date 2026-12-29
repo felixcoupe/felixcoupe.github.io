@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-28",
+  "kind": "Approved",
+  "title": "Google's Virginia campus gets a second yes",
+  "text": "Botetourt County approved a new agreement 4 to 1, after a judge threw out the first. More than 40 speakers opposed it, and permits are still needed.",
+  "lat": 37.42,
+  "lon": -79.89,
+  "url": "https://www.wvtf.org/news/2026-12-28/despite-40-speakers-opposed-botetourt-board-approves-google-deal",
+  "source": "WVTF"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "Opened",
+  "title": "AI computing centre starts up in Shuanghe, China",
+  "text": "The first phase of the Wanjie centre in Xinjiang is running. A second, larger phase is under official review.",
+  "lat": 44.84,
+  "lon": 82.35,
+  "url": "https://news.metal.com/newscontent/BQ5LWJBAJLNR7Q5AKELR2UMDUMOPX3OJ6PINIYI-smm-flash-phase-i-of-xinjiang-shuanghe-wanjie-intelligent-computing-center-with-2000p-computing-power-launched",
+  "source": "Shanghai Metals Market"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "Planned",
+  "title": "A 240 MW AI campus is planned in Chuncheon",
+  "text": "Koramco and its Korean partners want three buildings of 80 MW. Work would start in the second half of 2027, and the first would run from 2029.",
+  "lat": 37.88,
+  "lon": 127.73,
+  "url": "https://en.sedaily.com/signal/article/koramco-consortium-to-build-4-trillion-won-ai-data-center",
+  "source": "Seoul Economic Daily"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "Planned",
+  "title": "Kazakhstan's 1 GW campus would run on coal power",
+  "text": "Three data centres with 304 MW are due in Ekibastuz by the end of 2027. The operator has a deal for 500 MW from a nearby coal plant.",
+  "lat": 51.73,
+  "lon": 75.32,
+  "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+  "source": "Euronews"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "Approved",
+  "title": "Andhra Pradesh backs two AirTrunk campuses",
+  "text": "The Indian state's cabinet cleared the 1.8 GW plan for Rambilli and Tootipala. No date for building to start has been reported.",
+  "lat": 17.46,
+  "lon": 82.93,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
+  "source": "The Hindu"
+ },
+ {
   "date": "2026-12-24",
   "kind": "Opened",
   "title": "Oman gets a new data centre in Nizwa",
@@ -8,6 +58,16 @@
   "lon": 57.53,
   "url": "https://globenewswire.com/news-release/2026/12/24/3427303/0/en/otech-launches-new-data-center-as-omantel-group-accelerates-digital-infrastructure-investments.html",
   "source": "GlobeNewswire"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "Approved",
+  "title": "Hyundai gets a permit for a 165 MW AI data centre",
+  "text": "It will stand on the Saemangeum industrial complex in Gunsan, South Korea. Building is due to start in March 2027.",
+  "lat": 35.93,
+  "lon": 126.56,
+  "url": "https://view.asiae.co.kr/en/article/2026122318055120982",
+  "source": "Asia Business Daily"
  },
  {
   "date": "2026-12-23",
@@ -38,6 +98,16 @@
   "lon": -86.47,
   "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026",
   "source": "Data Center View"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "Approved",
+  "title": "Ipswich approves a data centre near Brisbane",
+  "text": "The developer cut the Swanbank building from ten storeys to seven at the council's request. Power and water links are still to be decided.",
+  "lat": -27.66,
+  "lon": 152.82,
+  "url": "https://certifiedstrategic.com/insights/ipswich-swanbank-data-centre-approved",
+  "source": "Certified Strategic"
  },
  {
   "date": "2026-12-16",
