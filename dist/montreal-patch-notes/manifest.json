@@ -1,6 +1,6 @@
 {
- "id": "8e631225747ed068",
- "made": "2026-12-28T10:59Z",
+ "id": "8cc791383e1b10b7",
+ "made": "2026-12-29T10:26Z",
  "count": 0,
  "files": {
   "fr.html": {
@@ -8,8 +8,8 @@
    "size": 25501
   },
   "index.html": {
-   "sha": "d661ec48ffc3d1155442b010f78e93095cc92e1903194a1a57de19e23f05bc0b",
-   "size": 25165
+   "sha": "40ceb94f6d463b7d67f5ac5705b0f47cff02398d373c1974ee421ccedc579e56",
+   "size": 25164
   },
   "preview-fr.png": {
    "sha": "a76389fac46992451fb67c5a3df5f90f13c38fc9137105489b3d626e567511e6",
