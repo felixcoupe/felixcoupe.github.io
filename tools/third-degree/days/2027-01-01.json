@@ -1,0 +1,1080 @@
+{
+ "date": "2027-01-01",
+ "themes": {
+  "history": [
+   {
+    "kind": "Structure",
+    "answer": "Great Wall of China",
+    "ok": [
+     "great wall",
+     "the great wall",
+     "the great wall of china",
+     "chinese wall",
+     "the chinese wall",
+     "wall of china",
+     "great wall china",
+     "grande muraille",
+     "la grande muraille",
+     "grande muraille de chine"
+    ],
+    "free": "Sticky rice helps to hold it together.",
+    "clues": [
+     [
+      1,
+      "Oldest parts",
+      "More than 2,500 years old"
+     ],
+     [
+      1,
+      "Extra job",
+      "Collecting duties from traders on the Silk Road"
+     ],
+     [
+      2,
+      "Its best-known parts",
+      "Built by the Ming dynasty"
+     ],
+     [
+      2,
+      "Stubborn myth",
+      "That you can see it from the Moon"
+     ],
+     [
+      3,
+      "Size",
+      "21,196 kilometres in all, with watchtowers and a busy bit near Beijing"
+     ]
+    ],
+    "fact": "Seeing it from the Moon would be like seeing a human hair from three kilometres away.",
+    "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+   },
+   {
+    "kind": "Event",
+    "answer": "Haitian Revolution",
+    "ok": [
+     "the haitian revolution",
+     "haiti revolution",
+     "revolution in haiti",
+     "haiti slave revolt",
+     "haitian slave revolt",
+     "haitian independence",
+     "haiti independence",
+     "haitian war of independence",
+     "revolution haitienne",
+     "la revolution haitienne",
+     "saint domingue revolution"
+    ],
+    "free": "It’s one reason why the United States is so big.",
+    "clues": [
+     [
+      1,
+      "Years",
+      "1791 to 1804"
+     ],
+     [
+      1,
+      "What was at stake",
+      "A colony that grew 60% of the world’s coffee"
+     ],
+     [
+      2,
+      "Lost by",
+      "Napoleon’s army"
+     ],
+     [
+      2,
+      "Famous general",
+      "Toussaint Louverture"
+     ],
+     [
+      3,
+      "Result",
+      "People freed themselves from slavery and founded a Caribbean country"
+     ]
+    ],
+    "fact": "Many Polish soldiers who were sent to stop it changed sides. The new country made them citizens.",
+    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+   },
+   {
+    "kind": "Journalist",
+    "answer": "Nellie Bly",
+    "ok": [
+     "nelly bly",
+     "bly",
+     "nelli bly",
+     "nellie bligh",
+     "nelly bligh",
+     "elizabeth cochran",
+     "elizabeth cochrane",
+     "elizabeth jane cochran",
+     "elizabeth cochrane seaman"
+    ],
+    "free": "An editor spelled her new name wrongly, and it stuck.",
+    "clues": [
+     [
+      1,
+      "Inventions",
+      "A milk can, and a dustbin that you can stack"
+     ],
+     [
+      1,
+      "Paper",
+      "Joseph Pulitzer’s New York World"
+     ],
+     [
+      2,
+      "Rival",
+      "Elizabeth Bisland, who set off in the other direction"
+     ],
+     [
+      2,
+      "Met on the way",
+      "Jules Verne, in France"
+     ],
+     [
+      3,
+      "Record",
+      "Round the world in 72 days, in 1889 and 1890"
+     ]
+    ],
+    "fact": "She took the name from a song by Stephen Foster. Her record trip was beaten within months.",
+    "source": "https://en.wikipedia.org/wiki/Nellie_Bly"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Club",
+    "answer": "Barcelona",
+    "ok": [
+     "barca",
+     "fc barcelona",
+     "futbol club barcelona",
+     "barcelona fc",
+     "fcb",
+     "barça",
+     "barcelone",
+     "blaugrana",
+     "cf barcelona"
+    ],
+    "free": "It began with a small ad in a newspaper: anyone want a game?",
+    "clues": [
+     [
+      1,
+      "Owned by",
+      "Its own supporters"
+     ],
+     [
+      1,
+      "First name on its shirt",
+      "UNICEF, in 2006, and no money came in for it"
+     ],
+     [
+      2,
+      "Academy",
+      "La Masia, once a farmhouse"
+     ],
+     [
+      2,
+      "Motto",
+      "More than a club"
+     ],
+     [
+      3,
+      "Ground and rival",
+      "Camp Nou, and Real Madrid"
+     ]
+    ],
+    "fact": "In 2010, the three finalists for the Ballon d’Or were Messi, Iniesta and Xavi. All of them came from its academy.",
+    "source": "https://en.wikipedia.org/wiki/FC_Barcelona"
+   },
+   {
+    "kind": "Player",
+    "answer": "Roger Milla",
+    "ok": [
+     "milla",
+     "roger miller",
+     "albert roger miller",
+     "albert roger milla",
+     "rodger milla",
+     "roger mila"
+    ],
+    "free": "He had retired from the national team. Then the president rang.",
+    "clues": [
+     [
+      1,
+      "Age that summer",
+      "38"
+     ],
+     [
+      1,
+      "Club at the time",
+      "A team on an island in the Indian Ocean"
+     ],
+     [
+      2,
+      "Role",
+      "Super-sub: four goals, all from the bench"
+     ],
+     [
+      2,
+      "Tournament",
+      "The World Cup of 1990, in Italy"
+     ],
+     [
+      3,
+      "Celebration",
+      "A dance at the corner flag, for Cameroon"
+     ]
+    ],
+    "fact": "He was back at the World Cup four years later. He scored again, at 42.",
+    "source": "https://en.wikipedia.org/wiki/Roger_Milla"
+   },
+   {
+    "kind": "Skill",
+    "answer": "Rabona",
+    "ok": [
+     "the rabona",
+     "a rabona",
+     "rabona kick",
+     "rabonna",
+     "la rabona",
+     "ribona"
+    ],
+    "free": "Its Spanish name means skipping school.",
+    "clues": [
+     [
+      1,
+      "First recorded",
+      "In Argentina, in 1948"
+     ],
+     [
+      1,
+      "Why do it?",
+      "Your other foot is weaker, or you just want to show off"
+     ],
+     [
+      2,
+      "Old Italian name",
+      "The crossed kick"
+     ],
+     [
+      2,
+      "Magazine cover",
+      "Ricardo Infante, dressed as a schoolboy"
+     ],
+     [
+      3,
+      "How",
+      "Kick the ball with one leg wrapped behind the other"
+     ]
+    ],
+    "fact": "It has been seen in American football too: Toni Fritsch did it for the Dallas Cowboys in 1972.",
+    "source": "https://en.wikipedia.org/wiki/Rabona"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Person",
+    "answer": "Isaac Newton",
+    "ok": [
+     "newton",
+     "sir isaac newton",
+     "issac newton",
+     "isaac newten",
+     "sir isaac",
+     "sir newton"
+    ],
+    "free": "As a newborn baby, he could have fitted inside a mug. So his mother said.",
+    "clues": [
+     [
+      1,
+      "Second career",
+      "Running the Royal Mint, and catching forgers"
+     ],
+     [
+      1,
+      "Bad investment",
+      "He lost a fortune in the South Sea Bubble"
+     ],
+     [
+      2,
+      "Long quarrel",
+      "With Leibniz, over who came up with calculus first"
+     ],
+     [
+      2,
+      "Light",
+      "He split it into colours, and put it together again"
+     ],
+     [
+      3,
+      "The story goes",
+      "An apple fell from a tree, and he thought of gravity"
+     ]
+    ],
+    "fact": "He sat in Parliament too. Some say that he only spoke to complain about a cold draught, and to ask for the window to be shut.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "kind": "Animal",
+    "answer": "Axolotl",
+    "ok": [
+     "axolotls",
+     "axalotl",
+     "axolotol",
+     "axolotle",
+     "axelotl",
+     "axolottle",
+     "mexican axolotl",
+     "ambystoma mexicanum",
+     "mexican salamander",
+     "axolot",
+     "axlotl",
+     "mexican walking fish"
+    ],
+    "free": "It can lose a leg and simply grow another.",
+    "clues": [
+     [
+      1,
+      "On money",
+      "The Mexican 50-peso note"
+     ],
+     [
+      1,
+      "Wild home",
+      "What’s left of a lake in Mexico City"
+     ],
+     [
+      2,
+      "Named after",
+      "An Aztec god of fire and lightning"
+     ],
+     [
+      2,
+      "Never does",
+      "Grow up. It keeps its baby gills for life"
+     ],
+     [
+      3,
+      "What it is",
+      "A salamander that stays in the water, often pink as a pet"
+     ]
+    ],
+    "fact": "In the myth, the god turned himself into one of these, so that the other gods couldn’t sacrifice him.",
+    "source": "https://en.wikipedia.org/wiki/Axolotl"
+   },
+   {
+    "kind": "Object in space",
+    "answer": "Ceres",
+    "ok": [
+     "1 ceres",
+     "ceres dwarf planet",
+     "dwarf planet ceres",
+     "the dwarf planet ceres",
+     "asteroid ceres",
+     "seres",
+     "ceres 1"
+    ],
+    "free": "For about fifty years, the books said that it was a planet.",
+    "clues": [
+     [
+      1,
+      "Found from",
+      "Sicily in 1801, by a priest"
+     ],
+     [
+      1,
+      "Lost, then found",
+      "Thanks to the sums of Gauss, who was 24"
+     ],
+     [
+      2,
+      "Width",
+      "About a quarter of the Moon’s"
+     ],
+     [
+      2,
+      "Visitor",
+      "The spacecraft Dawn, in 2015"
+     ],
+     [
+      3,
+      "What it is",
+      "The giant of the asteroid belt, named after a Roman goddess of farming"
+     ]
+    ],
+    "fact": "A metal was discovered two years later and named after it: cerium.",
+    "source": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Character",
+    "answer": "Sonic the Hedgehog",
+    "ok": [
+     "sonic",
+     "sonic hedgehog",
+     "sonic the hedge hog",
+     "hedgehog",
+     "sonic le herisson"
+    ],
+    "free": "He can’t swim, because his maker thought that the real animals couldn’t.",
+    "clues": [
+     [
+      1,
+      "First big game",
+      "1991"
+     ],
+     [
+      1,
+      "Colour",
+      "Chosen to match the company’s logo"
+     ],
+     [
+      2,
+      "A first",
+      "The first game character with a balloon in Macy’s parade"
+     ],
+     [
+      2,
+      "Best friend",
+      "A fox with two tails"
+     ],
+     [
+      3,
+      "What he does",
+      "Curls into a ball, collects gold rings and runs very, very fast"
+     ]
+    ],
+    "fact": "He once sponsored the Williams team in Formula One. When rivals beat them, they painted a squashed one on the car.",
+    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Space Invaders",
+    "ok": [
+     "space invader",
+     "the space invaders",
+     "invaders",
+     "spaceinvaders",
+     "space invadors"
+    ],
+    "free": "Its designer thought that shooting at people was wrong, so you don’t.",
+    "clues": [
+     [
+      1,
+      "From",
+      "Japan, in 1978"
+     ],
+     [
+      1,
+      "Popular legend",
+      "It caused a shortage of 100-yen coins"
+     ],
+     [
+      2,
+      "Enemy shapes",
+      "Squids, crabs and octopuses"
+     ],
+     [
+      2,
+      "Lucky accident",
+      "The fewer enemies are left, the faster they move"
+     ],
+     [
+      3,
+      "What to do",
+      "Shoot five rows of aliens before they get down to you"
+     ]
+    ],
+    "fact": "It was going to be called Space Monsters. The designer’s bosses changed the name.",
+    "source": "https://en.wikipedia.org/wiki/Space_Invaders"
+   },
+   {
+    "kind": "Game",
+    "answer": "Journey",
+    "ok": [
+     "journey 2012",
+     "journey game",
+     "journey ps3",
+     "the journey",
+     "journey ps4",
+     "journey video game"
+    ],
+    "free": "You may meet a stranger here. You won’t hear a word from them.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2012"
+     ],
+     [
+      1,
+      "Length",
+      "Two or three hours"
+     ],
+     [
+      2,
+      "A first",
+      "Its music: the first from a game up for the film-score Grammy"
+     ],
+     [
+      2,
+      "Outfit",
+      "A robe, and a scarf that lets you fly for a moment"
+     ],
+     [
+      3,
+      "What you do",
+      "Cross a desert towards a mountain with a glowing peak"
+     ]
+    ],
+    "fact": "The strangers are real players. You only learn their names after the credits.",
+    "source": "https://en.wikipedia.org/wiki/Journey_(2012_video_game)"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Instrument",
+    "answer": "Piano",
+    "ok": [
+     "the piano",
+     "pianoforte",
+     "piano forte",
+     "fortepiano",
+     "grand piano",
+     "upright piano",
+     "a piano",
+     "pianos",
+     "klavier"
+    ],
+    "free": "Inside, it’s all little hammers.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In Italy, around 1700"
+     ],
+     [
+      1,
+      "Inventor",
+      "Bartolomeo Cristofori, who worked for a Medici prince"
+     ],
+     [
+      2,
+      "Its longer name",
+      "Italian for “soft” and “loud”"
+     ],
+     [
+      2,
+      "Strings",
+      "Three for most of the notes"
+     ],
+     [
+      3,
+      "What you see",
+      "88 keys, black and white"
+     ]
+    ],
+    "fact": "Only three of the inventor’s own have survived. They’re from the 1720s.",
+    "source": "https://en.wikipedia.org/wiki/Piano"
+   },
+   {
+    "kind": "Work",
+    "answer": "Radetzky March",
+    "ok": [
+     "radetzky",
+     "radetzkymarsch",
+     "the radetzky march",
+     "radetsky march",
+     "radetski march",
+     "radetzki march",
+     "radetsky",
+     "marche de radetzky",
+     "la marche de radetzky",
+     "radetzky marsch"
+    ],
+    "free": "When officers first heard it, they couldn’t keep their hands and feet still.",
+    "clues": [
+     [
+      1,
+      "First played",
+      "In August 1848"
+     ],
+     [
+      1,
+      "Shares its name with",
+      "A novel by Joseph Roth"
+     ],
+     [
+      2,
+      "In honour of",
+      "A field marshal who had just won a battle in Italy"
+     ],
+     [
+      2,
+      "Composer",
+      "Johann Strauss, the father"
+     ],
+     [
+      3,
+      "Best known as",
+      "The Vienna Philharmonic’s encore, when the whole hall claps along"
+     ]
+    ],
+    "fact": "Austria’s football fans know it well too: it’s played at the national team’s matches.",
+    "source": "https://en.wikipedia.org/wiki/Radetzky_March"
+   },
+   {
+    "kind": "Singer",
+    "answer": "Cesária Évora",
+    "ok": [
+     "evora",
+     "cesaria",
+     "cesaria evora",
+     "cesarea evora",
+     "cesaria evoria",
+     "cize",
+     "cezaria evora",
+     "cesara evora"
+    ],
+    "free": "She gave up singing for ten years. The world found her after that.",
+    "clues": [
+     [
+      1,
+      "Songs about",
+      "Love, longing and home"
+     ],
+     [
+      1,
+      "Honoured on",
+      "Stamps, and a 2,000 escudo note"
+     ],
+     [
+      2,
+      "Big album",
+      "Miss Perfumado, in 1992"
+     ],
+     [
+      2,
+      "Country",
+      "Cape Verde"
+     ],
+     [
+      3,
+      "Known as",
+      "The Barefoot Diva"
+     ]
+    ],
+    "fact": "The airport on her home island is named after her. A statue of her, three metres tall, stands at the entrance.",
+    "source": "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Character",
+    "answer": "James Bond",
+    "ok": [
+     "bond",
+     "007",
+     "agent 007",
+     "double o seven",
+     "double oh seven",
+     "bond james bond",
+     "jamesbond",
+     "oo7"
+    ],
+    "free": "He got his name from an expert on birds.",
+    "clues": [
+     [
+      1,
+      "First on screen",
+      "On American television, in 1954"
+     ],
+     [
+      1,
+      "Looks",
+      "A bit like the singer Hoagy Carmichael, said his creator"
+     ],
+     [
+      2,
+      "First story",
+      "Casino Royale"
+     ],
+     [
+      2,
+      "Created by",
+      "Ian Fleming, at his house in Jamaica"
+     ],
+     [
+      3,
+      "Enemies",
+      "Goldfinger, Blofeld and Dr. No"
+     ]
+    ],
+    "fact": "His creator wanted the dullest name that he could find. He found it on the cover of his bird guide.",
+    "source": "https://en.wikipedia.org/wiki/James_Bond_(literary_character)"
+   },
+   {
+    "kind": "Film",
+    "answer": "Amélie",
+    "ok": [
+     "amelie poulain",
+     "le fabuleux destin damelie poulain",
+     "the fabulous destiny of amelie poulain",
+     "fabuleux destin damelie poulain",
+     "amelie from montmartre",
+     "amalie",
+     "emelie",
+     "amelia"
+    ],
+    "free": "The part was written for an English actress, but her French wasn’t good enough.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2001"
+     ],
+     [
+      1,
+      "Goes round the world",
+      "A garden gnome"
+     ],
+     [
+      2,
+      "Love interest",
+      "He collects thrown-away pictures from photo booths"
+     ],
+     [
+      2,
+      "Star",
+      "Audrey Tautou"
+     ],
+     [
+      3,
+      "Story",
+      "A shy waitress in Montmartre secretly makes other people happy"
+     ]
+    ],
+    "fact": "The man who chose the films for Cannes called it uninteresting. It became one of France’s biggest hits abroad.",
+    "source": "https://en.wikipedia.org/wiki/Am%C3%A9lie"
+   },
+   {
+    "kind": "Film",
+    "answer": "Pather Panchali",
+    "ok": [
+     "pather panchal",
+     "panther panchali",
+     "pather pachali",
+     "father panchali",
+     "song of the little road",
+     "song of the road",
+     "pather panchalli"
+    ],
+    "free": "The government lent money for it, and wrote it down as “roads improvement”.",
+    "clues": [
+     [
+      1,
+      "Took",
+      "Three years to shoot, with long breaks to find money"
+     ],
+     [
+      1,
+      "Pawned to pay for it",
+      "The jewels of the director’s wife"
+     ],
+     [
+      2,
+      "Music",
+      "Ravi Shankar, who wrote most of it in one night"
+     ],
+     [
+      2,
+      "First part of",
+      "The Apu Trilogy"
+     ],
+     [
+      3,
+      "Director",
+      "Satyajit Ray. It was his first, from 1955"
+     ]
+    ],
+    "fact": "The director said that three miracles saved it. One of them: in all that time, the boy’s voice didn’t break.",
+    "source": "https://en.wikipedia.org/wiki/Pather_Panchali"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Natural place",
+    "answer": "Niagara Falls",
+    "ok": [
+     "niagara",
+     "the niagara falls",
+     "niagra falls",
+     "niagra",
+     "niagara fall",
+     "horseshoe falls",
+     "chutes du niagara",
+     "les chutes du niagara",
+     "niagara waterfall",
+     "niagara waterfalls"
+    ],
+    "free": "In March 1848 it all but stopped, and the mills nearby had to shut.",
+    "clues": [
+     [
+      1,
+      "On the move",
+      "It wears its way back by about 30 centimetres a year"
+     ],
+     [
+      1,
+      "Tightrope",
+      "Blondin crossed the gorge here in 1859"
+     ],
+     [
+      2,
+      "Film star",
+      "Marilyn Monroe, in 1953"
+     ],
+     [
+      2,
+      "Barrel ride",
+      "A teacher aged 63, in 1901. She survived"
+     ],
+     [
+      3,
+      "Where",
+      "On the border between Ontario and New York State"
+     ]
+    ],
+    "fact": "The first person over it in a barrel sent her cat down first. The cat was fine, and later posed for photographs with her.",
+    "source": "https://en.wikipedia.org/wiki/Niagara_Falls"
+   },
+   {
+    "kind": "City",
+    "answer": "Timbuktu",
+    "ok": [
+     "timbuctoo",
+     "tombouctou",
+     "timbuctu",
+     "timbucktu",
+     "timbuktoo",
+     "timbucktoo",
+     "tumbuktu",
+     "timbuktu mali"
+    ],
+    "free": "First it was famous for being rich, then for being hard to reach.",
+    "clues": [
+     [
+      1,
+      "Twin town",
+      "Hay-on-Wye, in Wales"
+     ],
+     [
+      1,
+      "Trade",
+      "Salt and gold"
+     ],
+     [
+      2,
+      "Nearest big river",
+      "The Niger"
+     ],
+     [
+      2,
+      "Treasure",
+      "Old manuscripts, by the hundred thousand"
+     ],
+     [
+      3,
+      "Where",
+      "Mali, on the southern edge of the Sahara"
+     ]
+    ],
+    "fact": "Well into the 20th century, salt came here by caravan, with several thousand camels at a time.",
+    "source": "https://en.wikipedia.org/wiki/Timbuktu"
+   },
+   {
+    "kind": "Country",
+    "answer": "Kiribati",
+    "ok": [
+     "kiribass",
+     "kiribas",
+     "republic of kiribati",
+     "kirabati",
+     "kiribathi",
+     "kirabas",
+     "kirribati"
+    ],
+    "free": "It moved a line on the map, so that everyone there could share a Monday.",
+    "clues": [
+     [
+      1,
+      "Land",
+      "811 square kilometres, in 33 islands"
+     ],
+     [
+      1,
+      "Lies in",
+      "Four hemispheres: north, south, east and west"
+     ],
+     [
+      2,
+      "How to say it",
+      "The end sounds like “bass”"
+     ],
+     [
+      2,
+      "Named after",
+      "A British captain called Gilbert, as the islanders say it"
+     ],
+     [
+      3,
+      "Where",
+      "Mid-Pacific. Its capital is South Tarawa"
+     ]
+    ],
+    "fact": "The line was the International Date Line. Until 1995 it ran right through the country.",
+    "source": "https://en.wikipedia.org/wiki/Kiribati"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Novel",
+    "answer": "Alice’s Adventures in Wonderland",
+    "ok": [
+     "alice in wonderland",
+     "alice",
+     "alices adventures",
+     "alice adventures in wonderland",
+     "the adventures of alice in wonderland",
+     "adventures of alice in wonderland",
+     "alice au pays des merveilles",
+     "alices adventures under ground",
+     "wonderland"
+    ],
+    "free": "It began in a rowing boat, to amuse three sisters.",
+    "clues": [
+     [
+      1,
+      "First copy",
+      "Written by hand, as a Christmas present"
+     ],
+     [
+      1,
+      "Royal fan",
+      "Queen Victoria"
+     ],
+     [
+      2,
+      "Drawings",
+      "42, by John Tenniel"
+     ],
+     [
+      2,
+      "Author",
+      "Lewis Carroll"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "The Mad Hatter, the Cheshire Cat and a White Rabbit with a watch"
+     ]
+    ],
+    "fact": "The first print run was stopped because the artist wasn’t happy with it. Only 22 copies are known.",
+    "source": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+   },
+   {
+    "kind": "Play",
+    "answer": "Waiting for Godot",
+    "ok": [
+     "godot",
+     "en attendant godot",
+     "waiting for godo",
+     "waiting for goddot",
+     "waiting for godeau",
+     "waiting on godot",
+     "attendant godot"
+    ],
+    "free": "Taxis stood ready outside in Miami, to take people home early.",
+    "clues": [
+     [
+      1,
+      "First night",
+      "In Paris, in January 1953"
+     ],
+     [
+      1,
+      "Scenery",
+      "A country road and a tree"
+     ],
+     [
+      2,
+      "Author",
+      "Samuel Beckett"
+     ],
+     [
+      2,
+      "Main pair",
+      "Vladimir and Estragon"
+     ],
+     [
+      3,
+      "Problem",
+      "The man in the title never turns up"
+     ]
+    ],
+    "fact": "In Miami, it had been advertised as “the laugh sensation of two continents”.",
+    "source": "https://en.wikipedia.org/wiki/Waiting_for_Godot"
+   },
+   {
+    "kind": "Character",
+    "answer": "Anansi",
+    "ok": [
+     "ananse",
+     "anancy",
+     "kwaku ananse",
+     "kwaku anansi",
+     "anansi the spider",
+     "ananse the spider",
+     "aunt nancy",
+     "anansy",
+     "annansi",
+     "anansie",
+     "mr nancy",
+     "brer anansi"
+    ],
+    "free": "All the world’s stories belonged to a god. He wanted them.",
+    "clues": [
+     [
+      1,
+      "What they cost",
+      "A python, a leopard and some hornets, all caught by him"
+     ],
+     [
+      1,
+      "Tried to hide",
+      "All the wisdom in the world, in one pot"
+     ],
+     [
+      2,
+      "Rather like",
+      "Br’er Rabbit: small, but too clever to catch"
+     ],
+     [
+      2,
+      "Home",
+      "West Africa, and later the Caribbean"
+     ],
+     [
+      3,
+      "What he is",
+      "A trickster, and a spider"
+     ]
+    ],
+    "fact": "They say that he broke the pot in a temper. That’s why there’s a little wisdom everywhere.",
+    "source": "https://en.wikipedia.org/wiki/Anansi"
+   }
+  ]
+ }
+}
