@@ -1,0 +1,1175 @@
+{
+ "date": "2027-01-02",
+ "themes": {
+  "history": [
+   {
+    "kind": "Person",
+    "answer": "Julius Caesar",
+    "ok": [
+     "caesar",
+     "gaius julius caesar",
+     "julius ceasar",
+     "ceasar",
+     "cesar",
+     "jules cesar",
+     "julio cesar",
+     "julius cesar",
+     "giulio cesare",
+     "caesar julius"
+    ],
+    "free": "Pirates held him for ransom. He paid, then came back with a fleet.",
+    "clues": [
+     [
+      1,
+      "Favourite honour",
+      "A wreath that he was allowed to wear all the time"
+     ],
+     [
+      1,
+      "Reform",
+      "A new calendar, which lasted for more than 1,600 years"
+     ],
+     [
+      2,
+      "Point of no return",
+      "A river called the Rubicon, crossed with one legion"
+     ],
+     [
+      2,
+      "Book",
+      "His own account of his wars in Gaul"
+     ],
+     [
+      3,
+      "Last day",
+      "The Ides of March, 44 BC, when Brutus and other senators turned on him"
+     ]
+    ],
+    "fact": "The month in which he was born was renamed after him. We still call it July.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar"
+   },
+   {
+    "kind": "Artwork",
+    "answer": "Bayeux Tapestry",
+    "ok": [
+     "the bayeux tapestry",
+     "tapestry of bayeux",
+     "bayeux",
+     "bayeaux tapestry",
+     "bayeux tapestery",
+     "bayeux embroidery",
+     "tapisserie de bayeux",
+     "la tapisserie de bayeux",
+     "bayeau tapestry",
+     "tapestry bayeux"
+    ],
+    "free": "Its name says that it’s one thing. Experts say that it’s another.",
+    "clues": [
+     [
+      1,
+      "Who’s on it",
+      "627 people, and only six of them are women"
+     ],
+     [
+      1,
+      "Lucky escape",
+      "A lawyer saved it from being used to cover army wagons"
+     ],
+     [
+      2,
+      "In its sky",
+      "Halley’s Comet, in the first picture of it that we know"
+     ],
+     [
+      2,
+      "Size",
+      "Nearly 70 metres long, but only 50 centimetres high"
+     ],
+     [
+      3,
+      "Story",
+      "How the Normans conquered England in 1066, stitched in wool"
+     ]
+    ],
+    "fact": "There’s a full-size copy from 1886 in Reading, in England. A man who is naked in the original has been given something to wear.",
+    "source": "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+   },
+   {
+    "kind": "Ruler",
+    "answer": "Queen Nzinga",
+    "ok": [
+     "nzinga",
+     "njinga",
+     "queen njinga",
+     "nzinga mbande",
+     "njinga mbande",
+     "ana nzinga",
+     "anna nzinga",
+     "queen anna nzinga",
+     "ana de sousa",
+     "ana de souza",
+     "nzinga of ndongo",
+     "nzinga of ndongo and matamba",
+     "nzinga of matamba",
+     "nzinga of angola",
+     "ginga",
+     "rainha ginga",
+     "zinga",
+     "nzingha",
+     "queen nzingha"
+    ],
+    "free": "They gave her a mat to sit on. She had a better idea.",
+    "clues": [
+     [
+      1,
+      "Years",
+      "About 1583 to 1663"
+     ],
+     [
+      1,
+      "Allies for a time",
+      "The Dutch West India Company"
+     ],
+     [
+      2,
+      "First big job",
+      "Envoy to the Portuguese in Luanda, sent by her brother"
+     ],
+     [
+      2,
+      "The story goes",
+      "Her attendant became her seat, so that she could talk eye to eye"
+     ],
+     [
+      3,
+      "Who she was",
+      "She ruled two kingdoms in what’s now Angola, and fought the Portuguese"
+     ]
+    ],
+    "fact": "A statue of her was put up in Luanda in 2002, and one of the city’s main streets is named after her.",
+    "source": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Position",
+    "answer": "Goalkeeper",
+    "ok": [
+     "goalie",
+     "keeper",
+     "goal keeper",
+     "goaltender",
+     "the goalkeeper",
+     "the keeper",
+     "the goalie",
+     "goalkeepers",
+     "gardien",
+     "gardien de but",
+     "portero",
+     "goalkeeping",
+     "custodian",
+     "netminder",
+     "goalee",
+     "goaly"
+    ],
+    "free": "Every team has one, and it must look different from the others.",
+    "clues": [
+     [
+      1,
+      "Until 1912",
+      "Could do its special trick anywhere in its own half"
+     ],
+     [
+      1,
+      "New rule in 1992",
+      "No more picking up passes from a teammate’s feet"
+     ],
+     [
+      2,
+      "Famous amateur",
+      "The writer Albert Camus, as a teenager in Algiers"
+     ],
+     [
+      2,
+      "Usual number",
+      "1"
+     ],
+     [
+      3,
+      "Special right",
+      "The only player who may use hands during play"
+     ]
+    ],
+    "fact": "The Brazilian Rogério Ceni did this job for São Paulo, and still scored more than 100 goals.",
+    "source": "https://en.wikipedia.org/wiki/Goalkeeper_(association_football)"
+   },
+   {
+    "kind": "Club",
+    "answer": "Ajax",
+    "ok": [
+     "afc ajax",
+     "ajax amsterdam",
+     "ajax fc",
+     "fc ajax",
+     "ajax of amsterdam",
+     "amsterdam ajax",
+     "amsterdamsche football club ajax",
+     "ajacks",
+     "ayax"
+    ],
+    "free": "Its name comes from a war that may never have happened.",
+    "clues": [
+     [
+      1,
+      "Founded",
+      "1900"
+     ],
+     [
+      1,
+      "Old badge",
+      "A face drawn with 11 lines, one for each player"
+     ],
+     [
+      2,
+      "Golden years",
+      "Champions of Europe in 1971, 1972 and 1973"
+     ],
+     [
+      2,
+      "One more time",
+      "Beat Milan in the Champions League final of 1995"
+     ],
+     [
+      3,
+      "Home",
+      "Amsterdam, in a stadium named after Johan Cruyff"
+     ]
+    ],
+    "fact": "It was named after a Greek hero of the Trojan War. One of its nicknames is the Sons of the Gods.",
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax"
+   },
+   {
+    "kind": "Player",
+    "answer": "Just Fontaine",
+    "ok": [
+     "fontaine",
+     "juste fontaine",
+     "j fontaine",
+     "just fontain",
+     "just louis fontaine",
+     "justo",
+     "just fountain",
+     "just fontane",
+     "fontain",
+     "juste fontain"
+    ],
+    "free": "He had his greatest summer in someone else’s shoes.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In Marrakesh, in 1933"
+     ],
+     [
+      1,
+      "Off the pitch",
+      "Helped to found a union for players"
+     ],
+     [
+      2,
+      "Club",
+      "Reims, beside Raymond Kopa"
+     ],
+     [
+      2,
+      "Tournament",
+      "The World Cup of 1958, for France"
+     ],
+     [
+      3,
+      "What he did there",
+      "Scored 13 goals in six matches"
+     ]
+    ],
+    "fact": "There was no trophy for the top scorer, so a Swedish newspaper gave him an air rifle. His boots had split, and a teammate lent him a pair.",
+    "source": "https://en.wikipedia.org/wiki/Just_Fontaine"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Animal",
+    "answer": "Octopus",
+    "ok": [
+     "octopuses",
+     "octopi",
+     "octopodes",
+     "an octopus",
+     "the octopus",
+     "common octopus",
+     "octopuss",
+     "octapus",
+     "ocotpus",
+     "pieuvre",
+     "poulpe",
+     "pulpo",
+     "octopus vulgaris"
+    ],
+    "free": "People like to argue about its plural.",
+    "clues": [
+     [
+      1,
+      "Blood",
+      "Blue"
+     ],
+     [
+      1,
+      "Brainpower",
+      "About as many nerve cells as a dog, most of them outside the brain"
+     ],
+     [
+      2,
+      "Hearts",
+      "Three"
+     ],
+     [
+      2,
+      "Football expert",
+      "Paul, who picked the winners at the World Cup in 2010"
+     ],
+     [
+      3,
+      "Looks",
+      "Eight arms with suckers. It squirts ink and gets away"
+     ]
+    ],
+    "fact": "The word is Greek, not Latin. So “octopuses” is fine, “octopodes” is for show-offs, and “octopi” is usually called a mistake.",
+    "source": "https://en.wikipedia.org/wiki/Octopus"
+   },
+   {
+    "kind": "Chart",
+    "answer": "Periodic table",
+    "ok": [
+     "the periodic table",
+     "periodic table of elements",
+     "periodic table of the elements",
+     "the periodic table of elements",
+     "the periodic table of the elements",
+     "table of elements",
+     "table of the elements",
+     "element table",
+     "elements table",
+     "mendeleev table",
+     "mendeleevs table",
+     "mendeleev periodic table",
+     "tableau periodique",
+     "tableau periodique des elements",
+     "periodic system",
+     "periodic chart"
+    ],
+    "free": "The empty spaces in it turned out to be the clever part.",
+    "clues": [
+     [
+      1,
+      "First great version",
+      "1869"
+     ],
+     [
+      1,
+      "Usual shape",
+      "18 columns, and seven rows so far"
+     ],
+     [
+      2,
+      "Proof that it worked",
+      "Gallium, found in 1875, much as foretold"
+     ],
+     [
+      2,
+      "Man behind it",
+      "Dmitri Mendeleev"
+     ],
+     [
+      3,
+      "What’s in it",
+      "The chemical elements, in order of their atomic number"
+     ]
+    ],
+    "fact": "The Frenchman who found gallium suspected that Mendeleev only wanted the credit. Later he admitted that the Russian was right.",
+    "source": "https://en.wikipedia.org/wiki/Periodic_table"
+   },
+   {
+    "kind": "Signal",
+    "answer": "Cosmic microwave background",
+    "ok": [
+     "cmb",
+     "cmbr",
+     "cosmic microwave background radiation",
+     "the cosmic microwave background",
+     "cosmic background radiation",
+     "cosmic background",
+     "microwave background",
+     "microwave background radiation",
+     "background radiation",
+     "cosmic microwaves",
+     "relic radiation",
+     "cosmic microwave radiation",
+     "big bang radiation",
+     "big bang afterglow",
+     "afterglow of the big bang",
+     "echo of the big bang",
+     "big bang echo",
+     "fond diffus cosmologique"
+    ],
+    "free": "Two men cleaned up after some pigeons, but it was still there.",
+    "clues": [
+     [
+      1,
+      "Found",
+      "In New Jersey in 1964, by people who weren’t looking for it"
+     ],
+     [
+      1,
+      "Temperature",
+      "Less than three degrees above absolute zero"
+     ],
+     [
+      2,
+      "Nobel Prize",
+      "For Arno Penzias and Robert Wilson, in 1978"
+     ],
+     [
+      2,
+      "Where to find it",
+      "In every direction in the sky"
+     ],
+     [
+      3,
+      "What it is",
+      "A faint glow left over from the Big Bang"
+     ]
+    ],
+    "fact": "It set off when the universe was about 380,000 years old. Before that, light couldn’t travel freely.",
+    "source": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Board game",
+    "answer": "Chess",
+    "ok": [
+     "the chess",
+     "chess game",
+     "game of chess",
+     "the game of chess",
+     "echecs",
+     "les echecs",
+     "ajedrez",
+     "schach",
+     "scacchi",
+     "chess board",
+     "ches",
+     "international chess",
+     "western chess"
+    ],
+    "free": "It’s a war in which nothing is left to luck.",
+    "clues": [
+     [
+      1,
+      "Ancestor",
+      "An Indian game from about the 7th century"
+     ],
+     [
+      1,
+      "Possible games",
+      "Roughly a 1 with 120 zeros, by a famous estimate"
+     ],
+     [
+      2,
+      "Big day for computers",
+      "In 1997, Deep Blue beat Garry Kasparov"
+     ],
+     [
+      2,
+      "Odd moves",
+      "Castling, and capturing “en passant”"
+     ],
+     [
+      3,
+      "Aim",
+      "Trap the enemy king, with knights, bishops and pawns to help you"
+     ]
+    ],
+    "fact": "The queen only became the strongest piece in the 15th century. Some people called the new version “Mad Queen Chess”.",
+    "source": "https://en.wikipedia.org/wiki/Chess"
+   },
+   {
+    "kind": "Game",
+    "answer": "Stardew Valley",
+    "ok": [
+     "stardew",
+     "star dew valley",
+     "stardew vally",
+     "startdew valley",
+     "stardew valey",
+     "stardew valley game",
+     "stardust valley",
+     "the stardew valley",
+     "star dew",
+     "stardewvalley"
+    ],
+    "free": "One person made all of it, in about five years.",
+    "clues": [
+     [
+      1,
+      "Maker’s other job",
+      "Showing people to their seats in a theatre"
+     ],
+     [
+      1,
+      "First released",
+      "In February 2016"
+     ],
+     [
+      2,
+      "The bad guys",
+      "A company called Joja"
+     ],
+     [
+      2,
+      "Inspired by",
+      "The Harvest Moon games"
+     ],
+     [
+      3,
+      "Story",
+      "You leave your office job to bring your grandfather’s old farm back to life"
+     ]
+    ],
+    "fact": "The man who created Harvest Moon said that it made him very happy: thanks to this one, his own game wouldn’t be forgotten.",
+    "source": "https://en.wikipedia.org/wiki/Stardew_Valley"
+   },
+   {
+    "kind": "Game",
+    "answer": "Elite",
+    "ok": [
+     "elite 1984",
+     "the elite",
+     "elite game",
+     "elite bbc micro",
+     "elite video game",
+     "elite the game",
+     "elite space game",
+     "original elite",
+     "elite 1",
+     "classic elite"
+    ],
+    "free": "Its publisher asked for a smaller universe.",
+    "clues": [
+     [
+      1,
+      "First machine",
+      "The BBC Micro, in 1984"
+     ],
+     [
+      1,
+      "Extra in the box",
+      "A short novel by Robert Holdstock"
+     ],
+     [
+      2,
+      "You begin with",
+      "100 credits, and a ship called a Cobra Mark III"
+     ],
+     [
+      2,
+      "Makers",
+      "David Braben and Ian Bell, who met at Cambridge"
+     ],
+     [
+      3,
+      "What you do",
+      "Trade and fight in space, until your pilot has the highest rank"
+     ]
+    ],
+    "fact": "The makers had wanted more than 281 trillion galaxies. They got eight. They threw one out because it had a planet called Arse.",
+    "source": "https://en.wikipedia.org/wiki/Elite_(video_game)"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Singer",
+    "answer": "Bob Marley",
+    "ok": [
+     "marley",
+     "bob marley and the wailers",
+     "robert nesta marley",
+     "robert marley",
+     "bob marly",
+     "bob marely",
+     "bob marley wailers",
+     "bob marlee",
+     "the wailers",
+     "nesta marley"
+    ],
+    "free": "His tour manager was an international footballer.",
+    "clues": [
+     [
+      1,
+      "Work in 1966",
+      "Driving a fork-lift truck, among other jobs, in Delaware"
+     ],
+     [
+      1,
+      "Peacemaker",
+      "At his concert in 1978, two rival politicians shook hands"
+     ],
+     [
+      2,
+      "Helpful cover version",
+      "Eric Clapton’s, of a song about a sheriff"
+     ],
+     [
+      2,
+      "Album made in London",
+      "Exodus"
+     ],
+     [
+      3,
+      "Music",
+      "Reggae, from Jamaica"
+     ]
+    ],
+    "fact": "One of his very first records was a song about a cup of coffee. It came out under the name Bobby Martell.",
+    "source": "https://en.wikipedia.org/wiki/Bob_Marley"
+   },
+   {
+    "kind": "Album",
+    "answer": "The Dark Side of the Moon",
+    "ok": [
+     "dark side of the moon",
+     "dark side",
+     "the dark side",
+     "dsotm",
+     "dark side of moon",
+     "pink floyd dark side of the moon",
+     "darkside of the moon",
+     "dark side of the moon pink floyd",
+     "the darkside of the moon"
+    ],
+    "free": "A doorman has one of the best lines on it.",
+    "clues": [
+     [
+      1,
+      "You can also hear",
+      "Clocks, coins and a cash register"
+     ],
+     [
+      1,
+      "Made at",
+      "Abbey Road, in 1972 and 1973"
+     ],
+     [
+      2,
+      "Engineer",
+      "Alan Parsons"
+     ],
+     [
+      2,
+      "Staying power",
+      "736 weeks in the American album chart by the summer of 1988"
+     ],
+     [
+      3,
+      "Cover",
+      "A prism turns white light into a rainbow, for Pink Floyd"
+     ]
+    ],
+    "fact": "Some of the money that it earned the band went into a film: Monty Python and the Holy Grail.",
+    "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+   },
+   {
+    "kind": "Composer",
+    "answer": "Hildegard of Bingen",
+    "ok": [
+     "hildegard",
+     "hildegard von bingen",
+     "saint hildegard",
+     "st hildegard",
+     "hildegard bingen",
+     "hildegarde of bingen",
+     "hildegarde de bingen",
+     "hildegard de bingen",
+     "hildegarde von bingen",
+     "hildegarde",
+     "saint hildegard of bingen",
+     "st hildegard of bingen",
+     "sibyl of the rhine",
+     "hildegard von binghen",
+     "hildegard of bingham"
+    ],
+    "free": "She invented a language, and an alphabet too.",
+    "clues": [
+     [
+      1,
+      "Place in her family",
+      "The tenth child, by tradition"
+     ],
+     [
+      1,
+      "A first about beer",
+      "She wrote that hops keep it from going off"
+     ],
+     [
+      2,
+      "Born",
+      "About 1098, in what’s now Germany"
+     ],
+     [
+      2,
+      "For the stage",
+      "Ordo Virtutum, one of the oldest morality plays, with music"
+     ],
+     [
+      3,
+      "Who she was",
+      "A medieval abbess, famous for her chants"
+     ]
+    ],
+    "fact": "More of her chants have survived than of any other composer from the whole of the Middle Ages.",
+    "source": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Film",
+    "answer": "The Lion King",
+    "ok": [
+     "lion king",
+     "le roi lion",
+     "el rey leon",
+     "the lion king 1994",
+     "lion king 1994",
+     "der konig der lowen",
+     "il re leone",
+     "lionking",
+     "the lionking",
+     "roi lion",
+     "disney lion king",
+     "disneys the lion king"
+    ],
+    "free": "Many people at the studio chose to work on another film instead.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1994"
+     ],
+     [
+      1,
+      "Often compared to",
+      "Hamlet"
+     ],
+     [
+      2,
+      "Music",
+      "Hans Zimmer, and songs by Elton John"
+     ],
+     [
+      2,
+      "Comic pair",
+      "A meerkat and a warthog"
+     ],
+     [
+      3,
+      "Story",
+      "A cub runs away after a stampede, and comes back to face his uncle"
+     ]
+    ],
+    "fact": "The other film was Pocahontas. Most of the animators thought that it would be the bigger success of the two.",
+    "source": "https://en.wikipedia.org/wiki/The_Lion_King"
+   },
+   {
+    "kind": "TV series",
+    "answer": "Columbo",
+    "ok": [
+     "colombo",
+     "colombo tv",
+     "lieutenant columbo",
+     "lt columbo",
+     "inspector columbo",
+     "detective columbo",
+     "inspecteur columbo",
+     "frank columbo",
+     "the columbo"
+    ],
+    "free": "You see who did it at the start. That’s the fun of it.",
+    "clues": [
+     [
+      1,
+      "He said no to the lead",
+      "Bing Crosby"
+     ],
+     [
+      1,
+      "First season’s opener",
+      "Directed by Steven Spielberg"
+     ],
+     [
+      2,
+      "Never seen",
+      "The hero’s wife, though he often talks about her"
+     ],
+     [
+      2,
+      "Car",
+      "A battered Peugeot 403"
+     ],
+     [
+      3,
+      "Hero",
+      "A Los Angeles detective in an old raincoat, played by Peter Falk"
+     ]
+    ],
+    "fact": "Why does he always come back with one more question? The writers had a scene that was too short, and were too lazy to retype it.",
+    "source": "https://en.wikipedia.org/wiki/Columbo"
+   },
+   {
+    "kind": "Actor",
+    "answer": "Anna May Wong",
+    "ok": [
+     "wong",
+     "anna wong",
+     "anna mae wong",
+     "ana may wong",
+     "anna may",
+     "wong liu tsong",
+     "anna-may wong",
+     "anna mei wong",
+     "anna may wang",
+     "liu tsong wong"
+    ],
+    "free": "As a girl, she spent her lunch money on the cinema.",
+    "clues": [
+     [
+      1,
+      "Family business",
+      "A laundry in Los Angeles"
+     ],
+     [
+      1,
+      "Early lead role",
+      "The Toll of the Sea, from 1922, one of the first films in colour"
+     ],
+     [
+      2,
+      "Pictured on",
+      "An American quarter, in 2022"
+     ],
+     [
+      2,
+      "Film with Dietrich",
+      "Shanghai Express"
+     ],
+     [
+      3,
+      "Known as",
+      "The first Chinese American film star in Hollywood"
+     ]
+    ],
+    "fact": "In 1951 she played a detective in a TV series that was written for her. The heroine had her own Chinese name.",
+    "source": "https://en.wikipedia.org/wiki/Anna_May_Wong"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Building",
+    "answer": "Sydney Opera House",
+    "ok": [
+     "opera house",
+     "the sydney opera house",
+     "sydney opera",
+     "the opera house",
+     "sidney opera house",
+     "sydney opera hall",
+     "opera de sydney",
+     "l opera de sydney",
+     "the opera house sydney",
+     "opera house sydney",
+     "sidney opera",
+     "opera house in sydney"
+    ],
+    "free": "Its architect never came back to see it finished.",
+    "clues": [
+     [
+      1,
+      "Here before it",
+      "A depot for trams"
+     ],
+     [
+      1,
+      "On its roof",
+      "More than a million tiles, in white and cream"
+     ],
+     [
+      2,
+      "First to sing here",
+      "Paul Robeson, in 1960, for the builders at lunch"
+     ],
+     [
+      2,
+      "Architect",
+      "Jørn Utzon, from Denmark"
+     ],
+     [
+      3,
+      "Looks like",
+      "White sails or shells, beside a famous harbour in Australia"
+     ]
+    ],
+    "fact": "It was ten years late, and cost 102 million Australian dollars. The first estimate had been seven million.",
+    "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+   },
+   {
+    "kind": "City",
+    "answer": "Kyoto",
+    "ok": [
+     "kioto",
+     "kyoto japan",
+     "kyouto",
+     "kyoto city",
+     "heian kyo",
+     "heiankyo",
+     "kyotto",
+     "kyto",
+     "city of kyoto"
+    ],
+    "free": "Its name means “capital”, from the days when it was one.",
+    "clues": [
+     [
+      1,
+      "Modelled on",
+      "Chang’an, in China"
+     ],
+     [
+      1,
+      "Full of",
+      "Temples and shrines: about 2,000 of them"
+     ],
+     [
+      2,
+      "Based here",
+      "Nintendo"
+     ],
+     [
+      2,
+      "Known for an agreement",
+      "On greenhouse gases, in 1997"
+     ],
+     [
+      3,
+      "Where",
+      "Japan. The emperors ruled from here until 1869"
+     ]
+    ],
+    "fact": "In our alphabet, if you swap the two halves of its name, you get the city that took its place: Tokyo.",
+    "source": "https://en.wikipedia.org/wiki/Kyoto"
+   },
+   {
+    "kind": "Natural place",
+    "answer": "Okavango Delta",
+    "ok": [
+     "okavango",
+     "the okavango delta",
+     "okavango river delta",
+     "okavango swamp",
+     "okavango swamps",
+     "the okavango",
+     "okawango delta",
+     "okawango",
+     "okovango delta",
+     "okovango",
+     "okavanga delta",
+     "okavango grassland",
+     "delta de l okavango",
+     "okavango inland delta",
+     "okavango wetlands"
+    ],
+    "free": "A great river comes here to vanish.",
+    "clues": [
+     [
+      1,
+      "On a list",
+      "The 1,000th World Heritage Site, in 2014"
+     ],
+     [
+      1,
+      "Where the water goes",
+      "Mostly into the air. It doesn’t reach any sea"
+     ],
+     [
+      2,
+      "Odd timing",
+      "The water is highest in the dry season"
+     ],
+     [
+      2,
+      "Its rain falls in",
+      "The highlands of Angola"
+     ],
+     [
+      3,
+      "Where",
+      "Botswana, in the Kalahari Desert"
+     ]
+    ],
+    "fact": "When the flood comes, it swells to three times its usual size. The water can take four months to spread across it.",
+    "source": "https://en.wikipedia.org/wiki/Okavango_Delta"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Novel",
+    "answer": "The Little Prince",
+    "ok": [
+     "little prince",
+     "le petit prince",
+     "petit prince",
+     "el principito",
+     "der kleine prinz",
+     "il piccolo principe",
+     "the little prince book",
+     "the small prince",
+     "o pequeno principe",
+     "the litle prince",
+     "principito",
+     "little prince saint exupery"
+    ],
+    "free": "It opens with an apology to children.",
+    "clues": [
+     [
+      1,
+      "Written in",
+      "The United States, by a Frenchman"
+     ],
+     [
+      1,
+      "First drawing in it",
+      "A snake that has eaten an elephant"
+     ],
+     [
+      2,
+      "Author’s other job",
+      "Pilot"
+     ],
+     [
+      2,
+      "Home address",
+      "Asteroid B-612"
+     ],
+     [
+      3,
+      "Who’s in it",
+      "A boy from the stars, a rose, and a fox who wants to be tamed"
+     ]
+    ],
+    "fact": "A small moon of an asteroid is named after it. The book can be read in about 600 languages and dialects.",
+    "source": "https://en.wikipedia.org/wiki/The_Little_Prince"
+   },
+   {
+    "kind": "Author",
+    "answer": "Isaac Asimov",
+    "ok": [
+     "asimov",
+     "isaac azimov",
+     "isac asimov",
+     "isaak asimov",
+     "issac asimov",
+     "azimov",
+     "asimof",
+     "isaac assimov",
+     "i asimov",
+     "dr asimov",
+     "isaac asimof"
+    ],
+    "free": "He sent people across the galaxy, but he only took a plane twice.",
+    "clues": [
+     [
+      1,
+      "Output",
+      "More than 500 books, written or edited"
+     ],
+     [
+      1,
+      "Grew up working in",
+      "His parents’ sweet shops, which sold magazines too"
+     ],
+     [
+      2,
+      "Day job",
+      "Professor of biochemistry in Boston"
+     ],
+     [
+      2,
+      "Word that he gave us",
+      "Robotics. He thought that it existed already"
+     ],
+     [
+      3,
+      "Best known for",
+      "The Foundation series, and three laws for robots"
+     ]
+    ],
+    "fact": "In the Dewey system for libraries, his books cover nine of the ten main classes. Only philosophy and psychology are missing.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Asimov"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Wide Sargasso Sea",
+    "ok": [
+     "the wide sargasso sea",
+     "sargasso sea",
+     "wide sargaso sea",
+     "wide sargasso",
+     "sargasso",
+     "wide saragasso sea",
+     "the sargasso sea",
+     "wide sargossa sea",
+     "wild sargasso sea",
+     "la prisonniere des sargasses",
+     "ancho mar de los sargazos",
+     "wide sargassum sea"
+    ],
+    "free": "It gives a voice to someone who hardly has one in an older book.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1966"
+     ],
+     [
+      1,
+      "Author’s last one before",
+      "It came out in 1939"
+     ],
+     [
+      2,
+      "Setting",
+      "A Caribbean plantation, soon after the end of slavery"
+     ],
+     [
+      2,
+      "Author",
+      "Jean Rhys, who was born in Dominica"
+     ],
+     [
+      3,
+      "Link to an older book",
+      "It’s the story of the first Mrs Rochester, before Jane Eyre"
+     ]
+    ],
+    "fact": "It made its author famous when she was in her seventies. She only said that it had come too late.",
+    "source": "https://en.wikipedia.org/wiki/Wide_Sargasso_Sea"
+   }
+  ]
+ }
+}
