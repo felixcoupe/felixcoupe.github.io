@@ -1,0 +1,1260 @@
+{
+ "date": "2027-01-03",
+ "themes": {
+  "history": [
+   {
+    "kind": "People",
+    "answer": "Vikings",
+    "ok": [
+     "viking",
+     "the vikings",
+     "a viking",
+     "norsemen",
+     "norseman",
+     "the norsemen",
+     "northmen",
+     "norse",
+     "the norse",
+     "norse people",
+     "les vikings",
+     "vikingos",
+     "wikinger",
+     "vikingar",
+     "vickings",
+     "vikins"
+    ],
+    "free": "What most of us know about their hats is wrong.",
+    "clues": [
+     [
+      1,
+      "Found in their graves",
+      "Combs, often carved from antler"
+     ],
+     [
+      1,
+      "Far from home",
+      "Some of them guarded the emperor in Constantinople"
+     ],
+     [
+      2,
+      "Famous raid",
+      "An island monastery in the north of England, in 793"
+     ],
+     [
+      2,
+      "Name in your phone",
+      "Bluetooth, after one of their kings"
+     ],
+     [
+      3,
+      "Who they were",
+      "Scandinavians in longships, who reached North America about the year 1000"
+     ]
+    ],
+    "fact": "There’s no proof that they wore helmets with horns. That costume only turned up in the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Vikings"
+   },
+   {
+    "kind": "Waterway",
+    "answer": "Suez Canal",
+    "ok": [
+     "suez",
+     "the suez canal",
+     "canal de suez",
+     "canal of suez",
+     "suez channel",
+     "suez cannal",
+     "sues canal",
+     "suez kanal",
+     "suezkanal",
+     "sueze canal",
+     "egypt canal",
+     "suez canal egypt"
+    ],
+    "free": "A giant woman with a torch was planned for its entrance. She never came.",
+    "clues": [
+     [
+      1,
+      "Opened",
+      "1869"
+     ],
+     [
+      1,
+      "What it doesn’t have",
+      "Locks. The sea runs straight through it"
+     ],
+     [
+      2,
+      "Blocked",
+      "For six days in 2021, by a ship called Ever Given"
+     ],
+     [
+      2,
+      "Man behind it",
+      "Ferdinand de Lesseps, a French diplomat"
+     ],
+     [
+      3,
+      "What it joins",
+      "The Mediterranean and the Red Sea, through Egypt"
+     ]
+    ],
+    "fact": "A war trapped 15 ships in it from 1967 to 1975. The crews held their own Olympic Games, and made their own postage stamps.",
+    "source": "https://en.wikipedia.org/wiki/Suez_Canal"
+   },
+   {
+    "kind": "Commander",
+    "answer": "Ching Shih",
+    "ok": [
+     "zheng yi sao",
+     "zheng shi",
+     "cheng i sao",
+     "cheng shih",
+     "ching shi",
+     "chin shih",
+     "ching shieh",
+     "shi yang",
+     "shih yang",
+     "shek yeung",
+     "shi xianggu",
+     "shi xiang gu",
+     "madame ching",
+     "madam ching",
+     "mrs ching",
+     "lady ching",
+     "widow ching",
+     "the widow ching",
+     "mistress ching",
+     "madame cheng",
+     "ching yi sao",
+     "cheng yi sao",
+     "zheng yisao",
+     "zhengyi sao",
+     "ching"
+    ],
+    "free": "In later life, she ran a very successful gambling house.",
+    "clues": [
+     [
+      1,
+      "Years",
+      "About 1775 to 1844"
+     ],
+     [
+      1,
+      "Promotion",
+      "She took over from her husband when he died, in 1807"
+     ],
+     [
+      2,
+      "Her six fleets",
+      "Red, black, blue, white, yellow and purple, like their flags"
+     ],
+     [
+      2,
+      "Deal in 1810",
+      "She surrendered, went free, and kept 24 ships"
+     ],
+     [
+      3,
+      "Who she was",
+      "The leader of tens of thousands of pirates in the South China Sea"
+     ]
+    ],
+    "fact": "Her pirates had about 400 ships. They mostly attacked Chinese ones, and only now and then a European one. She died at about 68, after a fairly quiet life on land.",
+    "source": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Player",
+    "answer": "David Beckham",
+    "ok": [
+     "beckham",
+     "becks",
+     "david beckam",
+     "beckam",
+     "sir david beckham",
+     "d beckham",
+     "david robert joseph beckham",
+     "david bekham",
+     "bekham",
+     "beckam david",
+     "david becks",
+     "golden balls"
+    ],
+    "free": "A film is named after him, but it isn’t about him.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In London, in 1975"
+     ],
+     [
+      1,
+      "Champion in",
+      "England, Spain, the United States and France"
+     ],
+     [
+      2,
+      "Shirt in Madrid",
+      "Number 23, because he admired Michael Jordan"
+     ],
+     [
+      2,
+      "Goal in 1996",
+      "From the halfway line, against Wimbledon"
+     ],
+     [
+      3,
+      "Best known for",
+      "Curling free kicks, for Manchester United and England"
+     ]
+    ],
+    "fact": "He ended his career in Paris, and gave all his pay there to a children’s charity: £3.4 million.",
+    "source": "https://en.wikipedia.org/wiki/David_Beckham"
+   },
+   {
+    "kind": "Stadium",
+    "answer": "Estadio Azteca",
+    "ok": [
+     "azteca",
+     "the azteca",
+     "azteca stadium",
+     "the azteca stadium",
+     "aztec stadium",
+     "aztec",
+     "el azteca",
+     "estadio banorte",
+     "banorte",
+     "banorte stadium",
+     "stade azteca",
+     "estadio asteca",
+     "asteca",
+     "coloso de santa ursula",
+     "estadio azteca mexico"
+    ],
+    "free": "Play here, and you may wonder where the air went.",
+    "clues": [
+     [
+      1,
+      "Opened",
+      "1966, with a visit from Torino"
+     ],
+     [
+      1,
+      "Height above the sea",
+      "More than 2,200 metres"
+     ],
+     [
+      2,
+      "Semi-final of 1970",
+      "Italy 4, West Germany 3. People call it the Game of the Century"
+     ],
+     [
+      2,
+      "One match in 1986",
+      "The Hand of God, and then the Goal of the Century"
+     ],
+     [
+      3,
+      "Where",
+      "Mexico City. It’s the home of Club América"
+     ]
+    ],
+    "fact": "It was the first stadium to host matches at three men’s World Cups: 1970, 1986 and 2026.",
+    "source": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+   },
+   {
+    "kind": "Club",
+    "answer": "St. Pauli",
+    "ok": [
+     "fc st pauli",
+     "fc sankt pauli",
+     "sankt pauli",
+     "saint pauli",
+     "fc saint pauli",
+     "st pauli fc",
+     "st pauli hamburg",
+     "hamburg st pauli",
+     "st pauly",
+     "st paulis",
+     "pauli",
+     "fc st pauli von 1910",
+     "saint paulis"
+    ],
+    "free": "One of the best chess players in history has played for this club.",
+    "clues": [
+     [
+      1,
+      "Founded",
+      "1910"
+     ],
+     [
+      1,
+      "Colours",
+      "Brown and white"
+     ],
+     [
+      2,
+      "Song linked to it",
+      "Hells Bells, by AC/DC"
+     ],
+     [
+      2,
+      "Its fans’ T-shirt",
+      "“World Club Champion beaters”, after a win over Bayern in 2001–02"
+     ],
+     [
+      3,
+      "Where, and which badge",
+      "Hamburg’s nightlife quarter, and a skull and crossbones"
+     ]
+    ],
+    "fact": "The story goes that a punk singer brought the first skull flag to a match, nailed to a broomstick.",
+    "source": "https://en.wikipedia.org/wiki/FC_St._Pauli"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Planet",
+    "answer": "Saturn",
+    "ok": [
+     "planet saturn",
+     "the planet saturn",
+     "saturne",
+     "saturno",
+     "saturn planet",
+     "satern",
+     "saturnus",
+     "la planete saturne"
+    ],
+    "free": "Galileo looked at it in 1610, and couldn’t work out what he saw.",
+    "clues": [
+     [
+      1,
+      "One year there",
+      "About 29 of our years"
+     ],
+     [
+      1,
+      "At its north pole",
+      "A pattern of clouds with six sides"
+     ],
+     [
+      2,
+      "Biggest moon",
+      "Titan"
+     ],
+     [
+      2,
+      "Density",
+      "Less than water, so in theory it would float"
+     ],
+     [
+      3,
+      "Looks",
+      "A giant, with bright rings of ice around it"
+     ]
+    ],
+    "fact": "Its rings reach out for tens of thousands of kilometres, but in most places they’re only some tens of metres thick.",
+    "source": "https://en.wikipedia.org/wiki/Saturn"
+   },
+   {
+    "kind": "Numbers",
+    "answer": "Fibonacci sequence",
+    "ok": [
+     "fibonacci",
+     "the fibonacci sequence",
+     "fibonacci numbers",
+     "the fibonacci numbers",
+     "fibonacci number",
+     "fibonacci series",
+     "the fibonacci series",
+     "fibonacci spiral",
+     "fibonaci",
+     "fibonnaci",
+     "fibonachi",
+     "fibonaci sequence",
+     "fibonnaci sequence",
+     "fibonacci s sequence",
+     "suite de fibonacci",
+     "la suite de fibonacci",
+     "sucesion de fibonacci",
+     "fibonacci folge",
+     "fibonacci rule"
+    ],
+    "free": "People who studied poems in India knew it long before Europe did.",
+    "clues": [
+     [
+      1,
+      "Where to find it",
+      "In pine cones, pineapples and artichokes"
+     ],
+     [
+      1,
+      "In Europe since",
+      "1202, in a book called Liber Abaci"
+     ],
+     [
+      2,
+      "First example in Europe",
+      "Rabbits that keep on having baby rabbits"
+     ],
+     [
+      2,
+      "Divide two neighbours",
+      "You get close to the golden ratio"
+     ],
+     [
+      3,
+      "How it goes",
+      "1, 1, 2, 3, 5, 8, 13. Add the last two to get the next one"
+     ]
+    ],
+    "fact": "It turns miles into kilometres, more or less. Take the next number: 5 miles are about 8 km, and 8 miles are about 13 km.",
+    "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence"
+   },
+   {
+    "kind": "Person",
+    "answer": "Mary Anning",
+    "ok": [
+     "anning",
+     "mary aning",
+     "mary annings",
+     "marie anning",
+     "mary ann anning",
+     "miss anning",
+     "mary annning",
+     "mary hanning",
+     "m anning",
+     "mary anning of lyme regis"
+    ],
+    "free": "As a baby, she lived through a lightning strike.",
+    "clues": [
+     [
+      1,
+      "Company at work",
+      "Her dog, Tray"
+     ],
+     [
+      1,
+      "Where",
+      "The cliffs of Lyme Regis, on the south coast of England"
+     ],
+     [
+      2,
+      "Closed door",
+      "The Geological Society didn’t take women"
+     ],
+     [
+      2,
+      "Clever idea",
+      "She saw that some odd stones were really ancient droppings"
+     ],
+     [
+      3,
+      "What she did",
+      "Dug up fossil sea reptiles, the first when she was about 12"
+     ]
+    ],
+    "fact": "People like to say that she’s the one who sells seashells in the tongue-twister. There’s no good proof of it.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Anning"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Character",
+    "answer": "Donkey Kong",
+    "ok": [
+     "dk",
+     "donkeykong",
+     "donky kong",
+     "donkey kong country",
+     "dunkey kong",
+     "donkey congo",
+     "donkey cong",
+     "the donkey kong",
+     "donkey kong arcade",
+     "donkey king"
+    ],
+    "free": "He started out as the bad guy, and got better.",
+    "clues": [
+     [
+      1,
+      "First seen",
+      "In an arcade, in 1981"
+     ],
+     [
+      1,
+      "Stand-in for",
+      "Bluto. The makers couldn’t get the rights to Popeye"
+     ],
+     [
+      2,
+      "Wears",
+      "A red tie with his initials on it"
+     ],
+     [
+      2,
+      "First opponent",
+      "A carpenter, who was later called Mario"
+     ],
+     [
+      3,
+      "Who he is",
+      "A big gorilla who throws barrels and guards his bananas"
+     ]
+    ],
+    "fact": "A film studio said that he was a copy of King Kong, and lost in court. Nintendo thanked its lawyer, John Kirby, with a sailing boat.",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Civilization",
+    "ok": [
+     "civ",
+     "civilisation",
+     "sid meiers civilization",
+     "sid meiers civilisation",
+     "sid meier civilization",
+     "civilization 1",
+     "civilization i",
+     "civ 1",
+     "civ i",
+     "civilization game",
+     "civilizations",
+     "civilisations",
+     "civilization ii",
+     "civilization 2",
+     "civ 2",
+     "civilization iii",
+     "civilization 3",
+     "civ 3",
+     "civilization iv",
+     "civilization 4",
+     "civ 4",
+     "civilization v",
+     "civilization 5",
+     "civ 5",
+     "civilization vi",
+     "civilization 6",
+     "civ 6",
+     "civilization vii",
+     "civilization 7",
+     "civ 7",
+     "civilazation",
+     "civilzation"
+    ],
+    "free": "Its most famous bug was probably never there.",
+    "clues": [
+     [
+      1,
+      "First released",
+      "1991"
+     ],
+     [
+      1,
+      "You begin with",
+      "One or two groups of settlers"
+     ],
+     [
+      2,
+      "Designers",
+      "Sid Meier and Bruce Shelley"
+     ],
+     [
+      2,
+      "One way to win",
+      "Send a spaceship to Alpha Centauri before the others do"
+     ],
+     [
+      3,
+      "What you do",
+      "Lead a people from 4000 BC to the space age, turn by turn"
+     ]
+    ],
+    "fact": "The legend says that a bug made Gandhi love nuclear weapons. The game’s creator says that it couldn’t have happened.",
+    "source": "https://en.wikipedia.org/wiki/Civilization_(video_game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Papers, Please",
+    "ok": [
+     "papers please",
+     "paper please",
+     "papers pls",
+     "papers please game",
+     "your papers please",
+     "paper s please",
+     "the papers please",
+     "papers please lucas pope",
+     "papers plz",
+     "papiers s il vous plait"
+    ],
+    "free": "The job is dull, the boss is strict, and your family needs to eat.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "2013"
+     ],
+     [
+      1,
+      "Set in",
+      "1982"
+     ],
+     [
+      2,
+      "Made by",
+      "Lucas Pope, who later made Return of the Obra Dinn"
+     ],
+     [
+      2,
+      "Country",
+      "Arstotzka, which doesn’t exist"
+     ],
+     [
+      3,
+      "What you do",
+      "Check passports at a border, and let people in or turn them away"
+     ]
+    ],
+    "fact": "It has 20 different endings. Thousands of the names in it were sent in by the public.",
+    "source": "https://en.wikipedia.org/wiki/Papers,_Please"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Ballet",
+    "answer": "Swan Lake",
+    "ok": [
+     "the swan lake",
+     "swanlake",
+     "swan lake ballet",
+     "le lac des cygnes",
+     "lac des cygnes",
+     "el lago de los cisnes",
+     "lago de los cisnes",
+     "il lago dei cigni",
+     "lago dei cigni",
+     "schwanensee",
+     "lebedinoye ozero",
+     "lebedinoe ozero",
+     "tchaikovsky swan lake",
+     "lake of swans",
+     "the lake of the swans",
+     "swans lake",
+     "zwanenmeer"
+    ],
+    "free": "Its first critics found it too noisy and too complicated.",
+    "clues": [
+     [
+      1,
+      "First night",
+      "At the Bolshoi in Moscow, in 1877"
+     ],
+     [
+      1,
+      "Famous moment",
+      "32 fast turns in a row, on one leg"
+     ],
+     [
+      2,
+      "Usually one dancer",
+      "Odette and Odile"
+     ],
+     [
+      2,
+      "Composer",
+      "Tchaikovsky"
+     ],
+     [
+      3,
+      "Story",
+      "A prince loves a princess whom a sorcerer has turned into a bird"
+     ]
+    ],
+    "fact": "How does it end? That depends on where you see it. In some versions the lovers drown, and in others they win.",
+    "source": "https://en.wikipedia.org/wiki/Swan_Lake"
+   },
+   {
+    "kind": "Song",
+    "answer": "Rapper’s Delight",
+    "ok": [
+     "rappers delight",
+     "rapper delight",
+     "the rappers delight",
+     "rappers delite",
+     "rappers delights",
+     "rapers delight",
+     "sugarhill gang rappers delight",
+     "rappers delight sugarhill gang",
+     "sugar hill gang rappers delight",
+     "rappers deligth",
+     "rapper s delight"
+    ],
+    "free": "They got it right in a single take.",
+    "clues": [
+     [
+      1,
+      "Year",
+      "1979"
+     ],
+     [
+      1,
+      "Longest version",
+      "14 minutes and 37 seconds"
+     ],
+     [
+      2,
+      "Borrows from",
+      "Good Times, by Chic"
+     ],
+     [
+      2,
+      "Group",
+      "The Sugarhill Gang"
+     ],
+     [
+      3,
+      "Why it matters",
+      "It was the first hip-hop hit in the American top 40"
+     ]
+    ],
+    "fact": "The chorus of The Ketchup Song, a hit all over the world in 2002, is a bit of it turned into Spanish nonsense.",
+    "source": "https://en.wikipedia.org/wiki/Rapper%27s_Delight"
+   },
+   {
+    "kind": "Singer",
+    "answer": "Umm Kulthum",
+    "ok": [
+     "kulthum",
+     "umm kulthoum",
+     "um kulthum",
+     "um kulthoum",
+     "om kulthum",
+     "om kulthoum",
+     "oum kalthoum",
+     "oum kalthoum singer",
+     "oum kalsoum",
+     "oum kalsoum singer",
+     "oum khalthoum",
+     "om kalthoum",
+     "om kalthoum singer",
+     "umm kalthoum",
+     "umm kalthum",
+     "um kalthoum",
+     "um kalthum",
+     "om kalsoum",
+     "om kalsoum singer",
+     "umm kolthoum",
+     "om kolthoum",
+     "oum kolthoum",
+     "um kolthoum",
+     "umm kulsum",
+     "umm kulsoom",
+     "um kulsum",
+     "omm kolsoum",
+     "om kolsoum",
+     "kalthoum",
+     "kulthoum",
+     "kalsoum",
+     "star of the east",
+     "kawkab al sharq"
+    ],
+    "free": "Her father dressed her as a boy, so that she could sing in public.",
+    "clues": [
+     [
+      1,
+      "Concert night",
+      "The first Thursday of the month, for decades"
+     ],
+     [
+      1,
+      "Slow and long",
+      "Two or three songs could fill three or four hours"
+     ],
+     [
+      2,
+      "Trademark",
+      "Dark glasses and a scarf"
+     ],
+     [
+      2,
+      "Nickname",
+      "Egypt’s Fourth Pyramid"
+     ],
+     [
+      3,
+      "Reputation",
+      "Often called the greatest Arab singer of the 20th century"
+     ]
+    ],
+    "fact": "About four million people filled the streets of Cairo for her funeral in 1975. That was more than for President Nasser.",
+    "source": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Character",
+    "answer": "Mr. Bean",
+    "ok": [
+     "bean",
+     "mister bean",
+     "mr been",
+     "mrbean",
+     "monsieur bean",
+     "mr beans",
+     "mister been",
+     "mr bean the character",
+     "mr bean tv",
+     "mr beane",
+     "misterbean"
+    ],
+    "free": "He hardly says a word, and still everything goes wrong.",
+    "clues": [
+     [
+      1,
+      "First TV episode",
+      "1 January 1990"
+     ],
+     [
+      1,
+      "Early test",
+      "A comedy festival in Montreal, on the French bill"
+     ],
+     [
+      2,
+      "Best friend",
+      "A small brown teddy"
+     ],
+     [
+      2,
+      "Odd way to drive",
+      "In an armchair, tied to the roof of his Mini"
+     ],
+     [
+      3,
+      "Played by",
+      "Rowan Atkinson, in a brown tweed jacket"
+     ]
+    ],
+    "fact": "His name came late. One of the other ideas was Mr. Cauliflower.",
+    "source": "https://en.wikipedia.org/wiki/Mr._Bean"
+   },
+   {
+    "kind": "Film",
+    "answer": "The Good, the Bad and the Ugly",
+    "ok": [
+     "good the bad and the ugly",
+     "the good the bad the ugly",
+     "the good bad and the ugly",
+     "the good bad and ugly",
+     "good bad and ugly",
+     "good bad ugly",
+     "good bad and the ugly",
+     "the good the bad and ugly",
+     "the good and the bad and the ugly",
+     "the good the ugly and the bad",
+     "the good the ugly the bad",
+     "the bad the good and the ugly",
+     "il buono il brutto il cattivo",
+     "le bon la brute et le truand",
+     "le bon la brute le truand",
+     "el bueno el malo y el feo",
+     "el bueno el feo y el malo",
+     "zwei glorreiche halunken",
+     "gbu"
+    ],
+    "free": "An army blew up a bridge for it, and then had to build it again.",
+    "clues": [
+     [
+      1,
+      "Year",
+      "1966"
+     ],
+     [
+      1,
+      "Mostly filmed in",
+      "Spain, but the story is set in America"
+     ],
+     [
+      2,
+      "Director and composer",
+      "Sergio Leone and Ennio Morricone"
+     ],
+     [
+      2,
+      "What they’re after",
+      "Gold, hidden in a grave"
+     ],
+     [
+      3,
+      "The three men",
+      "Clint Eastwood, Lee Van Cleef and Eli Wallach, in a Western"
+     ]
+    ],
+    "fact": "The bridge went up too early, because an Italian signal sounded like the Spanish word for “start”. No camera was running.",
+    "source": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+   },
+   {
+    "kind": "Film",
+    "answer": "Nosferatu",
+    "ok": [
+     "nosferatu 1922",
+     "nosferatu a symphony of horror",
+     "nosferatu symphony of horror",
+     "nosferatu eine symphonie des grauens",
+     "nosferatu the vampire",
+     "nosferatu the vampyre",
+     "nosfaratu",
+     "nosferato",
+     "nosveratu",
+     "nosferatou",
+     "nosforatu",
+     "the nosferatu",
+     "nosferatu le vampire"
+    ],
+    "free": "A court ordered that every copy of it be destroyed.",
+    "clues": [
+     [
+      1,
+      "Year",
+      "1922"
+     ],
+     [
+      1,
+      "Made in",
+      "Germany, without sound"
+     ],
+     [
+      2,
+      "Director",
+      "F. W. Murnau"
+     ],
+     [
+      2,
+      "Who went to court",
+      "The widow of Bram Stoker"
+     ],
+     [
+      3,
+      "Villain",
+      "Count Orlok, a vampire whose shadow creeps up the stairs"
+     ]
+    ],
+    "fact": "It was the first film in which sunlight kills a vampire. In older novels, such as Dracula, it only bothers them.",
+    "source": "https://en.wikipedia.org/wiki/Nosferatu"
+   }
+  ],
+  "places": [
+   {
+    "kind": "State",
+    "answer": "Alaska",
+    "ok": [
+     "state of alaska",
+     "the state of alaska",
+     "alaska usa",
+     "alaska state",
+     "alaska us",
+     "alasca",
+     "allaska",
+     "alaksa",
+     "alyaska",
+     "alaska united states"
+    ],
+    "free": "It was a bargain, but plenty of people laughed at the deal.",
+    "clues": [
+     [
+      1,
+      "Price",
+      "About two cents an acre"
+     ],
+     [
+      1,
+      "Flag",
+      "Eight gold stars, from a competition for schoolchildren"
+     ],
+     [
+      2,
+      "Seller",
+      "Russia, in 1867"
+     ],
+     [
+      2,
+      "First in three ways",
+      "No part of its country is further north, west or, on paper, east"
+     ],
+     [
+      3,
+      "What it is",
+      "The 49th American state, up beside Canada"
+     ]
+    ],
+    "fact": "It has more coastline than all the other American states put together. Some of its islands lie so far west that they count as east.",
+    "source": "https://en.wikipedia.org/wiki/Alaska"
+   },
+   {
+    "kind": "Temple",
+    "answer": "Angkor Wat",
+    "ok": [
+     "angkor",
+     "angkor vat",
+     "ankor wat",
+     "ankor vat",
+     "ankor",
+     "angkor watt",
+     "anchor wat",
+     "angor wat",
+     "ang kor wat",
+     "ankhor wat",
+     "angkor what",
+     "angkor wat temple",
+     "temple of angkor wat",
+     "temples of angkor",
+     "anker wat"
+    ],
+    "free": "It changed its religion, but not its address.",
+    "clues": [
+     [
+      1,
+      "Built in",
+      "The 12th century"
+     ],
+     [
+      1,
+      "Faces",
+      "West, unlike most of its neighbours"
+     ],
+     [
+      2,
+      "Around it",
+      "A moat, 190 metres wide"
+     ],
+     [
+      2,
+      "Built under",
+      "King Suryavarman II, as a home for the god Vishnu"
+     ],
+     [
+      3,
+      "Where",
+      "Cambodia. You can see it on the country’s flag"
+     ]
+    ],
+    "fact": "It’s the largest religious monument in the world, and it’s made of five to ten million blocks of sandstone.",
+    "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+   },
+   {
+    "kind": "Natural place",
+    "answer": "Salar de Uyuni",
+    "ok": [
+     "uyuni",
+     "salar uyuni",
+     "salar of uyuni",
+     "uyuni salar",
+     "uyuni salt flat",
+     "uyuni salt flats",
+     "uyuni salt lake",
+     "uyuni salt desert",
+     "salt flat of uyuni",
+     "salt flats of uyuni",
+     "the uyuni salt flats",
+     "bolivian salt flats",
+     "bolivia salt flats",
+     "salt flats of bolivia",
+     "salt flats in bolivia",
+     "salar de tunupa",
+     "salar de uyuny",
+     "salar de ayuni",
+     "salar de uni",
+     "desert de sel d uyuni",
+     "salar d uyuni"
+    ],
+    "free": "Satellites look at it to check how well they measure.",
+    "clues": [
+     [
+      1,
+      "Height above the sea",
+      "More than 3,600 metres"
+     ],
+     [
+      1,
+      "After rain",
+      "It turns into a giant mirror"
+     ],
+     [
+      2,
+      "Riches",
+      "A big part of the lithium that we know of"
+     ],
+     [
+      2,
+      "Hotels nearby",
+      "Some have walls, roofs and furniture made of salt"
+     ],
+     [
+      3,
+      "What it is",
+      "The largest salt flat in the world, high up in Bolivia"
+     ]
+    ],
+    "fact": "It covers more than 10,000 square kilometres, but its height hardly changes: by less than a metre from one side to the other.",
+    "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Author",
+    "answer": "J. R. R. Tolkien",
+    "ok": [
+     "tolkien",
+     "jrr tolkien",
+     "jr tolkien",
+     "j r tolkien",
+     "john ronald reuel tolkien",
+     "john tolkien",
+     "tolkein",
+     "jrr tolkein",
+     "j r r tolkein",
+     "tolkin",
+     "jrr tolkin",
+     "tolkine",
+     "tolkien jrr",
+     "ronald tolkien",
+     "professor tolkien",
+     "j r r tolkin"
+    ],
+    "free": "He wrote to his children every year, and signed with someone else’s name.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In Bloemfontein, in what’s now South Africa"
+     ],
+     [
+      1,
+      "First job after the war",
+      "Dictionary work, on words that begin with W"
+     ],
+     [
+      2,
+      "Day job",
+      "Professor of Old English at Oxford"
+     ],
+     [
+      2,
+      "Hobby",
+      "Making up languages, such as Quenya"
+     ],
+     [
+      3,
+      "Books",
+      "The Hobbit and The Lord of the Rings"
+     ]
+    ],
+    "fact": "He was marking exam papers when he came to a blank page. On it, he wrote what became the first line of The Hobbit.",
+    "source": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+   },
+   {
+    "kind": "Myth",
+    "answer": "Medusa",
+    "ok": [
+     "the medusa",
+     "gorgon medusa",
+     "medusa the gorgon",
+     "medusa gorgon",
+     "gorgon",
+     "the gorgon",
+     "a gorgon",
+     "gorgo",
+     "gorgone",
+     "meduse",
+     "la meduse",
+     "la gorgone",
+     "medousa",
+     "meduza",
+     "madusa",
+     "medussa",
+     "head of medusa"
+    ],
+    "free": "Looking at her was a mistake that you made only once.",
+    "clues": [
+     [
+      1,
+      "Family",
+      "Two sisters who couldn’t die. She could"
+     ],
+     [
+      1,
+      "Where you can see her",
+      "On the flag of Sicily"
+     ],
+     [
+      2,
+      "Born from her",
+      "Pegasus, the horse with wings"
+     ],
+     [
+      2,
+      "Killed by",
+      "Perseus, who only looked at her in his shiny shield"
+     ],
+     [
+      3,
+      "Looks",
+      "Snakes for hair, and a face that turned people to stone"
+     ]
+    ],
+    "fact": "Her head still worked after her death. Perseus used it as a weapon, and then he gave it to Athena, who put it on her shield.",
+    "source": "https://en.wikipedia.org/wiki/Medusa"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Pedro Páramo",
+    "ok": [
+     "paramo",
+     "pedro parama",
+     "pedro parramo",
+     "pedro paramos",
+     "pedro paramo rulfo",
+     "rulfo pedro paramo",
+     "don pedro paramo",
+     "pedro peramo",
+     "pedro param",
+     "pedro el paramo"
+    ],
+    "free": "At first, you often can’t tell which of its people are alive.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1955"
+     ],
+     [
+      1,
+      "Slow start",
+      "It sold 2,000 copies in its first four years"
+     ],
+     [
+      2,
+      "Town",
+      "Comala, where a son comes to look for his father"
+     ],
+     [
+      2,
+      "Big fan",
+      "Gabriel García Márquez, who said that he could recite all of it"
+     ],
+     [
+      3,
+      "Author",
+      "Juan Rulfo, from Mexico, who filled a whole town with ghosts"
+     ]
+    ],
+    "fact": "García Márquez was stuck as a novelist until he read it. He said that it opened the way to One Hundred Years of Solitude.",
+    "source": "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo"
+   }
+  ]
+ }
+}
