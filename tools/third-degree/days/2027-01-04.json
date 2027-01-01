@@ -1,0 +1,1206 @@
+{
+ "date": "2027-01-04",
+ "themes": {
+  "history": [
+   {
+    "kind": "Monument",
+    "answer": "Stonehenge",
+    "ok": [
+     "stone henge",
+     "the stonehenge",
+     "stonehedge",
+     "stonehendge",
+     "stonhenge",
+     "stonehenge england",
+     "stone hendge",
+     "stonehenges",
+     "stonehenge stones",
+     "stone hedge"
+    ],
+    "free": "A man went to an auction in 1915, and came home with this.",
+    "clues": [
+     [
+      1,
+      "Price that day",
+      "£6,600. Three years later, he gave it to the nation"
+     ],
+     [
+      1,
+      "Scientist on a visit",
+      "Charles Darwin, who wanted to know how fast things sink into the soil"
+     ],
+     [
+      2,
+      "Old legend",
+      "The wizard Merlin helped to bring it over from Ireland"
+     ],
+     [
+      2,
+      "Lined up with",
+      "Sunrise at midsummer and sunset at midwinter"
+     ],
+     [
+      3,
+      "What it is",
+      "A prehistoric circle of giant blocks on Salisbury Plain, in England"
+     ]
+    ],
+    "fact": "One of its blocks, the Altar Stone, seems to come from the far north-east of Scotland, about 700 kilometres away.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   {
+    "kind": "Invention",
+    "answer": "Braille",
+    "ok": [
+     "braille alphabet",
+     "braille writing",
+     "the braille alphabet",
+     "braille system",
+     "the braille system",
+     "braille code",
+     "braille script",
+     "brail",
+     "braille",
+     "breille",
+     "louis braille",
+     "alphabet braille",
+     "le braille",
+     "writing for the blind",
+     "blind alphabet",
+     "blind writing",
+     "alphabet for the blind"
+    ],
+    "free": "Its inventor was 15 years old. You can use it with the lights off.",
+    "clues": [
+     [
+      1,
+      "From",
+      "Paris, in 1824"
+     ],
+     [
+      1,
+      "What it isn’t",
+      "A language, although it works for more than 130 of them"
+     ],
+     [
+      2,
+      "It grew out of",
+      "Night writing, an earlier idea by Charles Barbier"
+     ],
+     [
+      2,
+      "Building block",
+      "A little cell with room for six dots"
+     ],
+     [
+      3,
+      "How you read it",
+      "With your fingertips"
+     ]
+    ],
+    "fact": "Louis Braille, born on 4 January 1809, was also an organist in Paris. His old school only adopted his system two years after he died.",
+    "source": "https://en.wikipedia.org/wiki/Braille"
+   },
+   {
+    "kind": "Event",
+    "answer": "Emu War",
+    "ok": [
+     "the emu war",
+     "great emu war",
+     "the great emu war",
+     "emu wars",
+     "the emu wars",
+     "australian emu war",
+     "war on emus",
+     "war against emus",
+     "war against the emus",
+     "war on the emus",
+     "emus war",
+     "guerre des emeus",
+     "guerre de l emeu",
+     "la guerre des emeus",
+     "emeu war"
+    ],
+    "free": "One side had two machine guns and 10,000 bullets. The other side won.",
+    "clues": [
+     [
+      1,
+      "When",
+      "Late in 1932"
+     ],
+     [
+      1,
+      "Who asked for it",
+      "Farmers, many of them old soldiers, who feared for their wheat"
+     ],
+     [
+      2,
+      "Clever idea",
+      "A gun on a truck. It was too slow, and too bumpy for anyone to shoot"
+     ],
+     [
+      2,
+      "Man in charge",
+      "Major Meredith, of the Royal Australian Artillery"
+     ],
+     [
+      3,
+      "The enemy",
+      "About 20,000 tall birds that run fast and can’t fly"
+     ]
+    ],
+    "fact": "The soldiers were also told to bring back 100 skins, so that the feathers could decorate the hats of the light horsemen.",
+    "source": "https://en.wikipedia.org/wiki/Emu_War"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Part of a match",
+    "answer": "Penalty shoot-out",
+    "ok": [
+     "penalty shootout",
+     "penalty shoot out",
+     "penalties",
+     "penalty kicks",
+     "shootout",
+     "shoot-out",
+     "shoot out",
+     "penalty shootouts",
+     "the penalty shootout",
+     "penalty shooting",
+     "penalty kick shootout",
+     "kicks from the penalty mark",
+     "pens",
+     "pk shootout",
+     "tirs au but",
+     "seance de tirs au but",
+     "elfmeterschiessen",
+     "spot kicks",
+     "penales",
+     "tanda de penales"
+    ],
+    "free": "Before this existed, pure luck could send a team home.",
+    "clues": [
+     [
+      1,
+      "In the laws since",
+      "1970"
+     ],
+     [
+      1,
+      "First step",
+      "Two tosses of a coin"
+     ],
+     [
+      2,
+      "First big final",
+      "Euro 1976, won by Czechoslovakia"
+     ],
+     [
+      2,
+      "First man to take part",
+      "George Best in 1970, for Manchester United against Hull City"
+     ],
+     [
+      3,
+      "How it goes",
+      "Still level after extra time? Five each, from 11 metres"
+     ]
+    ],
+    "fact": "In that first one, in 1970, Hull’s goalkeeper saved a shot by Denis Law. Then he took one himself, hit the bar, and Hull were out.",
+    "source": "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+   },
+   {
+    "kind": "Player",
+    "answer": "Sócrates",
+    "ok": [
+     "socrates",
+     "dr socrates",
+     "doctor socrates",
+     "doutor socrates",
+     "socrates brasileiro",
+     "socrate",
+     "socratis",
+     "socrates brazil",
+     "socartes",
+     "socrates brasileiro sampaio de souza vieira de oliveira"
+    ],
+    "free": "At 50, he came on for a small club in the north of England, a long way from home.",
+    "clues": [
+     [
+      1,
+      "Height",
+      "1.92 metres"
+     ],
+     [
+      1,
+      "Born",
+      "In Belém, in 1954, the eldest of six brothers"
+     ],
+     [
+      2,
+      "Trademark",
+      "A pass with the back of his heel, without looking"
+     ],
+     [
+      2,
+      "Captain",
+      "Of Brazil, at the World Cup of 1982"
+     ],
+     [
+      3,
+      "Name",
+      "The same as a philosopher from ancient Greece"
+     ]
+    ],
+    "fact": "He was a qualified doctor. At Corinthians, he helped to set up a system in which the players voted on everything, even on when to have lunch.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%B3crates"
+   },
+   {
+    "kind": "Club",
+    "answer": "TP Mazembe",
+    "ok": [
+     "mazembe",
+     "tout puissant mazembe",
+     "tpm",
+     "tp mazembe englebert",
+     "mazembe englebert",
+     "englebert",
+     "tp mazembé",
+     "tp mazembi",
+     "mazembe lubumbashi",
+     "tp mazembe lubumbashi",
+     "mazenbe",
+     "mazambe",
+     "tout puissant englebert"
+    ],
+    "free": "Monks started it, for the boys at their school.",
+    "clues": [
+     [
+      1,
+      "Founded",
+      "1939"
+     ],
+     [
+      1,
+      "Nickname",
+      "The Ravens"
+     ],
+     [
+      2,
+      "World stage",
+      "They played Inter in the final of the Club World Cup of 2010"
+     ],
+     [
+      2,
+      "Two letters in its name",
+      "They’re short for almighty, in French"
+     ],
+     [
+      3,
+      "Where",
+      "Lubumbashi, in the Democratic Republic of the Congo"
+     ]
+    ],
+    "fact": "They were the first African club in that final. Their goalkeeper, Robert Kidiaba, celebrated goals by bouncing around on his bottom.",
+    "source": "https://en.wikipedia.org/wiki/TP_Mazembe"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Animal",
+    "answer": "Blue whale",
+    "ok": [
+     "blue whales",
+     "the blue whale",
+     "a blue whale",
+     "balaenoptera musculus",
+     "baleine bleue",
+     "la baleine bleue",
+     "ballena azul",
+     "blauwal",
+     "blue wale",
+     "bleu whale",
+     "rorqual bleu"
+    ],
+    "free": "Its heart alone can weigh more than two grown men.",
+    "clues": [
+     [
+      1,
+      "Old nickname",
+      "Sulphur bottom, because of a yellow tinge on the belly"
+     ],
+     [
+      1,
+      "Heartbeat",
+      "Sometimes only twice a minute"
+     ],
+     [
+      2,
+      "Food",
+      "Krill, and very little else"
+     ],
+     [
+      2,
+      "Breath",
+      "A spray that can shoot 9 to 12 metres up"
+     ],
+     [
+      3,
+      "Record",
+      "The largest animal known ever to have lived"
+     ]
+    ],
+    "fact": "A newborn is already six to seven metres long, and weighs two to three tonnes.",
+    "source": "https://en.wikipedia.org/wiki/Blue_whale"
+   },
+   {
+    "kind": "Shape",
+    "answer": "Möbius strip",
+    "ok": [
+     "mobius strip",
+     "moebius strip",
+     "mobius band",
+     "moebius band",
+     "mobius loop",
+     "moebius loop",
+     "the mobius strip",
+     "mobius",
+     "moebius",
+     "mobius ring",
+     "mobious strip",
+     "mobeus strip",
+     "mobius stripe",
+     "ruban de mobius",
+     "bande de mobius",
+     "anneau de mobius",
+     "mobiusband",
+     "cinta de mobius"
+    ],
+    "free": "An ant could walk over all of it, and never cross an edge.",
+    "clues": [
+     [
+      1,
+      "You need",
+      "Paper, scissors and a bit of glue"
+     ],
+     [
+      1,
+      "Described in 1858",
+      "By two Germans, each on his own"
+     ],
+     [
+      2,
+      "In a factory",
+      "Belts in this form wear out half as fast"
+     ],
+     [
+      2,
+      "Cut along the middle",
+      "You get one long loop, and not two"
+     ],
+     [
+      3,
+      "What it is",
+      "A loop with a half twist in it, so that it has only one side"
+     ]
+    ],
+    "fact": "You can see it in Roman mosaics from the third century, about 1,600 years before mathematicians described it.",
+    "source": "https://en.wikipedia.org/wiki/M%C3%B6bius_strip"
+   },
+   {
+    "kind": "Scientist",
+    "answer": "Ibn al-Haytham",
+    "ok": [
+     "alhazen",
+     "al-haytham",
+     "al haytham",
+     "haytham",
+     "ibn al haitham",
+     "ibn al haytham",
+     "ibn al-haitham",
+     "ibn haytham",
+     "ibn haitham",
+     "al haitham",
+     "alhaitham",
+     "alhaytham",
+     "alhacen",
+     "hasan ibn al-haytham",
+     "al hasan ibn al haytham",
+     "ibn al haythem",
+     "ibn al hytham",
+     "alhazan"
+    ],
+    "free": "The story goes that he promised to tame a great river, saw it, and thought better of it.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "About the year 965"
+     ],
+     [
+      1,
+      "On the Moon",
+      "A crater has the Latin form of his name"
+     ],
+     [
+      2,
+      "From and to",
+      "Born in Basra, and at work in Cairo"
+     ],
+     [
+      2,
+      "In a dark room",
+      "He gave the first clear description of the camera obscura"
+     ],
+     [
+      3,
+      "Great work",
+      "The Book of Optics: we see because light comes into our eyes"
+     ]
+    ],
+    "fact": "The river was the Nile. He planned to work at the very place where the Aswan Dam stands today. Iraq has put him on a banknote.",
+    "source": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Puzzle",
+    "answer": "Rubik’s Cube",
+    "ok": [
+     "rubiks cube",
+     "rubik cube",
+     "rubix cube",
+     "rubics cube",
+     "rubicks cube",
+     "the rubiks cube",
+     "rubik",
+     "rubiks",
+     "rubix",
+     "magic cube",
+     "the magic cube",
+     "cube",
+     "the cube",
+     "rubiks kube",
+     "rubik s cube",
+     "rubiks cubes",
+     "le rubiks cube",
+     "cubo de rubik",
+     "zauberwurfel"
+    ],
+    "free": "Its inventor needed about a month to beat it.",
+    "clues": [
+     [
+      1,
+      "Invented",
+      "1974, in Budapest"
+     ],
+     [
+      1,
+      "Inventor’s day job",
+      "He taught design and architecture"
+     ],
+     [
+      2,
+      "It was nearly called",
+      "The Gordian Knot, or Inca Gold"
+     ],
+     [
+      2,
+      "You never need more than",
+      "20 moves, if you know the right ones"
+     ],
+     [
+      3,
+      "What you do",
+      "Twist it until each of the six sides has one colour"
+     ]
+    ],
+    "fact": "It has about 43 quintillion positions. With one for each of them, you could cover the whole Earth 275 times.",
+    "source": "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+   },
+   {
+    "kind": "Game",
+    "answer": "Final Fantasy VII",
+    "ok": [
+     "final fantasy 7",
+     "ff7",
+     "ffvii",
+     "ff 7",
+     "ff vii",
+     "final fantasy seven",
+     "finalfantasy7",
+     "final fantasy vii 1997",
+     "final fantasy 7 original",
+     "final fantasie 7"
+    ],
+    "free": "It outgrew the console that it was first meant for.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "1997"
+     ],
+     [
+      1,
+      "Early idea",
+      "Set it in New York, in 1999"
+     ],
+     [
+      2,
+      "You meet",
+      "A flower seller, in the slums of a city called Midgar"
+     ],
+     [
+      2,
+      "Hero and villain",
+      "Cloud, with a giant sword, and Sephiroth, with a long one"
+     ],
+     [
+      3,
+      "What it is",
+      "Part seven of a Japanese role-playing series, and the first in 3D"
+     ]
+    ],
+    "fact": "Its best-known tune, One-Winged Angel, began as two weeks of loose scraps, which the composer Nobuo Uematsu then put together.",
+    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+   },
+   {
+    "kind": "Designer",
+    "answer": "Roberta Williams",
+    "ok": [
+     "williams",
+     "roberta lynn williams",
+     "roberta wiliams",
+     "roberta william",
+     "robert williams",
+     "r williams",
+     "roberta heuer",
+     "roberta willams",
+     "robertta williams"
+    ],
+    "free": "She got hooked on a game made only of words, and decided to make one with pictures.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "Los Angeles, in 1953"
+     ],
+     [
+      1,
+      "Ideas for her first game",
+      "Partly came from a novel by Agatha Christie"
+     ],
+     [
+      2,
+      "Return to games",
+      "A new version of Colossal Cave, in 2023"
+     ],
+     [
+      2,
+      "Company",
+      "Sierra On-Line, which she started with her husband, Ken"
+     ],
+     [
+      3,
+      "Best-known series",
+      "King’s Quest"
+     ]
+    ],
+    "fact": "Her first game was Mystery House, from 1980. It’s often called the first adventure game with pictures, and she drew them herself.",
+    "source": "https://en.wikipedia.org/wiki/Roberta_Williams"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Composer",
+    "answer": "Wolfgang Amadeus Mozart",
+    "ok": [
+     "mozart",
+     "wolfgang mozart",
+     "w a mozart",
+     "wa mozart",
+     "amadeus mozart",
+     "amadeus",
+     "wolfgang amadeus",
+     "mozzart",
+     "motzart",
+     "mozard",
+     "wolfgang amadé mozart",
+     "mozart wolfgang amadeus"
+    ],
+    "free": "His father said that he heard a piece in Rome, and then wrote it down from memory.",
+    "clues": [
+     [
+      1,
+      "First symphony",
+      "At the age of eight"
+     ],
+     [
+      1,
+      "Liked",
+      "Billiards, practical jokes and his canary"
+     ],
+     [
+      2,
+      "Sister",
+      "Nannerl, who toured Europe with him as a child"
+     ],
+     [
+      2,
+      "Left unfinished",
+      "A Requiem, when he died at 35"
+     ],
+     [
+      3,
+      "Operas",
+      "The Magic Flute, Don Giovanni and The Marriage of Figaro"
+     ]
+    ],
+    "fact": "He was christened Joannes Chrysostomus Wolfgangus Theophilus. As an adult, he usually called himself Wolfgang Amadè.",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+   },
+   {
+    "kind": "Singer",
+    "answer": "Nina Simone",
+    "ok": [
+     "simone",
+     "eunice waymon",
+     "eunice kathleen waymon",
+     "nina simon",
+     "nina simonne",
+     "nina simmone",
+     "nina simeone",
+     "nena simone",
+     "miss simone",
+     "dr nina simone"
+    ],
+    "free": "She changed her name, because her mother wouldn’t have liked what she played at night.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "North Carolina, in 1933"
+     ],
+     [
+      1,
+      "First dream",
+      "To be a classical pianist"
+     ],
+     [
+      2,
+      "Half of her stage name",
+      "Came from a French film star"
+     ],
+     [
+      2,
+      "Late hit",
+      "My Baby Just Cares for Me, after a perfume advert in 1987"
+     ],
+     [
+      3,
+      "Who she was",
+      "The High Priestess of Soul, who sang Feeling Good"
+     ]
+    ],
+    "fact": "She said that at 12 she wouldn’t start her first recital until her parents, moved to make way for white people, were back in front.",
+    "source": "https://en.wikipedia.org/wiki/Nina_Simone"
+   },
+   {
+    "kind": "Instrument",
+    "answer": "Kora",
+    "ok": [
+     "cora",
+     "the kora",
+     "koura",
+     "korah",
+     "west african harp",
+     "african harp",
+     "harp lute",
+     "kora harp",
+     "la kora",
+     "mandinka harp"
+    ],
+    "free": "Fishing line now does the job that antelope skin once did.",
+    "clues": [
+     [
+      1,
+      "In a national anthem",
+      "Senegal’s tells everyone to play theirs"
+     ],
+     [
+      1,
+      "Strings",
+      "Usually 21"
+     ],
+     [
+      2,
+      "Body",
+      "Half a calabash, covered with cow skin"
+     ],
+     [
+      2,
+      "Looks and sounds like",
+      "A mix of a harp and a lute"
+     ],
+     [
+      3,
+      "Great player",
+      "Toumani Diabaté, from Mali"
+     ]
+    ],
+    "fact": "Its players traditionally come from families of historians and storytellers. Sona Jobarteh was the first woman from one of them to make it her career.",
+    "source": "https://en.wikipedia.org/wiki/Kora_(instrument)"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Film",
+    "answer": "E.T. the Extra-Terrestrial",
+    "ok": [
+     "et",
+     "e.t.",
+     "e t",
+     "et the extraterrestrial",
+     "et the extra terrestrial",
+     "the extra terrestrial",
+     "extra terrestrial",
+     "extraterrestrial",
+     "et extraterrestrial",
+     "et l extra terrestre",
+     "e t l extraterrestre",
+     "et lextra terrestre",
+     "et phone home",
+     "et the movie",
+     "et el extraterrestre"
+    ],
+    "free": "One sweet maker said no to it. Another one said yes, and sold a lot more sweets.",
+    "clues": [
+     [
+      1,
+      "Secret title",
+      "A Boy’s Life"
+     ],
+     [
+      1,
+      "Year",
+      "1982"
+     ],
+     [
+      2,
+      "Great escape",
+      "By bicycle, through the air"
+     ],
+     [
+      2,
+      "Director",
+      "Steven Spielberg"
+     ],
+     [
+      3,
+      "Story",
+      "A boy called Elliott helps a lost visitor from space to get home"
+     ]
+    ],
+    "fact": "The face of its star was partly based on three famous old men: Albert Einstein, Ernest Hemingway and the poet Carl Sandburg.",
+    "source": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+   },
+   {
+    "kind": "Character",
+    "answer": "Godzilla",
+    "ok": [
+     "gojira",
+     "godzila",
+     "godzillah",
+     "gozilla",
+     "godzilla king of the monsters",
+     "king of the monsters",
+     "the godzilla",
+     "gozira",
+     "godjira",
+     "godzillas",
+     "shin godzilla"
+    ],
+    "free": "Part of Tokyo made him its tourism ambassador, although he had often flattened it.",
+    "clues": [
+     [
+      1,
+      "First seen",
+      "1954"
+     ],
+     [
+      1,
+      "Voice",
+      "A leather glove, pulled across the strings of a double bass"
+     ],
+     [
+      2,
+      "Original name",
+      "Said to be a mix of the words for gorilla and whale"
+     ],
+     [
+      2,
+      "How he first moved",
+      "A man walked around in a suit of more than 100 kilos"
+     ],
+     [
+      3,
+      "Who he is",
+      "A giant Japanese monster with atomic breath"
+     ]
+    ],
+    "fact": "He got a star on the Hollywood Walk of Fame in 2004, for his 50th birthday.",
+    "source": "https://en.wikipedia.org/wiki/Godzilla"
+   },
+   {
+    "kind": "Director",
+    "answer": "Alice Guy-Blaché",
+    "ok": [
+     "alice guy",
+     "guy blache",
+     "alice guy blache",
+     "alice blache",
+     "blache",
+     "alice ida antoinette guy",
+     "alice guy blanche",
+     "alice guy-blanché",
+     "alice guy blachet",
+     "madame blache",
+     "guy-blaché",
+     "alice gui"
+    ],
+    "free": "She began as a secretary, and ended up with a studio of her own.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "Near Paris, in 1873"
+     ],
+     [
+      1,
+      "Sign in her studio",
+      "Be Natural"
+     ],
+     [
+      2,
+      "Boss",
+      "Léon Gaumont"
+     ],
+     [
+      2,
+      "Her company",
+      "Solax, which built a studio in Fort Lee, New Jersey"
+     ],
+     [
+      3,
+      "First film",
+      "The Fairy of the Cabbages, in 1896. No woman had made one before"
+     ]
+    ],
+    "fact": "She directed more than 1,000 films, some of them with sound, long before the talkies. Only about 150 survive.",
+    "source": "https://en.wikipedia.org/wiki/Alice_Guy-Blach%C3%A9"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Building",
+    "answer": "Burj Khalifa",
+    "ok": [
+     "burj",
+     "the burj khalifa",
+     "burj dubai",
+     "burj kalifa",
+     "burj califa",
+     "burj khalifah",
+     "bourj khalifa",
+     "khalifa tower",
+     "burj al khalifa",
+     "the burj",
+     "dubai tower",
+     "burj kalifah",
+     "burg khalifa",
+     "khalifa"
+    ],
+    "free": "At the top, the Sun sets later than at the front door.",
+    "clues": [
+     [
+      1,
+      "Opened",
+      "2010"
+     ],
+     [
+      1,
+      "Shape from above",
+      "The letter Y"
+     ],
+     [
+      2,
+      "Took a record from",
+      "Taipei 101"
+     ],
+     [
+      2,
+      "Surprise on opening day",
+      "It suddenly had a new name"
+     ],
+     [
+      3,
+      "Where",
+      "Dubai. It’s more than 800 metres tall"
+     ]
+    ],
+    "fact": "It has 24,348 windows. It takes 36 workers three to four months to clean the outside.",
+    "source": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+   },
+   {
+    "kind": "City",
+    "answer": "Reykjavík",
+    "ok": [
+     "reykjavik",
+     "reykjavic",
+     "reykavik",
+     "rejkjavik",
+     "reikjavik",
+     "rekjavik",
+     "reykjavik iceland",
+     "reyjkavik",
+     "reykjawik",
+     "rykjavik",
+     "reykyavik",
+     "raykjavik"
+    ],
+    "free": "Its name is about smoke, but there was no fire.",
+    "clues": [
+     [
+      1,
+      "Heating",
+      "Hot water from under the ground, for every building"
+     ],
+     [
+      1,
+      "Legend",
+      "The first settler threw his pillars in the sea, to see where they’d land"
+     ],
+     [
+      2,
+      "Summit in 1986",
+      "Reagan and Gorbachev"
+     ],
+     [
+      2,
+      "Big match in 1972",
+      "Fischer against Spassky, for the world title in chess"
+     ],
+     [
+      3,
+      "What it is",
+      "The capital of Iceland"
+     ]
+    ],
+    "fact": "The “smoke” was steam from hot springs. No other capital of a sovereign state lies further north.",
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk"
+   },
+   {
+    "kind": "Island",
+    "answer": "Socotra",
+    "ok": [
+     "soqotra",
+     "socotra island",
+     "the island of socotra",
+     "suqutra",
+     "sokotra",
+     "soccotra",
+     "socotora",
+     "isle of socotra",
+     "island of socotra",
+     "socotra archipelago",
+     "socotra yemen",
+     "sokotora",
+     "saqatri"
+    ],
+    "free": "People say that it looks like a piece of another planet.",
+    "clues": [
+     [
+      1,
+      "Length",
+      "About 130 kilometres"
+     ],
+     [
+      1,
+      "Its plants",
+      "More than a third of them grow nowhere else"
+     ],
+     [
+      2,
+      "Odd resident",
+      "A cucumber tree, with a fat, swollen trunk"
+     ],
+     [
+      2,
+      "Where",
+      "In the Indian Ocean, more than 200 km east of the Horn of Africa"
+     ],
+     [
+      3,
+      "Famous for",
+      "The dragon’s blood tree. The island belongs to Yemen"
+     ]
+    ],
+    "fact": "In one of its caves, sailors left nearly 250 texts and drawings, some of them about 2,000 years old.",
+    "source": "https://en.wikipedia.org/wiki/Socotra"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Character",
+    "answer": "Winnie-the-Pooh",
+    "ok": [
+     "winnie the pooh",
+     "pooh",
+     "pooh bear",
+     "winnie",
+     "winnie pooh",
+     "the pooh",
+     "edward bear",
+     "winny the pooh",
+     "winnie the poo",
+     "winnie the pooh bear",
+     "winnie l ourson",
+     "winnie lourson",
+     "pu der bar",
+     "winnie puuh",
+     "puh",
+     "winnie de poeh"
+    ],
+    "free": "Half of his name came from a zoo, and the other half from a swan.",
+    "clues": [
+     [
+      1,
+      "First story",
+      "In a London newspaper, on Christmas Eve 1925"
+     ],
+     [
+      1,
+      "In Latin",
+      "He got onto the New York Times bestseller list, in 1960"
+     ],
+     [
+      2,
+      "Game that he invented",
+      "Drop sticks off a bridge, and see which one comes out first"
+     ],
+     [
+      2,
+      "Weakness",
+      "Hunny, as he spells it"
+     ],
+     [
+      3,
+      "Friends",
+      "Christopher Robin, Piglet and Eeyore"
+     ]
+    ],
+    "fact": "The bear in the drawings isn’t Christopher Robin’s. E. H. Shepard drew his own son’s teddy, who was called Growler.",
+    "source": "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
+   },
+   {
+    "kind": "Novel",
+    "answer": "Anne of Green Gables",
+    "ok": [
+     "anne of the green gables",
+     "ann of green gables",
+     "anne of green gable",
+     "green gables",
+     "anne green gables",
+     "anne shirley",
+     "anne et la maison aux pignons verts",
+     "la maison aux pignons verts",
+     "anne la maison aux pignons verts",
+     "anne with an e",
+     "anne of greengables",
+     "ana de las tejas verdes",
+     "anne of green gabels",
+     "anne auf green gables"
+    ],
+    "free": "They had asked for a boy. They got somebody else, and she never stopped talking.",
+    "clues": [
+     [
+      1,
+      "Published",
+      "1908"
+     ],
+     [
+      1,
+      "On the author’s wall",
+      "A photo of Evelyn Nesbit. She gave the heroine her face"
+     ],
+     [
+      2,
+      "Tea goes wrong",
+      "The raspberry cordial turns out to be wine"
+     ],
+     [
+      2,
+      "Don’t call her",
+      "Carrots. She broke a slate over a boy’s head for it"
+     ],
+     [
+      3,
+      "Where",
+      "A farm on Prince Edward Island, in Canada"
+     ]
+    ],
+    "fact": "In Japan, it’s called Red-haired Anne. It has been part of the school curriculum there since 1952.",
+    "source": "https://en.wikipedia.org/wiki/Anne_of_Green_Gables"
+   },
+   {
+    "kind": "Poet",
+    "answer": "Matsuo Bashō",
+    "ok": [
+     "basho",
+     "matsuo basho",
+     "bashou",
+     "basho matsuo",
+     "matsuo bashou",
+     "matsuo munefusa",
+     "matsuo kinsaku",
+     "matsuo",
+     "bacho",
+     "bashō",
+     "mr basho",
+     "matsuo bacho"
+    ],
+    "free": "He took his name from a banana tree.",
+    "clues": [
+     [
+      1,
+      "Lived",
+      "From 1644 to 1694"
+     ],
+     [
+      1,
+      "Home",
+      "A hut, built for him by his pupils"
+     ],
+     [
+      2,
+      "Long journey",
+      "About 2,400 kilometres through the north of Japan, in 150 days"
+     ],
+     [
+      2,
+      "Famous splash",
+      "A frog, jumping into an old pond"
+     ],
+     [
+      3,
+      "What he’s known for",
+      "Haiku. He’s often called the greatest master of them"
+     ]
+    ],
+    "fact": "He thought that he did his best work in company, in long poems that several poets made together, verse by verse.",
+    "source": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D"
+   }
+  ]
+ }
+}
