@@ -1,0 +1,1195 @@
+{
+ "date": "2027-01-05",
+ "themes": {
+  "history": [
+   {
+    "kind": "Ruler",
+    "answer": "Queen Victoria",
+    "ok": [
+     "victoria",
+     "alexandrina victoria",
+     "queen victoria of england",
+     "queen victoria of the united kingdom",
+     "victoria of the united kingdom",
+     "victoria i",
+     "victoria regina",
+     "empress victoria",
+     "la reine victoria",
+     "reine victoria",
+     "viktoria",
+     "queen vic"
+    ],
+    "free": "On average, she wrote 2,500 words a day, and it wasn’t even her job.",
+    "clues": [
+     [
+      1,
+      "Childhood friend",
+      "Dash, a King Charles spaniel"
+     ],
+     [
+      1,
+      "Languages",
+      "French, German, Italian, Latin and, late in life, some Urdu"
+     ],
+     [
+      2,
+      "Proposal of marriage",
+      "In October 1839. She asked him"
+     ],
+     [
+      2,
+      "Family nickname",
+      "The grandmother of Europe"
+     ],
+     [
+      3,
+      "Reign",
+      "From 1837 to 1901, over Britain and its empire"
+     ]
+    ],
+    "fact": "Her first name was really Alexandrina, after her godfather, the Tsar of Russia. Her diary filled 122 volumes.",
+    "source": "https://en.wikipedia.org/wiki/Queen_Victoria"
+   },
+   {
+    "kind": "Route",
+    "answer": "Silk Road",
+    "ok": [
+     "the silk road",
+     "silk roads",
+     "the silk roads",
+     "silk route",
+     "silk routes",
+     "the silk route",
+     "silkroad",
+     "silk way",
+     "the great silk road",
+     "route de la soie",
+     "la route de la soie",
+     "silk trade route",
+     "silk trail"
+    ],
+    "free": "Hardly anyone ever went from one end of it to the other.",
+    "clues": [
+     [
+      1,
+      "Length",
+      "More than 6,400 kilometres"
+     ],
+     [
+      1,
+      "Busy from",
+      "The 2nd century BC to the 15th century"
+     ],
+     [
+      2,
+      "Made its name famous",
+      "A German traveller, Ferdinand von Richthofen, in 1877"
+     ],
+     [
+      2,
+      "An early explorer",
+      "Zhang Qian, sent out by the emperor of China"
+     ],
+     [
+      3,
+      "Who used it",
+      "Caravans, with goods and ideas, between China and the West"
+     ]
+    ],
+    "fact": "In the 6th century, the emperor Justinian sent monks to China as spies. They came back to Constantinople with stolen silkworm eggs.",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road"
+   },
+   {
+    "kind": "Event",
+    "answer": "Defenestration of Prague",
+    "ok": [
+     "defenestration",
+     "the defenestration of prague",
+     "prague defenestration",
+     "defenestrations of prague",
+     "defenestrations",
+     "second defenestration of prague",
+     "third defenestration of prague",
+     "defenestration in prague",
+     "prague window",
+     "window of prague",
+     "prager fenstersturz",
+     "fenstersturz",
+     "defenestration de prague",
+     "defenstration",
+     "defenstration of prague",
+     "defenestration of 1618"
+    ],
+    "free": "Three men left the building the quick way. They lived, but the peace didn’t.",
+    "clues": [
+     [
+      1,
+      "When",
+      "23 May 1618"
+     ],
+     [
+      1,
+      "How far down",
+      "About 21 metres"
+     ],
+     [
+      2,
+      "What saved them",
+      "Angels, said one side. A heap of dung, said the other"
+     ],
+     [
+      2,
+      "What it helped to start",
+      "The Thirty Years’ War"
+     ],
+     [
+      3,
+      "What happened",
+      "In Bohemia, angry Protestants threw two governors and a secretary out of a window"
+     ]
+    ],
+    "fact": "The secretary, Philip Fabricius, was made a nobleman afterwards. His new title was Baron von Hohenfall, which means Baron of Highfall.",
+    "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+   }
+  ],
+  "football": [
+   {
+    "kind": "Club",
+    "answer": "Liverpool",
+    "ok": [
+     "liverpool fc",
+     "liverpool football club",
+     "lfc",
+     "the reds",
+     "fc liverpool",
+     "liverpol",
+     "liverpoool",
+     "liverpool f c"
+    ],
+    "free": "It exists because of a row about the rent.",
+    "clues": [
+     [
+      1,
+      "Founded",
+      "1892"
+     ],
+     [
+      1,
+      "First colours",
+      "Blue and white"
+     ],
+     [
+      2,
+      "Loudest corner",
+      "The Kop, which got its name from a hill in South Africa"
+     ],
+     [
+      2,
+      "Manager in the 1960s",
+      "Bill Shankly, who dressed the team in one colour, from top to toe"
+     ],
+     [
+      3,
+      "Song",
+      "You’ll Never Walk Alone, before matches at Anfield"
+     ]
+    ],
+    "fact": "The tenants who left were Everton. The landlord wanted to call his new team Everton too, but the Football Association wouldn’t have it.",
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+   },
+   {
+    "kind": "Player",
+    "answer": "Eusébio",
+    "ok": [
+     "eusebio",
+     "eusebio da silva ferreira",
+     "eusébio da silva ferreira",
+     "eusebio ferreira",
+     "da silva ferreira",
+     "black panther",
+     "the black panther",
+     "black pearl",
+     "the black pearl",
+     "o rei",
+     "pantera negra",
+     "ruth malosso",
+     "eusebius",
+     "euzebio",
+     "eusebeo",
+     "eusabio"
+    ],
+    "free": "He learned the game with balls made of socks and newspaper.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In 1942, in the city that is now called Maputo"
+     ],
+     [
+      1,
+      "First team",
+      "The Brazilians. He and his friends named it after their heroes"
+     ],
+     [
+      2,
+      "World Cup of 1966",
+      "Nine goals, and then tears after the semi-final"
+     ],
+     [
+      2,
+      "One famous afternoon",
+      "North Korea led 3–0. He scored the next four"
+     ],
+     [
+      3,
+      "Club and country",
+      "Benfica and Portugal"
+     ]
+    ],
+    "fact": "Benfica were so afraid that Sporting would steal him that they gave him a code name: Ruth Malosso.",
+    "source": "https://en.wikipedia.org/wiki/Eus%C3%A9bio"
+   },
+   {
+    "kind": "Object",
+    "answer": "Jules Rimet Trophy",
+    "ok": [
+     "jules rimet",
+     "the jules rimet trophy",
+     "rimet trophy",
+     "jules rimet cup",
+     "rimet cup",
+     "jules rimet world cup",
+     "world cup trophy",
+     "the world cup trophy",
+     "fifa world cup trophy",
+     "world cup",
+     "the world cup",
+     "the fifa world cup trophy",
+     "old world cup trophy",
+     "original world cup trophy",
+     "first world cup trophy",
+     "coupe jules rimet",
+     "trophee jules rimet",
+     "jules rimmet trophy",
+     "jules rimet trophee",
+     "coupe du monde"
+    ],
+    "free": "It spent part of a war in a shoebox, under somebody’s bed.",
+    "clues": [
+     [
+      1,
+      "Made of",
+      "Gold-plated silver, on a base of lapis lazuli"
+     ],
+     [
+      1,
+      "It shows",
+      "Nike, the Greek goddess of victory"
+     ],
+     [
+      2,
+      "Lost and found",
+      "Stolen in London in 1966, and found under a hedge by a dog called Pickles"
+     ],
+     [
+      2,
+      "Given away in 1970",
+      "To Brazil, for good, after their third title"
+     ],
+     [
+      3,
+      "Who it’s called after",
+      "The Frenchman who was president of FIFA from 1921 to 1954"
+     ]
+    ],
+    "fact": "It was stolen again in Rio in 1983, and nobody has ever found it. The case had bulletproof glass in front, but only wood at the back.",
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy"
+   }
+  ],
+  "science": [
+   {
+    "kind": "Force of nature",
+    "answer": "Lightning",
+    "ok": [
+     "lightning bolt",
+     "bolt of lightning",
+     "lightning strike",
+     "a lightning bolt",
+     "lightnings",
+     "lightening",
+     "lightning flash",
+     "flash of lightning",
+     "thunder and lightning",
+     "thunderbolt",
+     "lighting",
+     "ligthning",
+     "lightning storm",
+     "thunder bolt",
+     "bolt",
+     "foudre",
+     "la foudre",
+     "eclair"
+    ],
+    "free": "It makes the air five times hotter than the surface of the Sun, and then it’s gone.",
+    "clues": [
+     [
+      1,
+      "How often",
+      "About 44 times a second, somewhere on Earth"
+     ],
+     [
+      1,
+      "On a beach",
+      "It can leave tubes of glass in the sand"
+     ],
+     [
+      2,
+      "A regular victim",
+      "The Empire State Building, about 23 times a year"
+     ],
+     [
+      2,
+      "At Benjamin Franklin’s",
+      "Bells in his house warned him when it might be coming"
+     ],
+     [
+      3,
+      "In the right order",
+      "You see it first. The rumble comes later"
+     ]
+    ],
+    "fact": "Nowhere gets more of it than Lake Maracaibo in Venezuela, where it turns up on about 297 days a year.",
+    "source": "https://en.wikipedia.org/wiki/Lightning"
+   },
+   {
+    "kind": "Spacecraft",
+    "answer": "Voyager 1",
+    "ok": [
+     "voyager",
+     "voyager one",
+     "voyager i",
+     "voyager-1",
+     "voyager1",
+     "the voyager",
+     "voyager probe",
+     "voyager 1 probe",
+     "voyager space probe",
+     "voyageur 1",
+     "voyager spacecraft",
+     "nasa voyager"
+    ],
+    "free": "It left home with just one record in its luggage, and it’s never coming back.",
+    "clues": [
+     [
+      1,
+      "Left home",
+      "In 1977, sixteen days after its twin"
+     ],
+     [
+      1,
+      "Memory",
+      "About 68 kilobytes"
+     ],
+     [
+      2,
+      "Called at",
+      "Jupiter and Saturn"
+     ],
+     [
+      2,
+      "Last photos",
+      "A family portrait of the Solar System, on Valentine’s Day 1990"
+     ],
+     [
+      3,
+      "First",
+      "Human-made object to reach interstellar space, in 2012"
+     ]
+    ],
+    "fact": "One of its last photos is the Pale Blue Dot: Earth from 6 billion kilometres away, smaller than a single pixel.",
+    "source": "https://en.wikipedia.org/wiki/Voyager_1"
+   },
+   {
+    "kind": "Paradox",
+    "answer": "Hilbert’s Hotel",
+    "ok": [
+     "hilberts hotel",
+     "hilbert hotel",
+     "grand hotel",
+     "the grand hotel",
+     "hilberts grand hotel",
+     "hilberts paradox",
+     "hilberts paradox of the grand hotel",
+     "paradox of the grand hotel",
+     "infinite hotel",
+     "infinite hotel paradox",
+     "the infinite hotel",
+     "infinity hotel",
+     "hotel infinity",
+     "grand hotel paradox",
+     "hilbert paradox",
+     "hilberts infinite hotel",
+     "hilbert",
+     "hotel de hilbert",
+     "hotel hilbert",
+     "hotel paradox",
+     "david hilberts hotel"
+    ],
+    "free": "Sorry, we’re completely full. But do come in, there’s plenty of room.",
+    "clues": [
+     [
+      1,
+      "First told",
+      "In a lecture, in the 1920s"
+     ],
+     [
+      1,
+      "Made popular by",
+      "The physicist George Gamow, in a book of 1947"
+     ],
+     [
+      2,
+      "If one person arrives",
+      "Everybody else moves up by one"
+     ],
+     [
+      2,
+      "An endless coach arrives",
+      "Double all the numbers, and the odd ones come free"
+     ],
+     [
+      3,
+      "What it is",
+      "A German mathematician’s inn, with infinitely many rooms"
+     ]
+    ],
+    "fact": "Even an endless line of endless coaches is no problem. One way to fit everybody in uses the powers of prime numbers.",
+    "source": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel"
+   }
+  ],
+  "games": [
+   {
+    "kind": "Board game",
+    "answer": "Scrabble",
+    "ok": [
+     "scrable",
+     "scrabbel",
+     "the scrabble",
+     "scrabble board game",
+     "scrabble game",
+     "scrabbles",
+     "criss crosswords",
+     "criss cross words",
+     "scrabbble",
+     "skrabble"
+    ],
+    "free": "It began with an architect who read his newspapers very, very closely.",
+    "clues": [
+     [
+      1,
+      "Once made in",
+      "An old schoolhouse in Connecticut"
+     ],
+     [
+      1,
+      "In the box",
+      "100 tiles, and two of them are blank"
+     ],
+     [
+      2,
+      "Most valuable",
+      "Q and Z, at ten points each"
+     ],
+     [
+      2,
+      "The name means",
+      "To scratch frantically"
+     ],
+     [
+      3,
+      "What you do",
+      "Spell words on a board, and hope for a triple score"
+     ]
+    ],
+    "fact": "In 2015, Nigel Richards from New Zealand became champion in French. He didn’t speak it. He had studied the dictionary for nine weeks.",
+    "source": "https://en.wikipedia.org/wiki/Scrabble"
+   },
+   {
+    "kind": "Game",
+    "answer": "Lemmings",
+    "ok": [
+     "lemming",
+     "the lemmings",
+     "lemmings game",
+     "lemings",
+     "lemmins",
+     "lemmings 1",
+     "lemmings 1991",
+     "leming",
+     "lemmmings"
+    ],
+    "free": "Do nothing, and they’ll all walk happily over the edge.",
+    "clues": [
+     [
+      1,
+      "Released",
+      "On 14 February 1991, for the Amiga"
+     ],
+     [
+      1,
+      "It grew out of",
+      "A tiny animation, 8 pixels wide and 8 pixels high"
+     ],
+     [
+      2,
+      "How hard is it?",
+      "Fun, Tricky, Taxing or Mayhem"
+     ],
+     [
+      2,
+      "Jobs to give out",
+      "Climber, floater, blocker, builder"
+     ],
+     [
+      3,
+      "What you do",
+      "Lead a crowd of little creatures with green hair safely to the exit"
+     ]
+    ],
+    "fact": "Its makers started out above a former fish and chip shop. Later, they created Grand Theft Auto.",
+    "source": "https://en.wikipedia.org/wiki/Lemmings_(video_game)"
+   },
+   {
+    "kind": "Game",
+    "answer": "Ōkami",
+    "ok": [
+     "okami",
+     "okami hd",
+     "ookami",
+     "ohkami",
+     "okamy",
+     "okammi",
+     "oukami",
+     "okami game",
+     "okami wii"
+    ],
+    "free": "It was meant to look real. The console couldn’t cope, so the makers reached for ink.",
+    "clues": [
+     [
+      1,
+      "First released",
+      "2006, in Japan"
+     ],
+     [
+      1,
+      "Model",
+      "The Legend of Zelda, a favourite of its director"
+     ],
+     [
+      2,
+      "Travel companion",
+      "Issun, a boastful artist who is about an inch tall"
+     ],
+     [
+      2,
+      "Your best tool",
+      "A heavenly brush. Paint something, and a miracle happens"
+     ],
+     [
+      3,
+      "Your part",
+      "Amaterasu, goddess of the Sun, in the shape of a white wolf"
+     ]
+    ],
+    "fact": "Its name is a pun. Say it in Japanese, and it can mean “wolf” or “great god”.",
+    "source": "https://en.wikipedia.org/wiki/%C5%8Ckami"
+   }
+  ],
+  "music": [
+   {
+    "kind": "Song",
+    "answer": "Happy Birthday to You",
+    "ok": [
+     "happy birthday",
+     "happy birthday song",
+     "the happy birthday song",
+     "the birthday song",
+     "birthday song",
+     "happy bday",
+     "happy birthday 2 you",
+     "joyeux anniversaire",
+     "bon anniversaire",
+     "cumpleanos feliz",
+     "happy birthday to u",
+     "happy birth day"
+    ],
+    "free": "You’ve sung it many times, and somebody was probably out of tune.",
+    "clues": [
+     [
+      1,
+      "Usually credited to",
+      "Patty and Mildred Hill, two sisters from Kentucky"
+     ],
+     [
+      1,
+      "In court",
+      "In 2015, a judge threw out a company’s claim to own the words"
+     ],
+     [
+      2,
+      "It started as",
+      "A morning greeting for small children"
+     ],
+     [
+      2,
+      "Solo on Mars",
+      "The rover Curiosity played it to itself, in 2013"
+     ],
+     [
+      3,
+      "When you hear it",
+      "Somebody is about to blow out the candles on a cake"
+     ]
+    ],
+    "fact": "After the case, the music company agreed to pay back 14 million dollars in fees.",
+    "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+   },
+   {
+    "kind": "Work",
+    "answer": "Boléro",
+    "ok": [
+     "bolero",
+     "ravels bolero",
+     "ravel bolero",
+     "bolero by ravel",
+     "bolero de ravel",
+     "bolero ravel",
+     "the bolero",
+     "balero",
+     "bollero",
+     "bolerro"
+    ],
+    "free": "One part does exactly the same thing 169 times. People love it.",
+    "clues": [
+     [
+      1,
+      "First night",
+      "At the Paris Opéra, in November 1928"
+     ],
+     [
+      1,
+      "Ordered by",
+      "The dancer Ida Rubinstein"
+     ],
+     [
+      2,
+      "The first plan",
+      "To arrange piano pieces by Albéniz, but somebody else had the rights"
+     ],
+     [
+      2,
+      "Volume",
+      "It starts very softly, and gets louder all the way to the end"
+     ],
+     [
+      3,
+      "Who and what",
+      "Maurice Ravel’s best-known piece, with a snare drum that never gives up"
+     ]
+    ],
+    "fact": "The story goes that a woman at the first night shouted that Ravel was mad. He is said to have answered that she had understood the piece.",
+    "source": "https://en.wikipedia.org/wiki/Bol%C3%A9ro"
+   },
+   {
+    "kind": "Musician",
+    "answer": "Fela Kuti",
+    "ok": [
+     "fela",
+     "kuti",
+     "fela anikulapo kuti",
+     "fela ransome kuti",
+     "anikulapo kuti",
+     "olufela kuti",
+     "fela anikulapo",
+     "fela kutti",
+     "fella kuti",
+     "olufela olusegun oludotun ransome kuti",
+     "ransome kuti",
+     "fela cuti",
+     "fela couti"
+    ],
+    "free": "Once he had recorded a song, he refused to play it on stage again.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In Abeokuta, in 1938"
+     ],
+     [
+      1,
+      "Length of his songs",
+      "Often 20 or 30 minutes"
+     ],
+     [
+      2,
+      "His nightclub",
+      "The Afrika Shrine"
+     ],
+     [
+      2,
+      "Drummer",
+      "Tony Allen, for more than ten years"
+     ],
+     [
+      3,
+      "Style",
+      "Afrobeat, which he made famous from Nigeria"
+     ]
+    ],
+    "fact": "He studied music in London, with the trumpet as his main instrument. The writer Wole Soyinka, who won the Nobel Prize, is his cousin.",
+    "source": "https://en.wikipedia.org/wiki/Fela_Kuti"
+   }
+  ],
+  "screen": [
+   {
+    "kind": "Character",
+    "answer": "Mickey Mouse",
+    "ok": [
+     "mickey",
+     "micky mouse",
+     "micky",
+     "mickey the mouse",
+     "mikey mouse",
+     "mickie mouse",
+     "topolino",
+     "micky maus",
+     "mickey mouse disney",
+     "miki mouse",
+     "mickey maus"
+    ],
+    "free": "His maker wanted to call him Mortimer. His maker’s wife had a better idea.",
+    "clues": [
+     [
+      1,
+      "He replaced",
+      "A lucky rabbit called Oswald"
+     ],
+     [
+      1,
+      "First words",
+      "“Hot dogs!”, in 1929"
+     ],
+     [
+      2,
+      "Voice",
+      "For many years, his own maker"
+     ],
+     [
+      2,
+      "Breakthrough",
+      "A cartoon about a steamboat, in 1928"
+     ],
+     [
+      3,
+      "Look",
+      "Round ears, red shorts and white gloves"
+     ]
+    ],
+    "fact": "In 1978, for his 50th birthday, he became the first cartoon character with a star on the Hollywood Walk of Fame.",
+    "source": "https://en.wikipedia.org/wiki/Mickey_Mouse"
+   },
+   {
+    "kind": "Film",
+    "answer": "The Matrix",
+    "ok": [
+     "matrix",
+     "matrix 1",
+     "the matrix 1",
+     "the matrix 1999",
+     "matrix 1999",
+     "matriks",
+     "the matrics",
+     "la matrice",
+     "matrix film",
+     "the matrix film"
+    ],
+    "free": "Its most famous letters and signs came from recipes for sushi, says the man who designed them.",
+    "clues": [
+     [
+      1,
+      "Shot in",
+      "Sydney, although it hides that well"
+     ],
+     [
+      1,
+      "Year",
+      "1999"
+     ],
+     [
+      2,
+      "He said no",
+      "Will Smith, who made Wild Wild West instead"
+     ],
+     [
+      2,
+      "Homework for the actors",
+      "A book by the French philosopher Jean Baudrillard"
+     ],
+     [
+      3,
+      "The big choice",
+      "A red pill, or a blue one. Keanu Reeves takes the red one"
+     ]
+    ],
+    "fact": "Will Smith later said that he hadn’t been mature enough as an actor for the part of Neo.",
+    "source": "https://en.wikipedia.org/wiki/The_Matrix"
+   },
+   {
+    "kind": "Film",
+    "answer": "In the Mood for Love",
+    "ok": [
+     "in the mood for love 2000",
+     "mood for love",
+     "the mood for love",
+     "in the mood of love",
+     "in a mood for love",
+     "in mood for love",
+     "fa yeung nin wa",
+     "fa yeung nin wah",
+     "hua yang nian hua",
+     "huayang nianhua",
+     "in the mood to love",
+     "im in the mood for love",
+     "les silences du desir"
+    ],
+    "free": "Two neighbours slowly work out why they’re alone so often.",
+    "clues": [
+     [
+      1,
+      "Set in",
+      "Hong Kong, in 1962"
+     ],
+     [
+      1,
+      "It was nearly called",
+      "Secrets"
+     ],
+     [
+      2,
+      "Stars",
+      "Maggie Cheung and Tony Leung"
+     ],
+     [
+      2,
+      "Director",
+      "Wong Kar-wai"
+     ],
+     [
+      3,
+      "What it is",
+      "A slow romance from 2000, named after an old song about feeling romantic"
+     ]
+    ],
+    "fact": "Tony Leung won Best Actor at Cannes for it. He was the first actor from Hong Kong to do so.",
+    "source": "https://en.wikipedia.org/wiki/In_the_Mood_for_Love"
+   }
+  ],
+  "places": [
+   {
+    "kind": "Landmark",
+    "answer": "Golden Gate Bridge",
+    "ok": [
+     "golden gate",
+     "the golden gate bridge",
+     "the golden gate",
+     "goldengate bridge",
+     "golden gates bridge",
+     "san francisco bridge",
+     "golden bridge",
+     "pont du golden gate",
+     "golden gate san francisco",
+     "le golden gate",
+     "bridge in san francisco"
+    ],
+    "free": "The navy wanted it in black and yellow stripes.",
+    "clues": [
+     [
+      1,
+      "Work began",
+      "On 5 January 1933"
+     ],
+     [
+      1,
+      "Club for builders",
+      "Half Way to Hell, for 19 men who were caught by a safety net"
+     ],
+     [
+      2,
+      "Colour",
+      "Officially, it’s called international orange"
+     ],
+     [
+      2,
+      "Record until 1964",
+      "The longest main span in the world"
+     ],
+     [
+      3,
+      "Where",
+      "At the mouth of San Francisco Bay"
+     ]
+    ],
+    "fact": "Its two main cables hold about 130,000 kilometres of wire. That would go around the Earth three times.",
+    "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+   },
+   {
+    "kind": "Natural place",
+    "answer": "Lake Titicaca",
+    "ok": [
+     "titicaca",
+     "titicaca lake",
+     "lac titicaca",
+     "lago titicaca",
+     "the titicaca",
+     "lake titikaka",
+     "titikaka",
+     "lake titicacca",
+     "titicacca",
+     "lake titicaka",
+     "lake tititcaca",
+     "lake titicana"
+    ],
+    "free": "Two navy ships once came here in 2,766 pieces. Mules did a lot of the work.",
+    "clues": [
+     [
+      1,
+      "Lives here",
+      "A grebe that can’t fly, and a huge frog"
+     ],
+     [
+      1,
+      "Size",
+      "The largest of its kind in South America"
+     ],
+     [
+      2,
+      "Height",
+      "3,812 metres above the sea"
+     ],
+     [
+      2,
+      "Where some people live",
+      "On floating islands that they make themselves, out of reeds"
+     ],
+     [
+      3,
+      "Which countries",
+      "Peru and Bolivia share it"
+     ]
+    ],
+    "fact": "Bolivia has no coast, but it does have a navy, and some of its sailors are based here.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Titicaca"
+   },
+   {
+    "kind": "City",
+    "answer": "Ulaanbaatar",
+    "ok": [
+     "ulan bator",
+     "ulanbator",
+     "ulaan baatar",
+     "ulanbaatar",
+     "ulaanbatar",
+     "ulan batar",
+     "ulan baatar",
+     "urga",
+     "oulan bator",
+     "oulan-bator",
+     "oulanbator",
+     "ulaanbataar",
+     "ulaan bator",
+     "ulan-bator",
+     "ulambator",
+     "ulaanbator",
+     "ulaan bataar",
+     "ulan bataar"
+    ],
+    "free": "It moved 29 times before it settled down.",
+    "clues": [
+     [
+      1,
+      "Founded as",
+      "A travelling Buddhist monastery, in the 17th century"
+     ],
+     [
+      1,
+      "It stands",
+      "About 1,300 metres up, on the River Tuul"
+     ],
+     [
+      2,
+      "Its name means",
+      "Red Hero"
+     ],
+     [
+      2,
+      "Weather",
+      "On average, no capital city is colder"
+     ],
+     [
+      3,
+      "Capital of",
+      "Mongolia"
+     ]
+    ],
+    "fact": "It got its name in 1924. Most delegates had voted for City of the Hero. A man from the Communist International insisted on the red.",
+    "source": "https://en.wikipedia.org/wiki/Ulaanbaatar"
+   }
+  ],
+  "books": [
+   {
+    "kind": "Novel",
+    "answer": "Dracula",
+    "ok": [
+     "count dracula",
+     "bram stokers dracula",
+     "dracula by bram stoker",
+     "the dracula",
+     "dracul",
+     "draculla",
+     "drakula",
+     "dracular",
+     "the un dead",
+     "the undead",
+     "bram stoker dracula",
+     "comte dracula"
+    ],
+    "free": "The author found the name in a history book, and thought that it meant devil.",
+    "clues": [
+     [
+      1,
+      "Author’s other job",
+      "Business manager of a theatre in London"
+     ],
+     [
+      1,
+      "Told through",
+      "Letters, diaries and newspaper articles"
+     ],
+     [
+      2,
+      "By the sea",
+      "Part of it happens in Whitby, where the author did some of his research"
+     ],
+     [
+      2,
+      "First visitor",
+      "Jonathan Harker, a young lawyer on a business trip"
+     ],
+     [
+      3,
+      "Villain",
+      "A count from Transylvania, with a taste for blood"
+     ]
+    ],
+    "fact": "In 1899, a Swedish newspaper began to print a version almost twice as long. The first Icelandic one was made from that, not from the original.",
+    "source": "https://en.wikipedia.org/wiki/Dracula"
+   },
+   {
+    "kind": "Novel",
+    "answer": "The Name of the Rose",
+    "ok": [
+     "name of the rose",
+     "il nome della rosa",
+     "nome della rosa",
+     "le nom de la rose",
+     "nom de la rose",
+     "the name of a rose",
+     "name of rose",
+     "in the name of the rose",
+     "the name of rose",
+     "der name der rose",
+     "el nombre de la rosa",
+     "names of the rose"
+    ],
+    "free": "A clever man and his young assistant come to visit, and the deaths go on.",
+    "clues": [
+     [
+      1,
+      "Set in",
+      "1327"
+     ],
+     [
+      1,
+      "Published",
+      "In 1980. It was the author’s first novel"
+     ],
+     [
+      2,
+      "Library",
+      "A labyrinth, and strictly forbidden to most of the people who live there"
+     ],
+     [
+      2,
+      "Detective",
+      "William of Baskerville, a friar. Sean Connery played him"
+     ],
+     [
+      3,
+      "Author",
+      "Umberto Eco, from Italy"
+     ]
+    ],
+    "fact": "Umberto Eco, born on 5 January 1932, filled his flat in Milan with 30,000 books. Old Jorge, in the novel, is a nod to Jorge Luis Borges.",
+    "source": "https://en.wikipedia.org/wiki/The_Name_of_the_Rose"
+   },
+   {
+    "kind": "Author",
+    "answer": "Tove Jansson",
+    "ok": [
+     "jansson",
+     "tove",
+     "tove janson",
+     "tove marika jansson",
+     "tove jansen",
+     "tove johansson",
+     "tove jonsson",
+     "tove janssen",
+     "janson",
+     "tova jansson",
+     "tuve jansson",
+     "tove janssson"
+    ],
+    "free": "After a quarrel about the philosopher Kant, she drew her revenge on the toilet wall.",
+    "clues": [
+     [
+      1,
+      "Born",
+      "In Helsinki, in 1914"
+     ],
+     [
+      1,
+      "Parents",
+      "A sculptor, and an artist who designed stamps"
+     ],
+     [
+      2,
+      "For adults",
+      "The Summer Book, about a girl and her grandmother on an island"
+     ],
+     [
+      2,
+      "Drew pictures for",
+      "A Swedish edition of The Hobbit"
+     ],
+     [
+      3,
+      "Her own creatures",
+      "The Moomins"
+     ]
+    ],
+    "fact": "When she raided her uncle’s pantry as a girl, he warned her about cold Moomintrolls who would come out and rub their noses against her.",
+    "source": "https://en.wikipedia.org/wiki/Tove_Jansson"
+   }
+  ]
+ }
+}
